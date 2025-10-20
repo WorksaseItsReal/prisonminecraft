@@ -1,0 +1,23 @@
+lastAccountName: greshyme
+timestamps:
+  login: 1594056094959
+  lastteleport: 1509238471888
+  kits:
+    prisonnier: 1509458643292
+  logout: 1509481869538
+ipAddress: 127.0.0.1
+lastlocation:
+  world: world
+  x: 109.5
+  y: 4.0
+  z: 648.5
+  yaw: 0.0
+  pitch: 0.0
+money: '0.0'
+logoutlocation:
+  world: world
+  x: 83.05345757486177
+  y: 80.0
+  z: -132.93933955333512
+  yaw: -126.93607
+  pitch: 3.4769502

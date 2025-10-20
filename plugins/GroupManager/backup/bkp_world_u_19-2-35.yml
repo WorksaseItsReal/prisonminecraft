@@ -1,0 +1,7414 @@
+users:
+  00059e42-66c4-383d-a77e-3f0f0c4f2d01:
+    lastname: PAULAMONTOY
+    group: W
+    subgroups: []
+    permissions: []
+  00062132-2195-3b5d-9ea0-219dfa1c6bd7:
+    lastname: SkKloZz_
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    - permboosters.1.2
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  00a3ca46-fe52-3673-b5dd-ecbc61d47d05:
+    lastname: Maximinou281
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.nick
+    - test
+  00c43896-e542-30aa-86d5-5e0538526506:
+    lastname: Jazimir
+    group: Moderator
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+  00cd407b-1e20-342c-bf4d-b75a7bf5f8d7:
+    lastname: MrSans_Afton
+    group: Z
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+  00d6c1ad-6fcc-376d-92d4-6e5b49a6c0a3:
+    lastname: LeMordeur_TWD
+    group: B
+    subgroups: []
+    permissions: []
+  00e5c16c-7fc4-3314-be74-c4ce57e198f3:
+    lastname: Chamalllow
+    group: B
+    subgroups: []
+    permissions: []
+  0175cc35-125e-33f3-b230-4616add73ec7:
+    lastname: Prft_Jibanyan
+    group: Q
+    subgroups: []
+    permissions: []
+  020634e3-6230-39b5-99fe-7aa9f317cdc9:
+    lastname: Ulena
+    group: Q
+    subgroups: []
+    permissions: []
+  028f5b1b-c564-314a-99b8-a0685ecc5e70:
+    lastname: mikaelk
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  02b4efef-339d-3dea-893d-f4730d70e510:
+    lastname: anvire
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - test
+  02c9de36-1458-38c0-9a0f-02e2b9b023ee:
+    lastname: axelpeiffer
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  02e68d56-1790-3bdb-923e-0fcd08f21085:
+    lastname: IRayZnPvP
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - ezprestige.prestige.1
+  034edcfe-f76e-37ba-ac72-baf832209cb2:
+    lastname: LomSeb
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  03700955-9e71-304e-9905-150adf95cba4:
+    lastname: ArabeEnDirt
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  03901113-0f62-33c6-9a6a-83e94187f1e8:
+    lastname: Cubexx1
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.21
+    - ezprestige.prestige.22
+    - ezprestige.prestige.23
+    - ezprestige.prestige.24
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - some.discount.prisonnier
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  03b120f0-2091-3f87-ba45-4bfb388ed598:
+    lastname: Silverfighter69
+    group: B
+    subgroups: []
+    permissions: []
+  03d8f0fe-b25d-34a9-8dbb-ed56ba14b7db:
+    lastname: IPoOzZ
+    group: Z
+    subgroups: []
+    permissions:
+    - essentials.chat.color
+    - essentials.nick.color
+    - essentials.warps.Master
+    - essentials.warps.Prisonnier
+    - rank.all
+  03f18124-8eb3-365e-a54c-c0a2117746df:
+    lastname: ElgarL
+    group: Default
+    subgroups: []
+    permissions:
+    - groupmanager.noofflineperms
+  03fd93b1-5d9d-3529-984b-3350f762ff73:
+    lastname: TBuiscuit34
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - permboosters.3.0
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  04873438-2d2f-377c-a5e6-532db5036ca5:
+    lastname: William94100
+    group: C
+    subgroups: []
+    permissions: []
+  050143b6-4be7-339a-92af-d6a55680ab9a:
+    lastname: AD_khey
+    group: C
+    subgroups: []
+    permissions: []
+  050215c3-62bc-34a3-aa21-c297fd73be5e:
+    lastname: _DeadNight_
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - riendutout
+  05646b05-2814-309e-ad72-4e590b9f4dc2:
+    lastname: sitorax59
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  060c9459-90ba-362d-834a-17fe7d93b884:
+    lastname: UmutLTuurk
+    group: J
+    subgroups: []
+    permissions: []
+  06352e86-551f-3793-abd5-3687ab266287:
+    lastname: barbarus
+    group: Z
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - test
+  068c70eb-c8a9-3bda-82da-8c15c6b80443:
+    lastname: MLG_V2
+    group: E
+    subgroups: []
+    permissions: []
+  06923547-a6ce-3494-bd7c-8e4842b3151d:
+    lastname: TheSmarties63
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  06a36412-50ce-3e0c-80d0-baf0d67e5a5c:
+    lastname: SoulZeFR
+    group: Moderator
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.nick
+    - essentials.warps.Master
+    - permboosters.2.0
+    - permboosters.3.0
+    - test
+    info:
+      '&6': '&8[&6Mod-Test&8]'
+      suffix&6: '&8[&6Mod-Test&8]'
+      suffix: ' '
+  06a96901-ed08-3efe-849f-a0d093e4c8e5:
+    lastname: ShxnkoFA
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  06b2968c-a716-35b1-b41a-2d3441db86d1:
+    lastname: PalorTv_
+    group: V
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.warps.Master
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - permboosters.1.2
+    - permboosters.3.0
+    - some.discount.master
+    - test
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  06c64808-c9d7-3d34-9ae6-b48ae4826871:
+    lastname: NomeYT
+    group: E
+    subgroups: []
+    permissions: []
+  06d8946b-5702-3a57-9a1c-5691bf31defb:
+    lastname: TheyAreAwesome
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  072c8f43-5298-39e5-b5bb-6a09e424f8a2:
+    lastname: UnkMyPvP
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  0733c6db-9122-3e3d-b93e-9a8e0464b516:
+    lastname: youngson24
+    group: B
+    subgroups: []
+    permissions: []
+  0749c494-812d-345a-9f1e-fa0772855922:
+    lastname: TeKAToZ
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  076da761-f752-344f-aa5c-3b271f3600ac:
+    lastname: AzzKik
+    group: F
+    subgroups: []
+    permissions: []
+  07d170cb-c9f7-319b-a452-87554f92c712:
+    lastname: darkleonn
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  07fa70c2-ecd1-3069-8e14-89d37de41234:
+    lastname: Nat56
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+  0859e9e5-c1a4-33ca-b1b1-9b0eb6d7ec95:
+    lastname: ronay93
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  0872af14-b027-38c1-b65a-5c212d71b493:
+    lastname: audrico_du_60
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  088c21e3-8c8a-31a4-9200-253244ece67c:
+    lastname: IG_Bucheron46
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.nick
+    - essentials.rank
+    - essentials.rankall
+    - essentials.rankall.all
+    - essentials.ranks
+    - essentials.ranksall
+    - rank.all
+    - rankall
+    - rankall.all
+    - test
+  092f91dc-6e9e-34ab-84de-5c97899e56fc:
+    lastname: Nathack
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  093bd7b8-d5c2-30bf-bba2-05fdc84e8426:
+    lastname: Th3CraftGam3r
+    group: E
+    subgroups: []
+    permissions: []
+  094acb69-5d50-3ccf-bf24-065741e061c7:
+    lastname: iRuSh_Vitale
+    group: Q
+    subgroups: []
+    permissions: []
+  099cfcf3-1b46-3e83-b0e7-9ef4a29564ca:
+    lastname: MarioGaming877
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  09f34615-f3b3-3f8d-9a23-7043c03849e1:
+    lastname: XBLbyAlex
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  0a1d3c26-2831-303b-b8b0-f78f6276b589:
+    lastname: pandille
+    group: B
+    subgroups: []
+    permissions: []
+  0b1233a1-bf5f-3498-80fe-fb0afb2b0421:
+    lastname: angel_du667
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  0b22f7ef-b90c-3bff-986d-a0f1a6e93577:
+    lastname: Hyxod13
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - some.discount.vip+
+    - some.discount.vipp
+    - test
+    info:
+      suffix: ' &7[&6VIP+&7]'
+  0b9d22cc-418d-305d-a293-f6ba7d1d947e:
+    lastname: Y0an
+    group: Y
+    subgroups: []
+    permissions: []
+  0c090afe-fb0e-3885-985c-48ecb06983c6:
+    lastname: Clashgameur
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.hat
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - test
+  0c6c73ad-196b-3791-9374-2c7eebe40928:
+    lastname: PrimoFX
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  0c9c3d14-ab49-36a7-ab73-7c8b9cf273a0:
+    lastname: ArteMiom
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  0ca07af9-3d93-3674-9fc0-b881db35d495:
+    lastname: Ilario13
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  0cde040e-c652-3b13-821f-5dea89d9bb5b:
+    lastname: FT_SuperPomme68
+    group: E
+    subgroups: []
+    permissions: []
+  0d0f381a-77bf-3c5b-a97d-2fbeeaf35d18:
+    lastname: marco12003
+    group: B
+    subgroups: []
+    permissions: []
+  0d5672af-fbdc-3fd7-9050-da9de4399a45:
+    lastname: lucas76120
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  0d6dd1c3-79e1-3532-8934-01a7450dc898:
+    lastname: Maximinuse
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - rank.all
+    - some.discount.prisonnier
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  0de99550-fee4-3b71-939f-3fc6ab685083:
+    lastname: Synapsysmologue
+    group: F
+    subgroups: []
+    permissions: []
+  0e1ad847-1825-31c0-80e9-d413d47c5391:
+    lastname: Nayera
+    group: R
+    subgroups: []
+    permissions: []
+  0e251bca-5930-3c4d-9f58-62f1cb1e007c:
+    lastname: Hiro_91
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  0e960e81-2db7-33f9-a944-e60132a5d6b7:
+    lastname: PloZeD
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    info:
+      suffix: ' &c&l[&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  0e9ab8d1-cd4b-3553-831c-ff952d3d312c:
+    lastname: Azerra33
+    group: B
+    subgroups: []
+    permissions: []
+  0ef2aa58-68e3-3f2e-a14d-d24b06dd5ffa:
+    lastname: AkiaPanda
+    group: B
+    subgroups: []
+    permissions: []
+  0f0716b6-ef7b-3a7c-9376-9ec5d704cf47:
+    lastname: LeViking_
+    group: C
+    subgroups: []
+    permissions: []
+  0f0b1f38-691e-35fc-9749-5c332188f4b1:
+    lastname: batblack21
+    group: J
+    subgroups: []
+    permissions: []
+  0f367896-bbf0-34aa-a7a1-8b0d5c2dd843:
+    lastname: TheAmazing
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.kits.vip+
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.21
+    - ezprestige.prestige.22
+    - ezprestige.prestige.23
+    - ezprestige.prestige.24
+    - ezprestige.prestige.25
+    - ezprestige.prestige.26
+    - ezprestige.prestige.27
+    - ezprestige.prestige.28
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - riendutout
+    - some.discount.prisonnier
+    - some.discount.vipp
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  0f474591-a962-38e5-858c-8f345c964da1:
+    lastname: nathounai
+    group: S
+    subgroups: []
+    permissions:
+    - test
+  0f4de68d-f0b9-39a4-bad2-adad558c85b1:
+    lastname: DarkSin720
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - rank.all
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  0f55c488-84b4-3d6a-add8-0a638ac05a7b:
+    lastname: theo02160
+    group: D
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    - some.discount.vip
+    - test
+    info:
+      suffix: ' &7[&bVIP&7]'
+  0fa76cb3-eb6d-3052-9d11-7f6cd7c3c053:
+    lastname: tigerone
+    group: B
+    subgroups: []
+    permissions: []
+  100392cb-6d0a-39f4-b770-1787bb6c19e0:
+    lastname: ReDevils
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  100839f9-f6ae-3439-bb0b-e1fddc5456c3:
+    lastname: FantShop
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.warps.Master
+    - permboosters.3.0
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  100f21c2-e6e6-3317-ad2d-6e20579ffa55:
+    lastname: DJcrafting
+    group: B
+    subgroups: []
+    permissions: []
+  106a3ae7-01d3-3740-bd38-117173a70023:
+    lastname: kyubi77
+    group: Q
+    subgroups: []
+    permissions:
+    - test
+  10c4648a-ee95-3436-bc8c-6128fd851377:
+    lastname: Cotton_Ez
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  10d8e5f2-4408-39ac-88e7-7bb5741ccecc:
+    lastname: tag35
+    group: Y
+    subgroups: []
+    permissions:
+    - test
+  111aee42-1734-31f3-91e8-21b2126b8719:
+    lastname: Singa
+    group: C
+    subgroups: []
+    permissions: []
+  1172c56a-7c35-3fed-b481-d27ea6587733:
+    lastname: AdminShop
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  11bdedd7-70f4-37e4-955e-3c13d108c899:
+    lastname: Skyjerem1
+    group: C
+    subgroups: []
+    permissions: []
+  1215594f-bde8-3cda-b7bf-2af5f4a5b751:
+    lastname: ZarakaiS
+    group: C
+    subgroups: []
+    permissions: []
+  129279b1-ce41-379a-b061-65266bc1fdcc:
+    lastname: ZergHardi
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - test
+  135a26a5-edcf-3fce-9d25-982e688b35f4:
+    lastname: relation
+    group: Free
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.gamemode
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.Prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - plotme.limit.5
+    - rank.all
+    - riendutout
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  13609977-752b-3e24-8952-98b9c6cd4739:
+    lastname: GommeGamingYTB
+    group: E
+    subgroups: []
+    permissions: []
+  13e89e56-1f5c-3941-beb9-5a579cbed595:
+    lastname: TheLoadix
+    group: B
+    subgroups: []
+    permissions: []
+  1477f7a6-45be-311e-afd4-7ed42a6a16fa:
+    lastname: MrKillery
+    group: T
+    subgroups: []
+    permissions: []
+  148b2700-9126-3a80-a6d0-cd67c5086984:
+    lastname: Grimmins
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  14a13051-8bc0-3922-a9d9-2be64e392db7:
+    lastname: ZeoZ
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+  14a4b08c-ab64-355d-90a9-def218caa150:
+    lastname: Yangoo_
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.warps.Master
+    - permboosters.3.0
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  159ecbc8-76eb-3321-9315-7ec7048d227d:
+    lastname: Z3RYZ
+    group: B
+    subgroups: []
+    permissions: []
+  1674e8df-886e-33db-8abc-85b7898d6ed4:
+    lastname: RaGe_qanastek
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  169be826-93c1-3ae8-aab6-02b755cff33b:
+    lastname: Dragie_
+    group: Z
+    subgroups: []
+    permissions: []
+  1777860f-b378-3d95-95b3-ecfda95638bb:
+    lastname: Zadorgue
+    group: E
+    subgroups: []
+    permissions: []
+  178a834c-260a-303e-998d-7aa846786dd8:
+    lastname: F4R2
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  1806849a-ef13-3ba7-878a-f0c59cc93ec4:
+    lastname: ironman107
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    info:
+      suffix: ' &7[&6VIP+&7]'
+  181569e3-73ca-3f0c-b18e-874cc13dc69c:
+    lastname: jiji63
+    group: O
+    subgroups: []
+    permissions: []
+  1817c9b2-45cb-386a-a0fa-f34d0e12bd07:
+    lastname: mrluc24
+    group: C
+    subgroups: []
+    permissions: []
+  18435d30-5ff9-3352-b8ca-05db6080b1f6:
+    lastname: gab345
+    group: B
+    subgroups: []
+    permissions:
+    - test
+  188a164d-f4b5-3a6e-9162-983f4d7e9a55:
+    lastname: Ezel
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  18ad6fd6-ce42-370c-b9c3-434e908129c0:
+    lastname: jojolafrite2000
+    group: B
+    subgroups: []
+    permissions: []
+  1921a1a5-a38a-3b63-b217-e8123ce7a1db:
+    lastname: _ZeeRoX
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - permboosters.2.0
+    info:
+      suffix: '&7[&6VIP-P&7]'
+  194f2e78-0127-3f29-bf3f-31e9bded5726:
+    lastname: Nyser83
+    group: C
+    subgroups: []
+    permissions: []
+  1a0a1884-46f6-3771-a605-6d806841eb86:
+    lastname: FqeuQ_Q
+    group: P
+    subgroups: []
+    permissions: []
+  1a3cbfc8-a480-3d20-b11d-4d725f4f739b:
+    lastname: valentinsx
+    group: B
+    subgroups: []
+    permissions: []
+  1a448711-82ea-38cc-b812-d6b9aa597b8b:
+    lastname: Mr_CraftYT
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.hat
+  1b467f5a-a0e3-3646-99d0-917664b74990:
+    lastname: Pickacraft89
+    group: C
+    subgroups: []
+    permissions: []
+  1b51fac7-8e77-3036-ac31-44d454103907:
+    lastname: WilliKiller22
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.hat
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+  1c22a90a-f761-3c16-b8f3-3a657c28e331:
+    lastname: Nain972
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  1c3e6e10-73cb-318f-9d17-d08fb882e7bb:
+    lastname: Sneak2win
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  1c3ff8fd-f11b-313b-8bc9-4c256a9b70d0:
+    lastname: Gartard
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  1c7afc99-9f1f-39db-970e-9fe85f6b94af:
+    lastname: OfGod
+    group: G
+    subgroups: []
+    permissions: []
+  1c92bd7c-ea09-38a0-82b4-3f7d56d357c3:
+    lastname: ChocoFr_976
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  1c981cb4-5f2e-33ea-a5b1-ef9bc2514c42:
+    lastname: Juju_2607
+    group: B
+    subgroups: []
+    permissions: []
+  1d0c01ff-6163-3221-9b86-d1571b22624d:
+    lastname: DavyDu62
+    group: V
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+  1d3ec5a3-09a3-3ad0-a060-e160bba1b0bf:
+    lastname: Kaforde
+    group: C
+    subgroups: []
+    permissions: []
+  1d4a06d5-20c3-31f1-a03b-36cc228f8e7c:
+    lastname: NoGiXsKy
+    group: B
+    subgroups: []
+    permissions: []
+  1d7ebc95-ebd0-3f5e-a665-e43833c407f8:
+    lastname: SkyFozYTB
+    group: Q
+    subgroups: []
+    permissions: []
+  1dc4a85d-9b12-3559-81d7-36a395d68926:
+    lastname: Yalaric
+    group: B
+    subgroups: []
+    permissions: []
+  1e24515e-62ac-3348-a0f0-ae023a3feb56:
+    lastname: nicolas41500
+    group: E
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+  1e4674af-bcf9-39fd-be6d-97a39c0a8928:
+    lastname: antalior
+    group: C
+    subgroups: []
+    permissions: []
+  1e4d8bc2-d91f-3014-8dba-033478f3bd23:
+    lastname: Faustine130100
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  1ebbe29a-090f-3ec4-abac-9ce11a409f03:
+    lastname: iVizio_
+    group: B
+    subgroups: []
+    permissions: []
+  1efaf1ba-9332-328f-a735-3cc6a0773b7b:
+    lastname: Tox_PvP
+    group: U
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  1fa62a4e-b34e-3b3d-9892-e30e25342f77:
+    lastname: _ZeeFox
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  1fa6a365-c010-3d46-b3a0-b29dc1b618f7:
+    lastname: Ut2Bheur
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  1fe19b76-6885-3e0f-afb4-5c0609d8a402:
+    lastname: iShootYou
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - permboosters.3.0
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  1fe3d6c3-afd1-36ce-b5d2-80f6dd0e5897:
+    lastname: dovaking66
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - riendutout
+    - test
+  1ffe34bd-9ea8-3fd2-914a-0967d7219eac:
+    lastname: Mathis_08170
+    group: C
+    subgroups: []
+    permissions: []
+  20330eb5-058f-3318-b30b-519509a6e47d:
+    lastname: WhiteJrr
+    group: U
+    subgroups: []
+    permissions: []
+  20868ae3-6f5c-3b75-8822-a3a01461f572:
+    lastname: dragonneXx61
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  20e50043-9327-38d0-8af9-4d5a025c8e30:
+    lastname: Spin2016
+    group: B
+    subgroups: []
+    permissions: []
+  20f50eab-66b2-3be8-93df-122b46db4c42:
+    lastname: Ellial
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  223a0924-dba9-3a01-b215-e3ac29bb866e:
+    lastname: RxTurbo
+    group: M
+    subgroups: []
+    permissions: []
+  22f55aaf-e43c-345c-94f6-95fbd52f12c9:
+    lastname: kikibeau
+    group: Free
+    subgroups: []
+    permissions: []
+  22faa240-0e33-3832-8bd3-70fadea344f5:
+    lastname: YoloDark
+    group: C
+    subgroups: []
+    permissions: []
+  231965df-7b34-3729-8d63-75d18c2dd44f:
+    lastname: zelfriano88
+    group: E
+    subgroups: []
+    permissions: []
+  23254642-9529-3e77-9a33-126f721df2a3:
+    lastname: Yanismissou
+    group: Z
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+  23a7b811-50d2-336c-bd03-5ca606e788c8:
+    lastname: Darkshaler_
+    group: U
+    subgroups: []
+    permissions: []
+  241f3613-4680-3b09-9a4a-189ca50fe469:
+    lastname: masstrefle
+    group: C
+    subgroups: []
+    permissions: []
+  2442bc42-2fae-39e6-be7a-05c75fed658a:
+    lastname: lukasromanel
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  246dbd30-0e02-39bf-88c2-289e5675c574:
+    lastname: mehmet0000
+    group: B
+    subgroups: []
+    permissions: []
+  251d9004-da17-30d7-8b13-509e833a81a7:
+    lastname: IconZ
+    group: C
+    subgroups: []
+    permissions: []
+  254ff61a-a0aa-32af-b252-10b1806fb4b3:
+    lastname: AlphatorZ
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  25ab074d-75da-34d3-abf0-e13c5998acea:
+    lastname: jeje0000
+    group: B
+    subgroups: []
+    permissions: []
+  2615fbde-89d9-3965-8b26-89af88c55d0d:
+    lastname: FaZiYTB
+    group: O
+    subgroups: []
+    permissions: []
+  26490408-5891-30e8-ae46-05bd68d42cf4:
+    lastname: mathissihtam
+    group: B
+    subgroups: []
+    permissions:
+    - test
+  267be18c-a63b-36ed-b02f-52fa05e459e0:
+    lastname: NalK_PvP
+    group: Default
+    subgroups: []
+    permissions:
+    - verif
+  26a6262d-200b-3e84-9463-8b8a0bb5018a:
+    lastname: Grand_Corbeau
+    group: E
+    subgroups: []
+    permissions:
+    - test
+  26b13d53-c08b-330e-9f2a-4dfcce703ebd:
+    lastname: ReDix
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  26c66a0c-1942-319a-890c-fb59b780c695:
+    lastname: MqdeInFrqnce_
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - riendutout
+    - some.discount.vip
+    - test
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  272f3836-4a55-3fbd-8800-fee6cc5c8aae:
+    lastname: BoxBoxJunior
+    group: N
+    subgroups: []
+    permissions: []
+  276555c4-0939-3085-b892-31329c77ab2d:
+    lastname: EZERT
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  276e0a8b-6066-306b-bc64-b631eeb3004e:
+    lastname: Avenflash
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.Prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.21
+    - ezprestige.prestige.22
+    - ezprestige.prestige.23
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  27fc02cf-7b9e-3a31-8a4a-c566beb7acfb:
+    lastname: _GaLacticK
+    group: V
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+  280413a3-393d-3e7d-8fbd-cd69ba4b2d56:
+    lastname: Skilhy
+    group: E
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - riendutout
+  28052fc0-5ab8-3df0-b5ab-0f273dd49590:
+    lastname: pichpich62250
+    group: E
+    subgroups: []
+    permissions: []
+  280f7e13-0dcd-3e8c-bc5b-f006ba369501:
+    lastname: FaZe_qanastek
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.hat
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - test
+  28a18f25-163d-3ce1-905c-fabe936b3587:
+    lastname: NoHaxJustBanane
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  28f3710a-17c6-3dce-96f3-dcf690b7a748:
+    lastname: Mystere_Rapid
+    group: Admin
+    subgroups: []
+    permissions:
+    - essentials.chat.color
+    - essentials.nick.color
+    - essentials.warps.Master
+    - essentials.warps.Prisonnier
+    - rank.all
+  294e6de6-a949-34e6-b5b0-933722ea7da9:
+    lastname: Atnozz
+    group: V
+    subgroups: []
+    permissions: []
+  295147b9-3876-31cf-8f57-039512b2d879:
+    lastname: huskyshadow02
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  29a76680-5072-3274-ae5f-abf31afd8ae9:
+    lastname: ZRK_
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  2a10bd27-4126-30d2-8b1c-bdb372219f79:
+    lastname: LobTion
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  2a8992ed-0f93-33c0-9db3-02d19c252316:
+    lastname: Sh4D0wZz2B
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  2a91b0fb-e9aa-31ac-8ffe-2e14bf13eb53:
+    lastname: Nalyk11
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  2ade0f40-9bfb-3ae1-ba4d-5124a478a4fa:
+    lastname: _Losan
+    group: X
+    subgroups: []
+    permissions: []
+  2b252d37-2112-3b33-923c-5993e89ef0fe:
+    lastname: titou365
+    group: E
+    subgroups: []
+    permissions: []
+  2b91c290-2f88-3957-9ad6-1ebc5aa6dd24:
+    lastname: Restless08
+    group: F
+    subgroups: []
+    permissions: []
+  2ba79eed-621f-3b78-bd50-cea73a540827:
+    lastname: Kill_the_Cops
+    group: B
+    subgroups: []
+    permissions: []
+  2bb5b859-822b-3e11-a314-cc0f3c8e2940:
+    lastname: MisterFighteur
+    group: U
+    subgroups: []
+    permissions: []
+  2c2599ee-fbf5-3ae5-9dfe-82aab6f37b21:
+    lastname: jee0601
+    group: B
+    subgroups: []
+    permissions: []
+  2c3de994-33f4-3620-9f4d-b33f241ea400:
+    lastname: Benji06140
+    group: J
+    subgroups: []
+    permissions: []
+  2c77c3dc-bf16-3695-b520-8faa56f05929:
+    lastname: Ar3nT
+    group: E
+    subgroups: []
+    permissions: []
+  2cd59df8-595f-35e3-87cf-d5bba7cdd31c:
+    lastname: SkySm0keW33d
+    group: B
+    subgroups: []
+    permissions: []
+  2d5bf201-0ab5-38a6-952d-5e45a24ffda5:
+    lastname: MrSkam
+    group: R
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.kits.vip
+    - essentials.nick
+    - some.discount.vip
+    - test
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  2d62e566-bcf9-3d7b-b4ce-44ef67b684c7:
+    lastname: imhotep4
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  2d731ad9-83a3-315b-aa8d-0266c9b9749a:
+    lastname: MotyQC
+    group: Y
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  2d7b0f69-74e1-328e-872b-0acae5562a69:
+    lastname: 76mrphano
+    group: B
+    subgroups: []
+    permissions: []
+  2e3d445d-70df-39c8-b90a-bd62e1765c4b:
+    lastname: iMisterHD
+    group: Y
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.hat
+    - ezprestige.prestige.1
+  2e3da3de-3363-3754-acbb-6d7724157c80:
+    lastname: GostPunk
+    group: Free
+    subgroups: []
+    permissions: []
+  2e3fa725-a93e-3ae4-9de9-91b1741e0721:
+    lastname: nemenems
+    group: E
+    subgroups: []
+    permissions: []
+  2e42f70e-1326-309f-92e7-35f3faf4a30c:
+    lastname: Tartar62
+    group: T
+    subgroups: []
+    permissions: []
+  2e55c975-3ffc-33b7-8012-98ccdd2d7202:
+    lastname: Serkox_
+    group: C
+    subgroups: []
+    permissions: []
+  2eb8dac3-e1b0-375b-a920-2d6526a16ba2:
+    lastname: TntSh0w
+    group: F
+    subgroups: []
+    permissions: []
+  2f07608f-5505-33c4-8f96-c4845bbf32f4:
+    lastname: antoine54
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  2f714854-0499-3091-b57b-2b4ca3ea2af8:
+    lastname: Thib38_S
+    group: Moderator
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip+
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.teleport.timer.bypass
+    - essentials.warps.Prisonnier
+    - rank.all
+    - some.discount.vipplus
+    - test
+    info:
+      suffix: '&7 [&6VIP +&7]'
+  30433992-340d-3486-a45b-583c9a1ccfd6:
+    lastname: Aynala
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  307cace1-182b-3433-a60a-5bb0f7f67672:
+    lastname: TheCaptainWin
+    group: E
+    subgroups: []
+    permissions: []
+  30f0a61f-3b5a-3b62-82a7-9a172270f9fe:
+    lastname: l_epeiste_kirito
+    group: U
+    subgroups: []
+    permissions: []
+  3107a677-49a8-3fb4-a5f6-140e0dd6a5aa:
+    lastname: Ender_Shock
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  31186cc9-7408-3a76-a174-29b5991fa263:
+    lastname: sve601
+    group: T
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.hat
+    - test
+  314e8054-9668-351e-a49d-4b07553ff0e9:
+    lastname: clempick45
+    group: T
+    subgroups: []
+    permissions: []
+  323aeb5d-3286-3fa2-8186-5fe04f066a00:
+    lastname: jonny959
+    group: Free
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - epp.use-autosmelt
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - some.discount.prisonnier
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  32ad23cc-61a5-308d-ad9b-d14d8b538df8:
+    lastname: CocDeKoala
+    group: C
+    subgroups: []
+    permissions: []
+  331db2ef-06cd-350e-88b8-04788cdcc1e4:
+    lastname: Girlette
+    group: B
+    subgroups: []
+    permissions:
+    - riendutout
+  3358929b-2db3-38e9-abd3-3e7e7829f4a9:
+    lastname: Jus2Fraises
+    group: B
+    subgroups: []
+    permissions: []
+  339e6a70-4ff9-3cbd-bd71-a3d251728513:
+    lastname: greshyme
+    group: Admin
+    subgroups: []
+    permissions:
+    - '*'
+    - epp.use-autopickup
+    - epp.use-autosmelt
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.Master
+    - essentials.warps.Prisonnier
+    - rank.all
+    - some.discount.prisonnier
+  33c8dbc5-810c-31b5-b120-be7d9a18188c:
+    lastname: Erisium_Kabi
+    group: B
+    subgroups: []
+    permissions: []
+  33cde76b-2cd8-302b-bb0d-e7fb8502fb26:
+    lastname: RaiMNiTy__
+    group: B
+    subgroups: []
+    permissions: []
+  33f8ec6f-235a-3a82-bc55-d80481a9eba0:
+    lastname: iSweeDz_Pvp
+    group: J
+    subgroups: []
+    permissions:
+    - essentials.feed
+  346479ff-9e7d-3b49-bb3a-f5816355065c:
+    lastname: NeDroZ
+    group: C
+    subgroups: []
+    permissions: []
+  34a0cef7-8d6a-32a3-9b11-5df68b68fc96:
+    lastname: Pwned_
+    group: B
+    subgroups: []
+    permissions: []
+  34a70ab3-fccb-3b00-a4c0-0907b5585f6f:
+    lastname: LaPapuche
+    group: C
+    subgroups: []
+    permissions: []
+  34f6fa19-b023-366c-96f6-dcf562f0a6e9:
+    lastname: Ifi0x
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  350ee443-3c5f-3cca-8080-2c78dca8737f:
+    lastname: jordanboss
+    group: Default
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - epp.use-autosmelt
+    - essentials.back
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.master
+    - essentials.nick
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.teleport.timer.bypass
+    - essentials.warps.Master
+    - riendutout
+    - some.discount.master
+    - test
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&ct&c&le&4&lr&c&l]'
+  351ef755-8434-32cc-95f8-f11cbdf46a2c:
+    lastname: DracoEau
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  3583ee6d-b497-3ce5-8663-ad116069e02b:
+    lastname: casalord
+    group: D
+    subgroups: []
+    permissions: []
+  35a01404-996a-3bda-b654-79f3b7373a8f:
+    lastname: superdash21
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  35b3adbd-0bcc-3836-82f4-622f5ce9304a:
+    lastname: REDW0LF_
+    group: M
+    subgroups: []
+    permissions: []
+  35c699ec-f15d-3cfc-a23e-5746b75e478a:
+    lastname: tosun71
+    group: F
+    subgroups: []
+    permissions: []
+  362a62ad-ceca-37b0-96c5-e737f552c386:
+    lastname: ReafEagle
+    group: E
+    subgroups: []
+    permissions: []
+  37602e89-63c3-3a3b-9510-79aa2d73bd30:
+    lastname: XFR_NemeStorme
+    group: G
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.warps.Master
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - permboosters.3.0
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  383fa5b7-2d05-326b-8bad-416b4a7a40cc:
+    lastname: Louca23
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - rank.all
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  388cc2b8-35b4-30e3-a237-09ae2ba48bad:
+    lastname: KippyCatz
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  396747ac-e78b-3bb5-a301-754ab5c662be:
+    lastname: XBGC08
+    group: E
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - riendutout
+    - test
+  3979a6aa-4788-35aa-9fe3-21519783afb9:
+    lastname: XxgamerZz
+    group: Default
+    subgroups: []
+    permissions: []
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  39c0341f-d531-3d7a-affd-194c2685097b:
+    lastname: Lol1615YTB
+    group: N
+    subgroups: []
+    permissions: []
+  3a302153-323a-359f-bc39-dc4acae9178c:
+    lastname: ZfGhop_Youtube
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.vip
+    - essentials.kits.vip+
+    - essentials.kits.vipp
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - plotme.limit.5
+    - some.discount.vipp
+    - test
+    info:
+      suffix: ' &7[&6VIP+&7]'
+  3aff88b7-dc63-36ed-9383-05e08defea6a:
+    lastname: Gameur_Fr
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  3b1497a9-f367-3e2a-a5a1-a2292a0676b7:
+    lastname: MrTinigan
+    group: B
+    subgroups: []
+    permissions: []
+  3b23a237-7ba7-318e-bab1-29114b81e7aa:
+    lastname: alexisrius
+    group: B
+    subgroups: []
+    permissions: []
+  3b26cd09-2696-3ae1-aafa-032aad44220a:
+    lastname: Tho_Good
+    group: C
+    subgroups: []
+    permissions: []
+  3bc7c400-f203-374b-8265-7e9d5d599274:
+    lastname: Frisie45
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  3c308053-8be5-380b-9984-3b2321e9d088:
+    lastname: Tig3rSurYoutube
+    group: E
+    subgroups: []
+    permissions: []
+  3cc7fa9f-7c6d-3c89-a5ef-197278712396:
+    lastname: Belka80
+    group: C
+    subgroups: []
+    permissions: []
+  3ced1778-54de-3e25-822d-2699b09c739d:
+    lastname: DuDySnOOzY
+    group: M
+    subgroups: []
+    permissions: []
+  3d497aca-20ee-3634-b056-bf7e29b22ecd:
+    lastname: Azarote
+    group: D
+    subgroups: []
+    permissions: []
+  3d6a22b2-21e1-3fd7-8523-c8e652557964:
+    lastname: Fire_Killer
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    info:
+      suffix: ' &c&l[&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  3d9d1a84-924e-3ce7-8270-ff4cf2c3a368:
+    lastname: Zalewin
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  3da5037c-faa1-33d6-bf59-920443af5653:
+    lastname: Palapeine
+    group: B
+    subgroups: []
+    permissions: []
+  3e3593d8-56e4-3fb3-bf28-328573462260:
+    lastname: iNeoxXiDe
+    group: C
+    subgroups: []
+    permissions: []
+  3e840e11-7375-3f35-be59-75c9a4e4e8ec:
+    lastname: FaonRedline
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  3e86a8a2-14bf-3e5c-a8e0-9e595bab2003:
+    lastname: WiRz_
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - test
+  3e897eb7-0ac1-3f8c-af61-873b9e9a4d38:
+    lastname: Tirress
+    group: K
+    subgroups: []
+    permissions: []
+  3e99979e-ab96-3fc2-a276-40cd3b07e511:
+    lastname: polux6868
+    group: C
+    subgroups: []
+    permissions: []
+  3eaad1f4-9849-3d09-b9e6-99319d335f9e:
+    lastname: K0arts
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  3f1706f5-8223-38d3-8163-67b9f41cfffc:
+    lastname: VitaPvP
+    group: Default
+    subgroups: []
+    permissions: []
+    info:
+      suffix: '&f[&lY&c&lT&f]'
+  3f2a2bf5-410f-35ea-8244-f629a4bf755e:
+    lastname: nicolafr12
+    group: M
+    subgroups: []
+    permissions: []
+  3f569282-70b3-3734-aab3-4c5c26fc6f17:
+    lastname: SproFids
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  3f8f3aac-05cf-3441-a83a-696aa2a14a4b:
+    lastname: raphgeek19
+    group: B
+    subgroups: []
+    permissions: []
+  3fee86a9-006e-3bdd-a8cd-0c97ca57c1de:
+    lastname: milopi
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - test
+  402f5712-c003-37cc-988a-11abb7221fd6:
+    lastname: Dictateur_Shawer
+    group: C
+    subgroups: []
+    permissions: []
+  40518a2f-b8b4-3607-8462-9265ecfae3e2:
+    lastname: MaGicX
+    group: Q
+    subgroups: []
+    permissions: []
+  40b4522e-8f88-3cfe-b7ac-2b9374d7bd5f:
+    lastname: cyrildu81
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  40b6aba0-c64c-36f8-bf16-4accca414914:
+    lastname: michel
+    group: M
+    subgroups: []
+    permissions:
+    - test
+  40dfeb87-368c-3db8-96d1-870605fd766e:
+    lastname: ermone
+    group: B
+    subgroups: []
+    permissions: []
+  40f88653-9fdf-309d-aa08-35ad6889d9ed:
+    lastname: Ailpvp
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  40faff14-346f-3b8c-91d5-95ace137b3fb:
+    lastname: Nathan18130
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  411ee182-44af-35d7-a159-5b06024a3c35:
+    lastname: Le_Skeleton
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.warps.Master
+    - some.discount.master
+    - test
+    info:
+      suffix: ' &c&l[&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  41a0c8e2-45c1-303c-b5e0-cee604f9c65f:
+    lastname: Xanty694
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  41ef92d6-440b-3ea2-89b3-0801e8102139:
+    lastname: feruhuee
+    group: J
+    subgroups: []
+    permissions: []
+  41ff0117-35bb-353e-8a49-da5de05c54d0:
+    lastname: MrGrillerLeGrand
+    group: B
+    subgroups: []
+    permissions: []
+  4249dd21-f324-3d63-9148-d7653ed1020b:
+    lastname: imogi
+    group: Z
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+  42993c8c-f640-3c96-b3ff-8f438492d102:
+    lastname: Akatsuki
+    group: Free
+    subgroups: []
+    permissions: []
+  42f72b00-c08a-36b4-8a96-f08944aa7a24:
+    lastname: Ice_Cream_
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.nick.color
+    - plotme.limit.5
+    info:
+      suffix: ' &7[&6VIP+&7]'
+  4379d1c0-9759-3992-94a2-5e05cadd948a:
+    lastname: bipbip0909
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+    - test
+  43af5964-8ab2-353f-8f33-60bfbd5bf17e:
+    lastname: TWD_ArToXx
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  44259852-dc22-3c9b-8da9-6c5026e06479:
+    lastname: teifoc
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  4597abe5-a1e7-3207-8749-46c1413c7f86:
+    lastname: Caseur31
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  4620607c-1147-33ea-b748-39233041109d:
+    lastname: chloe346211
+    group: N
+    subgroups: []
+    permissions: []
+  467433e1-272d-3ec7-a9f8-95af20687cb7:
+    lastname: Misquinex
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - permboosters.3.0
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  46f1d1a2-8000-3b35-96c9-0d0c22590e01:
+    lastname: Sauka
+    group: L
+    subgroups: []
+    permissions: []
+  46f51dc9-cb76-3d87-912f-e79a5a8044ea:
+    lastname: Jean_Moud
+    group: C
+    subgroups: []
+    permissions: []
+  477ef2f3-d7fb-34dc-a2c1-f7d60c53bda0:
+    lastname: neilu
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.master
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.Master
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - riendutout
+    - some.discount.master
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  4781623d-7f06-3909-950c-f84fabc09e74:
+    lastname: _Izox
+    group: Free
+    subgroups: []
+    permissions:
+    - test
+  479bddb5-1e74-351d-b7a6-f97ecc0615ad:
+    lastname: Nowzikh
+    group: V
+    subgroups: []
+    permissions: []
+  480b666b-7640-392e-8e56-c8d24ad0ec99:
+    lastname: maxenced52
+    group: B
+    subgroups: []
+    permissions: []
+  4896be57-dc17-3bda-9422-a63a5015d142:
+    lastname: mbanano
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  491249bb-ea06-3a9d-a559-4075a9a27a09:
+    lastname: SuperPotetoes
+    group: V
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.warps.Master
+    - permboosters.3.0
+    - some.discount.master
+    - test
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  491c6119-258e-39f1-b51d-70c682daf4a5:
+    lastname: Yenaassez_
+    group: U
+    subgroups: []
+    permissions:
+    - essentials.hat
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+  496c7b3c-b96a-384e-a0b1-359ec135c875:
+    lastname: ori123
+    group: E
+    subgroups: []
+    permissions: []
+  499a43b0-89cf-3770-a318-a546fd8e81ed:
+    lastname: HayNoxYT
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  49b67fa5-b018-33dc-bbfd-533c6e73e51a:
+    lastname: walox
+    group: N
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  49b8590f-1036-3083-8897-a448b8f15b3d:
+    lastname: aimilie2001
+    group: C
+    subgroups: []
+    permissions: []
+  49d372ff-69d9-3f9b-9831-eee559f9606d:
+    lastname: Barre2Reglisse
+    group: E
+    subgroups: []
+    permissions:
+    - test
+  4a2c8301-f8af-345d-bbbf-ceafc3cdf2c5:
+    lastname: alex36120
+    group: R
+    subgroups: []
+    permissions: []
+  4a9e48a0-81d8-3f67-9709-36052afd83c1:
+    lastname: ZeTeiik
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.enderchest
+    - essentials.fly
+    - essentials.kits.vip
+    - essentials.kits.vip+
+    - essentials.kits.vipp
+    - essentials.tpa
+    - some.discount.vipp
+    info:
+      suffix: ' &7[&6VIP+&7]'
+  4bbcf732-c9d0-34cb-86eb-956d29607fea:
+    lastname: Ryuchairo
+    group: N
+    subgroups: []
+    permissions: []
+  4be30d60-553c-3db6-abb4-ddcee47dae13:
+    lastname: kboss77
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.vip
+    - essentials.kits.vip+
+    - essentials.kits.vipp
+    - some.discount.vipp
+    info:
+      suffix: ' &7[&6VIP+&7]'
+  4c2fba68-16eb-3ced-b431-b8755877e671:
+    lastname: CaudiafaeHD
+    group: D
+    subgroups: []
+    permissions: []
+  4c98b2b1-974c-3e8b-9bf8-8f0b2c287f48:
+    lastname: shaco974
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  4cfe2c76-6174-3706-9db2-ac7ab7d86ece:
+    lastname: mat12345
+    group: C
+    subgroups: []
+    permissions: []
+  4d104639-34bb-3e5e-84e7-a20e3ac04882:
+    lastname: MqdeFromSwiss_
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+  4d4f8fb7-8b4c-3a8c-8967-2b3fb406ee06:
+    lastname: Empire
+    group: K
+    subgroups: []
+    permissions: []
+  4d6d3722-c7f8-33b2-a843-9dada1837e2b:
+    lastname: extrow
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  4d783c4f-e594-322e-8978-c729b9ba2be8:
+    lastname: Chuchoteur54
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - test
+  4e9c7ec5-55b3-3a70-a3e1-58d8d482d18e:
+    lastname: Maxencedu62_
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.kits.vip
+    - essentials.nick
+    - some.discount.vip
+    - test
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  4efcf671-b903-3aa1-bc6e-28c32aeaee11:
+    lastname: _ZRK
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  4f462ca2-2213-375f-9f74-52d806d88e43:
+    lastname: DarkWolf123
+    group: B
+    subgroups: []
+    permissions: []
+  4f552245-1e0a-312c-9353-dcac00df7bc6:
+    lastname: Todu49
+    group: B
+    subgroups: []
+    permissions: []
+  4f7406bc-0929-3f58-910a-330a1503f2b0:
+    lastname: _TheTomate_
+    group: J
+    subgroups: []
+    permissions: []
+  4f912c3f-3b1c-3298-bac8-2bac5cb95692:
+    lastname: r12
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  4f9444f5-70a7-3299-9040-486b441d8425:
+    lastname: xEmkayx
+    group: K
+    subgroups: []
+    permissions: []
+  516db717-6c86-3379-9ae7-fa64f2df80f2:
+    lastname: Fimoage512
+    group: C
+    subgroups: []
+    permissions: []
+  51c7a3d1-4a74-35c2-a505-332ce7af8b78:
+    lastname: SuicideKill_G0D
+    group: K
+    subgroups: []
+    permissions:
+    - riendutout
+    - test
+  5202d753-c3dc-3124-9c88-53304c686001:
+    lastname: Sullkyl
+    group: E
+    subgroups: []
+    permissions: []
+  5253474d-520c-3197-bbcf-de4127c69aa5:
+    lastname: theo76120
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  528e423d-0c6a-37e0-88a4-ffc13ac35e09:
+    lastname: tom_54
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  52efcf56-0d37-3931-b535-97b99335cddc:
+    lastname: Darwold
+    group: Free
+    subgroups: []
+    permissions: []
+  52f20bcb-5bb8-3270-a30a-93df21389d8e:
+    lastname: Masteur
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  5303193a-cfec-33db-b051-9c59d34fe9a7:
+    lastname: logan41
+    group: Free
+    subgroups: []
+    permissions: []
+  53a96888-9904-3e54-acbb-c3faf76cd8d7:
+    lastname: Promoteur64
+    group: W
+    subgroups: []
+    permissions: []
+  53c64dcc-8751-392e-8ee0-186ab112fb31:
+    lastname: Apaxas_
+    group: Admin
+    subgroups: []
+    permissions:
+    - essentials.chat.color
+    - essentials.fly
+    - essentials.hat
+    - essentials.nick.color
+    - essentials.warps.Master
+    - essentials.warps.Prisonnier
+    - rank.all
+    info:
+      prefix: ''
+  54035235-627e-3f24-bbba-ceb33fd011bb:
+    lastname: _R0Main_
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    info:
+      suffix: '&7[&6VIP-P&7]'
+  541204ac-3e55-3dea-b788-b3e2c7f528af:
+    lastname: catgirl176
+    group: Q
+    subgroups: []
+    permissions:
+    - test
+  5445b437-8449-36cc-b4cf-75549c41ebdd:
+    lastname: HeartOfParadise
+    group: B
+    subgroups: []
+    permissions: []
+  546fccb3-52b4-397c-950e-fb2d23d9abc2:
+    lastname: PierreX22
+    group: N
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  5481ef3d-cf70-385a-be47-3e4b0f7158a1:
+    lastname: ShibiDominus
+    group: E
+    subgroups: []
+    permissions: []
+  55c1900e-8bf5-34a6-9078-05964dcc01d9:
+    lastname: Nashoba62
+    group: B
+    subgroups: []
+    permissions: []
+  55c5436c-1f7b-39e4-aa8c-f92690f87bb3:
+    lastname: Shayem_
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - permboosters.2
+    - permboosters.3.0
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  5625e820-a554-30a0-a110-dfe86c5398f9:
+    lastname: GRegcraft45
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.rankup
+  56435d8c-0f57-339a-8779-4d5047696575:
+    lastname: lalegendezeuss
+    group: C
+    subgroups: []
+    permissions: []
+  571cbe22-56f5-3aad-93a4-d587920c936d:
+    lastname: D4ny14
+    group: E
+    subgroups: []
+    permissions: []
+  57d139ed-24b1-3af8-ba8c-f7528b3477f1:
+    lastname: HEROSMINEUR
+    group: R
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  57db066a-dddd-3cda-b2c6-31d687749927:
+    lastname: ZYDO
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  58cb759f-7896-3abe-b6ee-ea0504aac358:
+    lastname: mrtypi55
+    group: X
+    subgroups: []
+    permissions: []
+  59437b7e-a2a6-3632-96ef-021692ad3329:
+    lastname: xExotiks
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  59845f43-8e17-38d1-86a0-29f9d766028b:
+    lastname: Nedia_
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  5a106c40-641e-3b6f-bce9-20ceb0ce6e6e:
+    lastname: OraYatoM
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - some.discount.vip
+    - some.discount.vipp
+    - some.discount.vipplus
+    info:
+      suffix: '&7[&6VIP-P&7]'
+  5a448e20-ff56-3f32-a454-2178e767dae8:
+    lastname: taz4hvn
+    group: B
+    subgroups: []
+    permissions: []
+  5a89e0ab-c51d-3642-9c98-e85839251964:
+    lastname: ulyssem
+    group: B
+    subgroups: []
+    permissions: []
+  5a9e7034-e95e-3f54-b217-26dab24714cc:
+    lastname: benji59
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  5aa9d13d-aea4-3efc-b223-3a9a786e3223:
+    lastname: Rushy_Gaming_
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kit.vip+
+    - essentials.kits.vip
+    - essentials.kits.vip+
+    - essentials.kits.vipp
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - some.discount.vipp
+    - test
+    info:
+      suffix: ' &7[&6VIP+&7]'
+  5afcd2d9-0a20-3a17-baf3-5fa75810bd39:
+    lastname: McGaming3D
+    group: B
+    subgroups: []
+    permissions: []
+  5ba51301-2788-30c7-8475-f4d714fbe40b:
+    lastname: left4deam2
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  5bf78616-a84a-3aaf-907d-f57edc9b6064:
+    lastname: ethaaan60
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  5c352665-1045-3685-a983-70391888de75:
+    lastname: angel02
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  5c3f2377-868e-3621-86a8-67efb6c62759:
+    lastname: valthekiller
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  5cd01b9d-16db-34ba-a4b7-6ca109cea2de:
+    lastname: bedrock
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - test
+  5d13e45a-33c0-39fb-ad9c-bd3e14c75eec:
+    lastname: AserVIGHT
+    group: B
+    subgroups: []
+    permissions: []
+  5d264317-23ca-3c6a-9f24-5634d856ac02:
+    lastname: fortesk
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  5d544a18-da25-34af-b65a-eefabfb451d6:
+    lastname: MrCalin13
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  5d890340-2477-39c6-a4cb-05d7008c5af6:
+    lastname: chewbaky
+    group: E
+    subgroups: []
+    permissions: []
+  5db69521-c36c-39e1-9f55-0c3dbc546ec0:
+    lastname: _Jocelyn_
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  5dba5f9d-b197-3e54-a996-9076b97910c2:
+    lastname: __Darkshadow__
+    group: B
+    subgroups: []
+    permissions: []
+  5dfbb901-5a9f-3e68-b50e-72dadfb4159e:
+    lastname: BloodyTimbeR
+    group: R
+    subgroups: []
+    permissions: []
+  5f396821-f30c-30b6-a8b9-b2ccc4915b0f:
+    lastname: Heinex_
+    group: B
+    subgroups: []
+    permissions: []
+  5f3c69ed-65c2-37ee-b506-cd75a5ac6073:
+    lastname: smashofpvp
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  5f408c8b-ba3a-3d0f-a545-03707258b6ce:
+    lastname: BluesUnity
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.21
+    - ezprestige.prestige.22
+    - ezprestige.prestige.23
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  5f5d5f2f-d9a4-3af7-b59a-008a34508929:
+    lastname: _SLX_
+    group: B
+    subgroups: []
+    permissions: []
+  60001135-0f7c-330e-87f7-a04a975f9778:
+    lastname: Azertey
+    group: Free
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - epp.use-autosmelt
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  60a4ebd2-f7f0-305f-9a4b-b62ca888b345:
+    lastname: JteTeCombo
+    group: E
+    subgroups: []
+    permissions: []
+  611235d0-8b32-3ead-824c-93fc4f39010d:
+    lastname: Vesro26
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  611f300d-d79b-3c43-a32a-db7265450317:
+    lastname: delfe
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  61508756-66b2-3e64-9936-e7535146b8bd:
+    lastname: Noe51
+    group: E
+    subgroups: []
+    permissions: []
+  61998635-680a-3bbb-8e62-d7d9d6d9192d:
+    lastname: Dragoon71
+    group: D
+    subgroups: []
+    permissions: []
+  61d47186-a258-343d-b233-c2f1c10d03a1:
+    lastname: dridribitos
+    group: J
+    subgroups: []
+    permissions: []
+  61fc59df-e6d5-312a-86f5-45427a8dd56b:
+    lastname: kev3462
+    group: J
+    subgroups: []
+    permissions: []
+  62485aca-8331-317c-a1c2-0b2238efa4cd:
+    lastname: aurelien5
+    group: Q
+    subgroups: []
+    permissions: []
+  6250b04f-d5fe-368a-81a4-adbb2c45c765:
+    lastname: guerimos
+    group: B
+    subgroups: []
+    permissions: []
+  62e0d6e7-c59e-3a06-b238-2e91b8b7fce7:
+    lastname: KraKen
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  62f86986-e604-3457-9bf0-c90402ac4d84:
+    lastname: Angel55
+    group: Default
+    subgroups: []
+    permissions:
+    - essential.mineresetlite.mine.reset
+    - essentials.mineresetlite.mine.reset
+  63a92628-fa28-3e54-86af-703d368d6e2b:
+    lastname: Bastien88
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  64172340-0d2e-3c1c-b01f-6d49cba973fa:
+    lastname: DrempevaYT
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.hat
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+  647d7368-bb5c-348c-a8a0-b210a3ff3964:
+    lastname: 18H30
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kick
+    - essentials.mineresetlite.mine.reset
+    - essentials.mute
+    info:
+      suffix: '&b&l[&3Helper&b&l]'
+  64d951b4-e298-3290-8a43-ce4b37a250fd:
+    lastname: clem56
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  652d381d-4344-3fa3-bc1b-af57850dd477:
+    lastname: energykev
+    group: Owner
+    subgroups: []
+    permissions:
+    - essentials.chat.color
+    - essentials.nick.color
+    - essentials.warps.Master
+    - essentials.warps.Prisonnier
+    - rank.all
+    info:
+      suffix: '&f[&lY&c&lT&f]'
+  658c98d8-88aa-3fec-a55c-2910139f51b3:
+    lastname: NekRos__
+    group: C
+    subgroups: []
+    permissions: []
+  65c9820d-2e90-3b9b-aa58-e2c7860ac55e:
+    lastname: robowattelo2
+    group: J
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  65ef664f-f57a-3352-8bc7-3fd47da3ea7d:
+    lastname: Ultradown9
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  66f6d196-1f9f-31f7-b41d-0b7cf28850fc:
+    lastname: TuMeEzNrj
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  67875038-540c-3a8c-867f-16091f1bfd2c:
+    lastname: C0xyNEll
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - test
+  687bf442-4943-377c-8e50-ca0837c48c0c:
+    lastname: ByKripsy_
+    group: U
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+  68982d8d-68cc-34b0-8dbc-5b049f1a79ca:
+    lastname: Fqde_
+    group: V
+    subgroups: []
+    permissions: []
+  69631fe2-f25e-3e91-89ca-ae5a05811c8f:
+    lastname: snipe17
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    info:
+      suffix: ' &7[&6VIP+&7]'
+  69e948e9-3dee-325f-80d1-0460e93c3f9d:
+    lastname: Panda_Girl_10
+    group: M
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  6b8bb7d0-7ffc-3a29-bb42-63cc9dde9b1a:
+    lastname: louvet
+    group: I
+    subgroups: []
+    permissions: []
+  6babf0ed-91f2-3138-939e-97c27704b930:
+    lastname: _HugoEz_
+    group: O
+    subgroups: []
+    permissions:
+    - essentials.hat
+  6c124191-461e-3b5e-b769-e8e4b09972b6:
+    lastname: titanmath
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  6c946af5-ac0c-375c-b621-fdd1f2d6a5a4:
+    lastname: SoAlex_
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  6cd0c2eb-91f2-3a94-849b-5b285547d001:
+    lastname: Anthodu066
+    group: Admin
+    subgroups: []
+    permissions:
+    - essentials.chat.color
+    - essentials.nick.color
+    - essentials.warps.Master
+    - essentials.warps.Prisonnier
+    - rank.all
+  6cdc9cae-c40a-32c7-9be3-ab2724139fe1:
+    lastname: TWD_neostrikes
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  6ce5b6e1-5889-3561-81ca-f3f2b2b75980:
+    lastname: kiliancraft
+    group: N
+    subgroups: []
+    permissions: []
+  6d1f637d-8eaf-3551-865b-9ff021ef01bb:
+    lastname: MeTywiel
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - permboosters.3.0
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  6dee4fca-3385-3d14-a04a-779d8be98551:
+    lastname: AzE61
+    group: W
+    subgroups: []
+    permissions: []
+  6e9f2400-f697-3f5c-9ff6-9b3316a2d1b9:
+    lastname: ByTonio0ck
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  6eb36353-519b-34a3-8e1a-7f0d579a439e:
+    lastname: Mathis972
+    group: U
+    subgroups: []
+    permissions: []
+  6ee0cbba-930a-3e12-a6df-e5f822dbb4bf:
+    lastname: The_Ice_Net
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  70bb26e2-49e8-3bad-9243-19b4cc8bcd9b:
+    lastname: medi_craft
+    group: N
+    subgroups: []
+    permissions: []
+  70cf128c-3134-3468-a5cc-89295b3bd6e8:
+    lastname: Baptmari0
+    group: W
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  71143954-742a-3989-88ff-f7e2af1b7484:
+    lastname: ByiKwerty
+    group: E
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  715b7e9e-0d84-3555-8b33-fc399fec33bf:
+    lastname: zVaezy
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    - permboosters.1.2
+    - some.discount.vip
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  71d3022d-2887-3946-8f74-ea6f773bc412:
+    lastname: Bgdelavie
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  71fa83dc-4bf1-35ce-be28-d0eb19b36b4f:
+    lastname: XfurbyyX
+    group: Q
+    subgroups: []
+    permissions: []
+  72018f60-a6ab-38e0-9b7d-f1e3d155ff4f:
+    lastname: Lif4Pvp
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  7223730e-d494-3d86-a118-f90d40fe16b7:
+    lastname: YSADI
+    group: Free
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - epp.use-autosmelt
+    - essentials.back
+    - essentials.kits.vip
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - riendutout
+    - some.discount.vip
+    - test
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  72418175-7320-3ab8-96cc-f9d0da13a6a6:
+    lastname: TxR_RxT
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  72895bfd-d5d7-3844-b10b-842443574b26:
+    lastname: Shangai
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  72d48942-1074-30a7-b7fe-114fac22b59b:
+    lastname: SauziGames
+    group: E
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip
+    - essentials.kits.vip+
+    - essentials.kits.vipp
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - permboosters.1.2
+    - permboosters.2.0
+    - riendutout
+    - some.discount.vipp
+    - test
+    info:
+      suffix: '&7[&6VIP-P&7]'
+  72d8ebef-debe-304f-8c12-a6803a09393d:
+    lastname: _Kaizox
+    group: Default
+    subgroups: []
+    permissions:
+    - /fly
+    - essentials
+    - essentials.fly
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - fly
+    info:
+      prefix: '&c'
+      suffix: '&c&l[&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  737f0e9d-c991-3f76-88f9-c8985c02fea7:
+    lastname: theo96628
+    group: J
+    subgroups: []
+    permissions: []
+  743e801d-2285-39a9-8574-fca44fc4a2b9:
+    lastname: iNesky
+    group: C
+    subgroups: []
+    permissions: []
+  7466f188-2b01-35dc-86af-6cd3b8243e67:
+    lastname: Gautier
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+  749b7ea6-70da-39bf-8bed-a1dca9f8d3fa:
+    lastname: TarTo_Pomme
+    group: Free
+    subgroups: []
+    permissions: []
+  74d153e7-61fc-3dbb-bb31-db0bd5aeb04d:
+    lastname: Raze__Venox
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.warps.Master
+    info:
+      suffix: ' &c&l[&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  75523b7d-1f0f-3a11-ab06-0a2f28df2349:
+    lastname: kevan
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  759689e0-fef4-3551-b812-051fa13a182d:
+    lastname: Toxiq60
+    group: Q
+    subgroups: []
+    permissions: []
+  75c143ae-5637-3956-bbb1-da1217e9a14d:
+    lastname: xByJu
+    group: C
+    subgroups: []
+    permissions: []
+  75dfb5ed-9403-3d14-941d-a5d0fb11b564:
+    lastname: Plastik
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  760aa866-5af6-3d5e-b759-533c92f3d3f1:
+    lastname: noleler
+    group: V
+    subgroups: []
+    permissions: []
+  7693294b-2f93-32e9-bf8a-d89820f528a1:
+    lastname: FezeII
+    group: O
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  7694e3c3-eccd-3dd2-8133-9d728a5b4fa6:
+    lastname: arnaud546
+    group: Y
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  76bffadc-4722-3df2-b59d-e5fcd22148cd:
+    lastname: blackdream39
+    group: Default
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - epp.use-autosmelt
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.master
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.Master
+    - essentials.warps.prisonnier
+    - rank.all
+    - some.discount.master
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  77170ae5-e84a-3f05-907b-4db2ad5f4fd0:
+    lastname: Sulfurio
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    - permboosters.1.2
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  771c510b-8c30-3d75-bff5-5701593370db:
+    lastname: leandre21
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - test
+  77211ed8-2824-34cc-987f-37d73b9ec7dc:
+    lastname: Apple59
+    group: J
+    subgroups: []
+    permissions: []
+  7733ec70-3dcd-376b-85f8-192bc9c518c1:
+    lastname: Nariilof
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.feed
+    - essentials.kits.vip
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - some.discount.vip
+    - test
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  775a6b81-c4ae-3fcb-8844-5c7292a7214f:
+    lastname: V4L36
+    group: D
+    subgroups: []
+    permissions: []
+  7765b8cd-1ef0-3279-838e-30360e233b40:
+    lastname: ShazekhQ_Q
+    group: T
+    subgroups: []
+    permissions: []
+  777acf3d-4f5b-3fc9-8774-701867be9fb8:
+    lastname: Remie_100
+    group: M
+    subgroups: []
+    permissions: []
+  786b579d-a1f9-3ed1-8206-4605cf2e6fa5:
+    lastname: PandaGirl_Sama
+    group: M
+    subgroups: []
+    permissions: []
+  78cdce89-2856-3933-a031-ef9bf5bf35c0:
+    lastname: killer650
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    - permboosters.1.2
+    info:
+      suffix: ' &7[&bVIP&7]'
+  790b299d-41a3-3e9c-9e12-1095ebc32e91:
+    lastname: WeatherPvpYT
+    group: Z
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - test
+  7918a534-cc9d-3cb1-9c31-c1e11e444c1b:
+    lastname: xdeltapvp
+    group: C
+    subgroups: []
+    permissions: []
+  79302c86-d7e9-3c19-9af8-3b8dbbc3c5e8:
+    lastname: arth51
+    group: B
+    subgroups: []
+    permissions: []
+  79711529-d032-3822-bbf1-cf53330491da:
+    lastname: AgentClem
+    group: B
+    subgroups: []
+    permissions: []
+  79944b1d-6c07-320d-a57c-acdf317ff134:
+    lastname: Nekside
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  7a01fab6-04e4-3c6f-8b50-e0d5e5dc4ec8:
+    lastname: Alex_Youtube_
+    group: D
+    subgroups: []
+    permissions: []
+  7be3b975-ce13-36d5-9805-6b8bfac15415:
+    lastname: MikeCool31
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  7c26618c-c303-3cca-8c99-8eba5da267b9:
+    lastname: Super_Ikino
+    group: B
+    subgroups: []
+    permissions: []
+  7c3ecdb3-3daf-30db-8114-651611510042:
+    lastname: Coytos
+    group: T
+    subgroups: []
+    permissions: []
+  7c444cb2-1c70-3ad6-80c2-c5379a282890:
+    lastname: Falax12
+    group: F
+    subgroups: []
+    permissions: []
+  7c7670c4-bf5d-3c42-82bd-4523f8e8e8da:
+    lastname: Sharkgamer34
+    group: P
+    subgroups: []
+    permissions: []
+  7c967497-3c66-3085-859e-6a4957ece467:
+    lastname: anbukaru
+    group: B
+    subgroups: []
+    permissions: []
+  7ce4dc0c-6f50-3f51-bc9c-188d282d8795:
+    lastname: jiji62
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.hat
+    - essentials.nick
+    - test
+  7ceb8f68-af9a-37a5-96b3-b0b1324f4c9e:
+    lastname: NagasoneKotetsu
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.chat.color
+    - essentials.nick.color
+    - essentials.warps.Master
+    - essentials.warps.Prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - rank.all
+  7d08d3c1-9c33-33e6-a46e-3d66be2ca656:
+    lastname: Da_Cancre
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - permboosters.3.0
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  7d0bd9c4-93ce-3e65-90b9-860f1dcbb621:
+    lastname: nassim175
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  7d95b274-97bf-3570-a037-c7d5a6fc9e1a:
+    lastname: Stitcher
+    group: Z
+    subgroups: []
+    permissions: []
+  7dcfec63-f746-3f11-a1a4-d0cf727f94a9:
+    lastname: AO_Epsilongame
+    group: X
+    subgroups: []
+    permissions: []
+  7dd4f4df-382a-392c-8772-9d556b33b2c2:
+    lastname: thimothyaers
+    group: B
+    subgroups: []
+    permissions: []
+  7ddb2dff-350d-30c5-bb2c-d86f79d67596:
+    lastname: Fuzzing
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  7ddf8d94-c168-3462-8ab8-69c7e8aa61f7:
+    lastname: eod_gelapho
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  7df6e297-f611-365d-9d2e-b30126c24ab0:
+    lastname: WarZook
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.warps.Master
+    - permboosters.3.0
+    - rank.all
+    - riendutout
+    - some.discount.master
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  7e278eeb-578b-30f5-a349-15d8b8ad8575:
+    lastname: AlexPvPHard
+    group: B
+    subgroups: []
+    permissions: []
+  7e4c0ed1-bce2-3940-931e-86791f0743d9:
+    lastname: Mister_FatiiKs
+    group: E
+    subgroups: []
+    permissions:
+    - test
+  7e87228d-bdf1-3ec9-a094-6e0a4c83fd85:
+    lastname: killorene
+    group: C
+    subgroups: []
+    permissions: []
+  7e92c9ad-cabf-3d34-9d1b-a990d93c5e44:
+    lastname: CrazysPlayer
+    group: W
+    subgroups: []
+    permissions:
+    - essentials.feed
+  7f40d1fa-5781-3fca-9099-d55722c8db30:
+    lastname: PindiPandi
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  7f40dc78-9196-32b9-85e0-435bfd924389:
+    lastname: MatAgain
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  7f84b48b-b1d9-302f-a5d1-ca2b6788b156:
+    lastname: Cimbo
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+  806a5cd2-19e7-3e7f-adc8-ed9856b894a7:
+    lastname: HunterPvP
+    group: C
+    subgroups: []
+    permissions: []
+  811cc64e-2dea-31b2-95e6-88256fc5e8d7:
+    lastname: siphano34200
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+  8127bf61-b72f-35a9-9cea-80c13f37c3c9:
+    lastname: Shigeshimo
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  8151de35-52ee-35ca-98cd-ff0199a974f5:
+    lastname: Miska
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  8154a6a0-5343-34b2-bce9-3aaf79aadf87:
+    lastname: Crystal_Dragon49
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  81adb922-6e35-3a94-8aab-c2d5def5fdec:
+    lastname: NightIGhost
+    group: E
+    subgroups: []
+    permissions: []
+  822cb600-4461-3d70-825c-2cc15150a320:
+    lastname: zenocal
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  82788f00-3333-3513-afd3-f2e19081b41e:
+    lastname: Manon2b
+    group: G
+    subgroups: []
+    permissions: []
+  83271aa8-be38-335b-99f0-db9297294eee:
+    lastname: _PzR_BonoBo_
+    group: B
+    subgroups: []
+    permissions:
+    - riendutout
+    - test
+  832f5f5e-2238-3765-9662-2e775c59cf9f:
+    lastname: spirit11
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - test
+  834aef8a-8713-3834-8023-5b776cf3fcf1:
+    lastname: Frioxi
+    group: F
+    subgroups: []
+    permissions: []
+  83bb2f1d-84f9-3a4c-ad19-81d3a5118c70:
+    lastname: Leon_Galante
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  83fc2e33-c37b-3509-a529-4304ddfea053:
+    lastname: NogWar
+    group: E
+    subgroups: []
+    permissions: []
+  83fefd66-bdde-3dcd-94ad-8b43481b5285:
+    lastname: ghost4596
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    - permboosters.1.2
+    - some.discount.vip
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  84ba9e7b-a85c-375c-a7b1-7ddee09eb853:
+    lastname: VisualGlitch
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  84c3347b-9990-3686-8e17-8f1d9d46c3ab:
+    lastname: YeeSweaTz_Gaming
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - riendutout
+  85eab5d8-8727-3159-982e-9ec9cd2be656:
+    lastname: NathTheGeek
+    group: Free
+    subgroups: []
+    permissions: []
+  861607a5-0ae3-3088-94ec-f86b48ddd0a3:
+    lastname: Tr3Wem
+    group: S
+    subgroups: []
+    permissions: []
+  8676eeb7-1795-3a38-af68-bba306a0399a:
+    lastname: BlastPvP
+    group: C
+    subgroups: []
+    permissions: []
+  86b750bd-4d92-31fc-9f22-60cd205446ab:
+    lastname: BadSpiritYT
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  86eaa035-f685-32ab-9dd5-a388be627570:
+    lastname: Treaam
+    group: F
+    subgroups: []
+    permissions: []
+  870d1271-4801-3912-bf71-9d495bd412ee:
+    lastname: FritenBoite
+    group: E
+    subgroups: []
+    permissions: []
+  8753f905-5444-34bb-aafc-0d1e15bb548f:
+    lastname: sniper5440
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip+
+    - essentials.nick
+    - essentials.teleport.timer.bypass
+    - riendutout
+    - some.discount.vip+
+    - some.discount.vipp
+    - some.discount.vipplus
+    - test
+    info:
+      suffix: '&7 [&6VIP +&7]'
+  87b237bf-fff2-3691-8fbd-403e44d03819:
+    lastname: loan88
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  87ced222-4c2d-316e-b9cf-4c7b6038d16e:
+    lastname: Tilulou2
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+  88031fed-6cd4-3e51-bbc0-2b4499868e59:
+    lastname: GemePalor
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  881ea35f-1b7b-36f7-a4c6-aca6ba021176:
+    lastname: AnAutisticKert
+    group: Y
+    subgroups: []
+    permissions: []
+  88523eac-744b-3338-a3cc-2a258623fdb4:
+    lastname: NeeWer
+    group: C
+    subgroups: []
+    permissions: []
+  88e5817e-41f0-3063-adc6-ef14a3f98624:
+    lastname: LAZ3R
+    group: Y
+    subgroups: []
+    permissions: []
+  89253bef-eebb-37ac-ba7a-f20e26307ea9:
+    lastname: Ankgora
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  8973b36b-4b1e-393c-82a9-30c211220de2:
+    lastname: Dezerty
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+  89cf564d-0121-35ad-a95c-4cd264ebd568:
+    lastname: kili3360
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  8a594a68-f9f6-33dc-81d3-593021ccbea9:
+    lastname: Mr_Biscote
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  8a6bb395-7cb0-38fd-8823-a50d0e3fb8d9:
+    lastname: HappyVery44
+    group: C
+    subgroups: []
+    permissions:
+    - test
+  8a77c5dc-5ea0-3768-a502-4d9909dd7d2c:
+    lastname: Swizen
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - test
+  8ac1192b-bce5-3dfb-b3c4-9ef485e0d19c:
+    lastname: LeonXx
+    group: B
+    subgroups: []
+    permissions: []
+  8b3b912c-a047-37a1-87a7-e044e09a32c0:
+    lastname: salutlesg
+    group: C
+    subgroups: []
+    permissions: []
+  8b9cad5e-56ae-37ca-a400-4e84324d0424:
+    lastname: SpiKyMoneY
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.kits.vip
+    - essentials.nick
+    - some.discount.vip
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  8bad4bcc-0dd3-3214-966e-0c48107df7be:
+    lastname: GarDof
+    group: F
+    subgroups: []
+    permissions: []
+  8c3fcf53-e085-3a8c-976f-5472d18a0cea:
+    lastname: ZrkVolgen
+    group: J
+    subgroups: []
+    permissions: []
+  8c447055-ac71-36e6-ab29-017f427fbebc:
+    lastname: fbigeeck17
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - permboosters.1.2
+    - permboosters.3.0
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  8c759508-9a60-3a87-add3-0ba3dd3e0c0a:
+    lastname: catpindor
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  8d86caff-20ec-30b4-8f10-90f9cb63479b:
+    lastname: Arkosen
+    group: J
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - ezprestige.prestige.1
+    - permboosters.2.0
+    info:
+      suffix: '&7[&6VIP-P&7]'
+  8deaffa2-e8b1-386d-9f19-ca6822cef878:
+    lastname: franoisan02
+    group: E
+    subgroups: []
+    permissions: []
+  8e79b150-3649-34a8-9d39-4067823b9ed7:
+    lastname: jebenii
+    group: B
+    subgroups: []
+    permissions: []
+  8ebc057d-2a74-3ebe-a10e-656552e24c62:
+    lastname: Guitou57
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  8ecb8242-726c-3f81-8e0d-1bf2935a7dcf:
+    lastname: SuperBanane
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  8f598a20-8950-350e-a253-67ed24dba072:
+    lastname: xonottic
+    group: E
+    subgroups: []
+    permissions: []
+  8f7f1cb2-4192-3735-908d-627891b5c921:
+    lastname: widix20
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  9004879a-28ab-3d40-9e53-1460398f95bb:
+    lastname: TheGamer395
+    group: B
+    subgroups: []
+    permissions: []
+  90844b79-4df0-356d-997e-33e38474de66:
+    lastname: benjalebg
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - test
+  90d010b3-12ca-3d90-b777-2cf896481ca3:
+    lastname: OTPKLED204
+    group: L
+    subgroups: []
+    permissions: []
+  91208bdd-303e-350b-b799-e21e254fd51f:
+    lastname: HaZoX59
+    group: B
+    subgroups: []
+    permissions: []
+  9177d8a5-fa86-3f7a-816b-0f77b6fa2f30:
+    lastname: NumeroxXV
+    group: Default
+    subgroups: []
+    permissions: []
+    info:
+      prefix: '&c&l[&4&lMongole++&c&l] &4'
+  919ffe10-ee15-3851-a143-d4cdc7944344:
+    lastname: TM_Eifie
+    group: D
+    subgroups: []
+    permissions: []
+  91b39207-c0b0-3c18-98bd-90b2aafe4f34:
+    lastname: _BiRoX_
+    group: B
+    subgroups: []
+    permissions: []
+  91f14fc5-027b-3070-bbfe-cee8f8fd13a1:
+    lastname: arthur35430
+    group: B
+    subgroups: []
+    permissions: []
+  91fa3f32-1677-3aa9-b005-d40cc494a76c:
+    lastname: _Patalo
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - test
+  92166b95-60e5-3021-8d68-3675068927b1:
+    lastname: TrackNzh
+    group: Free
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - epp.use-autosmelt
+    - essentials.back
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.nick
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.teleport.timer.bypass
+    - essentials.warps.Master
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.21
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - riendutout
+    - some.discount.master
+    - test
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&ct&c&le&4&lr&c&l]'
+  92b6b548-fce2-39d3-bba1-307e0d2f0df6:
+    lastname: TheDonuts61
+    group: E
+    subgroups: []
+    permissions:
+    - test
+  935b4018-4e1a-3286-83f9-37f08804fd00:
+    lastname: NaiKaz12009
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  9362904c-adfd-3fd9-a643-8f342c35395d:
+    lastname: Soifroz_
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  939b21fd-ebd1-3bc6-961b-d19c1563e099:
+    lastname: robindesbois3010
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  93e48bfd-6b48-3105-bd2f-2aaa12213db3:
+    lastname: Sousou27
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  9407d20f-404a-3ddd-b7c8-a27607c7c436:
+    lastname: FireInShape_
+    group: C
+    subgroups: []
+    permissions: []
+  94aafd95-c302-3347-a483-99e4abdf4cad:
+    lastname: UnknowMyVape
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  956f4d3b-f634-3165-be7b-ff8cf072b1a6:
+    lastname: maxencefortunato
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip+
+    - essentials.nick
+    - essentials.teleport.timer.bypass
+    - some.discount.vipplus
+    - test
+    info:
+      suffix: '&7 [&6VIP +&7]'
+  957e2312-1cce-33aa-892f-daed42a6fbeb:
+    lastname: iSteven__
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  95d6b64a-4150-377f-97e9-f32780fe08e3:
+    lastname: Quadrikx
+    group: C
+    subgroups: []
+    permissions: []
+  96758e22-dfaa-3721-b68a-4a7d4ac33487:
+    lastname: ChronosTv
+    group: Moderator
+    subgroups: []
+    permissions: []
+    info:
+      suffix: ' '
+  96887cba-0258-31f8-93b9-0ce62dd18742:
+    lastname: Firze
+    group: B
+    subgroups: []
+    permissions: []
+  96c8dfad-64d4-3cbc-b9af-1aac54d2cb0d:
+    lastname: min_59_pvp
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  96ca5292-0226-3868-bd23-4fedca3b77e0:
+    lastname: wilfryd95
+    group: Free
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - essentials.back
+    - essentials.chat.color
+    - essentials.ec
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.gamemode
+    - essentials.hat
+    - essentials.invsee
+    - essentials.invsee.other
+    - essentials.kits.master
+    - essentials.kits.prisonnier
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.permboosters.3.0
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.repairall
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.Master
+    - essentials.warps.Prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - plotme.limit.5
+    - rank.all
+    - riendutout
+    - some.discount.master
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  9726178c-2393-3ad8-8385-4ec79fe55fdb:
+    lastname: anismerabet
+    group: Y
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  972d2eb7-ba5d-3666-9fa9-ffb7da18f69d:
+    lastname: PouletDeKFC
+    group: Default
+    subgroups: []
+    permissions: []
+    info:
+      suffix: '&f&l [&7Y&cT&f&l]'
+  9751f2a0-5b57-393d-bdf3-86dcf05634aa:
+    lastname: SuperPains
+    group: B
+    subgroups: []
+    permissions: []
+  9788de17-1cd7-3877-9bf4-b41d77b91dc4:
+    lastname: ILoveU
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - test
+  9791ffda-7614-3d63-aa83-2b892fd44e01:
+    lastname: Scaxel
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - test
+  97d82c7d-33e6-3a0f-bda7-a0ccd9b0690b:
+    lastname: MyNameIsPoney
+    group: Q
+    subgroups: []
+    permissions: []
+  97f35643-ad12-3628-a261-e1bc37cbe23e:
+    lastname: iSweTo
+    group: Free
+    subgroups: []
+    permissions:
+    - riendutout
+    - test
+  9861d6fb-0425-3479-be0d-59756853ef8a:
+    lastname: LiftyCraft
+    group: B
+    subgroups: []
+    permissions: []
+  9865c34f-d3a9-335b-9c78-636452127d10:
+    lastname: iSladee
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    - permboosters.1.2
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  9901dbb1-0266-3606-bdd8-265042aca69c:
+    lastname: NoctaCraft
+    group: Q
+    subgroups: []
+    permissions: []
+  99e2426e-7800-3b2c-8a5e-a9cf3c7d1617:
+    lastname: Bettinaluca
+    group: Free
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - epp.use-autosmelt
+    - essentials.back
+    - essentials.chat.color
+    - essentials.ec
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.master
+    - essentials.kits.prisonnier
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.Master
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.21
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - riendutout
+    - some.discount.prisonnier
+    info:
+      prefix: '&c'
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  9a37347e-9370-3869-ab5a-4547fac1b951:
+    lastname: DQMNNAXOU
+    group: E
+    subgroups: []
+    permissions: []
+  9b110919-a530-30c6-ac94-4905b263de55:
+    lastname: KalaShDu973
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  9b1f5acb-aebc-34e0-aeb0-df5c13e48604:
+    lastname: Palladin18
+    group: C
+    subgroups: []
+    permissions: []
+  9b9546b8-0f4d-3d31-a65b-574def6d5a40:
+    lastname: zbeub
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  9b95bbf9-7b81-311a-ba89-fd3d599e59e9:
+    lastname: MyNameIsEverroc
+    group: B
+    subgroups: []
+    permissions: []
+  9c239fbe-20f0-34f8-81e2-73e0d1ce304e:
+    lastname: iFKilleur
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - riendutout
+  9c4e8fc4-a9c4-395c-bfe2-6777c0b284c8:
+    lastname: FlyZy_
+    group: E
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+  9c579130-5899-31f6-9a39-b1dec294634c:
+    lastname: Trexalexis
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  9c8fc099-f7d0-3cac-a54c-f25a62200590:
+    lastname: MisterCarter73
+    group: D
+    subgroups: []
+    permissions: []
+  9c98a49d-1590-3e1f-8c43-2d587d6e41e4:
+    lastname: XxMissJoliexX
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - riendutout
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  9cb29d52-1974-3c13-9428-5c481225148f:
+    lastname: Sangocraft_
+    group: C
+    subgroups: []
+    permissions: []
+  9cff5ee6-daf0-32a3-87f3-af784c3c50b3:
+    lastname: iSnnow_
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  9d2d40dd-57f2-35e8-ba6e-fd32af03a8d7:
+    lastname: cyril81000
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  9de0d3bf-a0a3-307d-a0e8-526795cd49b0:
+    lastname: MystiKats_
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.warps.Master
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - permboosters.3.0
+    - riendutout
+    - some.discount.master
+    - test
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  9e7ad064-fb2b-31de-80d1-17444c133daf:
+    lastname: LeCartman
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    info:
+      suffix: ' &c&l[&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  9ecf82a3-5bfb-3ae6-89b9-10f75e7db337:
+    lastname: MrSup3r
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    info:
+      suffix: '&7[&6VIP-P&7]'
+  9eeefdfe-4370-39c3-8a11-eec195b09c32:
+    lastname: Hugo59295
+    group: B
+    subgroups: []
+    permissions: []
+  9f1933fe-b287-37ff-a67c-83c8c8ada623:
+    lastname: Notsard
+    group: B
+    subgroups: []
+    permissions: []
+  9f40719c-5375-3568-9b3d-eb334caaf20a:
+    lastname: Ozekh
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  a0304e48-333f-3db2-ade1-ba6aa012d748:
+    lastname: MaThYx33
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  a074006b-4f79-3327-bbed-00577dbbc68b:
+    lastname: iToxiZ
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  a0cc074e-7861-3f6f-8b97-983e380757be:
+    lastname: SuperKiwi68
+    group: L
+    subgroups: []
+    permissions: []
+  a0d2f043-aa55-3352-a8ca-efa0a0ca70ae:
+    lastname: XxcorderxX
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.feed
+    - essentials.kits.vip
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - some.discount.vip
+    - test
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  a16978f0-e08b-3b30-be37-7b8270b59b95:
+    lastname: kaylo
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  a2c3e343-b702-380e-a240-e52ca2957872:
+    lastname: Ihssan
+    group: C
+    subgroups: []
+    permissions: []
+  a31ac8c0-16ce-3ca4-8fc9-aeaa95ad4cc6:
+    lastname: CrazyyNox
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip+
+    - essentials.nick
+    - essentials.teleport.timer.bypass
+    - some.discount.vipplus
+    info:
+      suffix: '&7 [&6VIP +&7]'
+  a3291f90-6f39-3586-9e95-5d19494962cc:
+    lastname: BadBoyZ1998
+    group: Q
+    subgroups: []
+    permissions: []
+  a3408d21-53ae-3cd0-8846-99c4dc54018f:
+    lastname: WeeDliFe
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  a36a7248-d2f8-3590-b1f2-e0295d88136f:
+    lastname: Kinder_Buenoo
+    group: Free
+    subgroups: []
+    permissions: []
+  a36f1256-e3d5-3465-843b-7c71b95561f1:
+    lastname: Doliprane
+    group: B
+    subgroups: []
+    permissions: []
+  a3a59f27-c71b-341b-a161-fbe34c6f09d1:
+    lastname: shranka
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  a3c95653-9b76-3d99-a0bc-70e81137a9c2:
+    lastname: shiorahijukae
+    group: B
+    subgroups: []
+    permissions: []
+  a3ef433d-e37c-32c9-ae4f-e16d0ebf8026:
+    lastname: Aynorse45
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  a3fa433c-cf36-32ed-a3a7-5e11ac67ba30:
+    lastname: Fvpmm
+    group: B
+    subgroups: []
+    permissions: []
+  a43f6c07-f789-3113-9a65-bdb1b3e415bf:
+    lastname: Declane
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  a52b3b1d-972d-3708-9431-1aa95c765e37:
+    lastname: Captaien02
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - rank.all
+    - riendutout
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  a555ca2b-fafd-3dda-8729-d4cb3565349d:
+    lastname: maxouviclouis
+    group: B
+    subgroups: []
+    permissions: []
+  a59270b7-54bc-3af1-bde5-4a34918333de:
+    lastname: IG_Bucheron45
+    group: Moderator
+    subgroups: []
+    permissions:
+    - A
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip
+    - essentials.nick
+    - permboosters.1.2
+    - rank.all
+    - riendutout
+    - some.discount.vip
+    - test
+    info:
+      '&6': '&8[&6Moderatrice&8]'
+      suffix&6: '&8[&6Moderatrice&8]'
+      suffix: ' '
+  a605b44e-b4b0-39da-9c07-17ea8058b982:
+    lastname: LegoMovies59
+    group: J
+    subgroups: []
+    permissions: []
+  a6065d62-6746-3a51-afb3-3966846adae1:
+    lastname: JuvalLeDozo
+    group: B
+    subgroups: []
+    permissions: []
+  a6385456-057c-325d-b40e-14ac0f5d156d:
+    lastname: nicob18
+    group: E
+    subgroups: []
+    permissions: []
+  a693f6a0-b8ed-304e-890c-64f64287f81c:
+    lastname: Midwinter94
+    group: Free
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - epp.use-autosmelt
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.21
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - some.discount.prisonnier
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  a6bcbb7b-4dc7-3d18-93a8-26cddb33c62b:
+    lastname: viviboss
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  a7004ac0-2da2-317f-ba74-a1e38bdfdb6d:
+    lastname: ChampiBoss
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.warps.Master
+    - ezprestige.prestige.1
+    - permboosters.3.0
+    - some.discount.master
+    - test
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  a71cff23-6ef1-38d6-901d-7cd90baa88a7:
+    lastname: The_Fire_80
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  a72597e1-6722-3769-bae7-cbe252a531b4:
+    lastname: Faybrand
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    info:
+      suffix: ' &7[&6VIP+&7]'
+  a727d376-e706-38ee-88ae-9f0ec939d85a:
+    lastname: ItsNayZ_
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    - permboosters.1.2
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  a73da93c-d6b0-30bd-ae23-b2d0eca5fe77:
+    lastname: SaphirKrash
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.master
+    - essentials.nick
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.teleport.timer.bypass
+    - essentials.warps.Master
+    - riendutout
+    - some.discount.master
+    - test
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&ct&c&le&4&lr&c&l]'
+  a7819603-128b-391e-8331-1bc41076d7a2:
+    lastname: Mehln
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  a78f5c91-6331-381c-a67f-f271c5da3e67:
+    lastname: MineGamerMC
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - test
+    info:
+      prefix: ''
+      suffix: ''
+      suffix&7: ':'
+  a7f36da1-b492-31fa-8e45-ae2eec882572:
+    lastname: block2006
+    group: Free
+    subgroups: []
+    permissions: []
+  a7fe28a7-c093-3ecb-b4cb-8d9b9232e485:
+    lastname: Dark_Gamer_Du91
+    group: B
+    subgroups: []
+    permissions: []
+  a87e643d-0baf-338b-9e9f-09350179dec1:
+    lastname: zeroX
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    info:
+      suffix: ' &7[&bVIP&7]'
+  a8f1bfec-cf33-36f0-b6df-83987797a305:
+    lastname: MaxouCookie
+    group: W
+    subgroups: []
+    permissions: []
+  a8fdfdf7-c5c5-3b85-80ba-0a50e4357192:
+    lastname: Friendly_Fire
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  a9766fd0-3a48-3256-9e95-7c7fffc5f0df:
+    lastname: TeKDaB
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  a9c18740-031b-39db-a288-3c0f643e00a1:
+    lastname: Pablo114
+    group: B
+    subgroups: []
+    permissions: []
+  a9fef748-f9d2-3e7c-a09c-fa7268d28fb3:
+    lastname: Super3R
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - riendutout
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  aa308ce4-4d0b-3429-ada5-94a535265fe8:
+    lastname: KalzO_
+    group: Default
+    subgroups: []
+    permissions:
+    - essential.rank.all
+    - essential.rankall
+    - essential.rankall.all
+    - essentials.rank
+    - essentials.rank.all
+    - essentials.rankall
+    - essentials.rankall.all
+    - essentialsrank.all
+    - essentialsrankall
+    - rankall
+    - test
+  aa7d6a53-024c-382b-983b-2229a9a8e800:
+    lastname: Schirocraft
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  aa85adc9-782f-3cbb-87dd-a4e1c71b9d15:
+    lastname: G1G4BL4Z3R
+    group: V
+    subgroups: []
+    permissions: []
+  aa9c6a6d-62a8-30da-86b7-366c48623597:
+    lastname: SushiFR972
+    group: B
+    subgroups: []
+    permissions: []
+  aaeabaf9-7e20-35b9-a18c-a08cfa6adfd5:
+    lastname: Pere_PvP
+    group: B
+    subgroups: []
+    permissions: []
+  ab37a911-15f8-3d6a-9121-c9a47beb4692:
+    lastname: Luender
+    group: D
+    subgroups: []
+    permissions: []
+  ac0abe81-a007-3fab-9a47-de5e92bfd9ac:
+    lastname: VALDY_NQNT
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - permboosters.3.0
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  accbe98a-51fd-3cf3-b039-aaaa260bde70:
+    lastname: gregoire09
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+  acdc435d-59c0-3e00-bc60-01d2f94015bd:
+    lastname: Kulo67
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    info:
+      suffix: '&7[&bVIP&7]'
+  aceb190c-3c69-3311-9099-3e94bedd7637:
+    lastname: Ioan
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  ad08f7c9-f45e-35bd-a35e-e0867fa62361:
+    lastname: 12_AqUa
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.hat
+  ad114005-840a-3413-a13e-1303f398931a:
+    lastname: redline69
+    group: M
+    subgroups: []
+    permissions: []
+  ae002484-ec25-345e-8847-b40d59f8fb80:
+    lastname: C3_Gust
+    group: B
+    subgroups: []
+    permissions: []
+  ae5af97c-eeee-390e-b584-9beb5bddcf42:
+    lastname: SkYzEr_FiGhT
+    group: B
+    subgroups: []
+    permissions: []
+  aebe450f-7f9f-3c7e-8659-f6341008fbe0:
+    lastname: Slender
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  aef314fa-234f-303d-b267-a97620bf3ec0:
+    lastname: lolo25
+    group: B
+    subgroups: []
+    permissions: []
+  b09182d2-f737-36aa-a035-f58d78edf53f:
+    lastname: ThePixelSheep
+    group: E
+    subgroups: []
+    permissions: []
+  b0b1b2e5-cc3e-38a6-b4a8-f02b2bcc11f5:
+    lastname: Dom_Rep087
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  b0f52e09-4913-396c-8de1-30d73176c9db:
+    lastname: Jason54_
+    group: B
+    subgroups: []
+    permissions: []
+  b12ed217-02bc-305b-901f-6a2a78c18127:
+    lastname: MrTutux
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - test
+  b1a877af-d053-31bd-8c14-8f57a1cd8ebe:
+    lastname: alexDj
+    group: V
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+  b1f34c2a-e7d6-3851-8019-5671c5182f01:
+    lastname: alan123
+    group: I
+    subgroups: []
+    permissions: []
+  b225ecca-69c9-3a81-a1bd-829e167224a0:
+    lastname: soulsFR
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  b23bed24-8162-376b-955d-e48ff192ce1d:
+    lastname: xxtitixx
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  b26f68cb-0034-30e5-a1a8-46559cf82c3c:
+    lastname: leuffy189
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+  b2913de8-ce7a-3cac-80d3-dac4247578a5:
+    lastname: RANDRUUT
+    group: B
+    subgroups: []
+    permissions: []
+  b3165481-d396-3bd9-b9d9-9841bedf4a3d:
+    lastname: ImWaiZ_
+    group: B
+    subgroups: []
+    permissions: []
+  b33b4b0c-5530-31f4-a121-e6b46408dbb2:
+    lastname: marius33
+    group: B
+    subgroups: []
+    permissions: []
+  b39f32ff-919f-3625-8e17-bc49c21ed02e:
+    lastname: MrDaks
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    info:
+      suffix: ' &7[&6VIP+&7]'
+  b3d1dcc5-05a7-3476-855e-a16315d5c80f:
+    lastname: tony69120
+    group: Y
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - test
+  b48b7ce2-4ff0-33f2-b402-f61084c5dd66:
+    lastname: Weaseps
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip+
+    - essentials.nick
+    - essentials.teleport.timer.bypass
+    - some.discount.vipplus
+    - test
+    info:
+      suffix: '&7 [&6VIP +&7]'
+  b48d5427-c052-3b36-9fae-8fb4a6a4ac19:
+    lastname: mamath2003
+    group: R
+    subgroups: []
+    permissions: []
+  b4e9297d-b1ed-3e8d-ad5a-6852d16880e7:
+    lastname: bonita
+    group: T
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  b4ee1859-a34d-376f-b452-9872804dbbd9:
+    lastname: flox1200
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  b56c9519-9339-3772-bd20-b72b8e74fb12:
+    lastname: UT_Shawn
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+  b5a170ce-4924-3afd-bf16-52d588694a91:
+    lastname: Cassecou34130
+    group: C
+    subgroups: []
+    permissions: []
+  b63481d1-376c-3c30-82f0-ac36ed9bcc6b:
+    lastname: Mister_Manic
+    group: C
+    subgroups: []
+    permissions: []
+  b6567e71-96c1-32b3-a7b8-dcf4f613e453:
+    lastname: 7vanup
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+  b65f4084-6466-30a4-9a4c-1fc74afddaa3:
+    lastname: AlexSurYoutube
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  b6b017a9-1a7b-3947-91f9-36608d017db5:
+    lastname: FriYAnO_0
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.21
+    - ezprestige.prestige.22
+    - ezprestige.prestige.23
+    - ezprestige.prestige.24
+    - ezprestige.prestige.25
+    - ezprestige.prestige.26
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - some.discount.prisonnier
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  b6ff4d65-365a-337c-bb8d-fafb92407db5:
+    lastname: Griffon900
+    group: C
+    subgroups: []
+    permissions: []
+  b70b86c2-52d8-3c61-a859-7df065fe7663:
+    lastname: RiiK093
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  b7452f4d-d602-3698-aa44-035a05d97e9d:
+    lastname: matthias59
+    group: E
+    subgroups: []
+    permissions: []
+  b75b1f86-707e-31ea-a6aa-45f3960e91c4:
+    lastname: mort75
+    group: E
+    subgroups: []
+    permissions: []
+  b7cb2b7e-8527-3545-b972-395b54b03209:
+    lastname: jacquesmadel
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  b8062bb1-a475-3c1c-9935-92cdfbaeb60d:
+    lastname: Erisium_Noy
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  b873622e-bcce-3b5e-8e84-9cb2b05026c9:
+    lastname: Gp3urD3Ti0
+    group: Q
+    subgroups: []
+    permissions: []
+  b977fe5e-6916-312d-9479-bd3de652ef5a:
+    lastname: clecle212
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  b9ecea68-5aba-3bf5-9602-3724bac7b51f:
+    lastname: Rayan64
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+  ba18c738-6fce-30e4-b480-6679d4a4bec4:
+    lastname: senyxo
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.feed
+    - essentials.kits.vip
+    - essentials.nick
+    - some.discount.vip
+    - test
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  bac37794-a1af-352a-b36b-a8abd6152b57:
+    lastname: FlorentinGamer
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  bac50dc3-c738-3fb6-9dbc-7c9c554330b8:
+    lastname: supercandy
+    group: E
+    subgroups: []
+    permissions: []
+  bb0dde60-a9e0-3bc0-b27f-609dd4f8ea8b:
+    lastname: dimitrylalanne32
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  bb9982f3-ec6c-3772-9517-1737e88255a5:
+    lastname: Xiozeh
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.warps.Master
+    - permboosters.3.0
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  bb9b65b0-beed-3c7c-ad58-dfac6f8d96b0:
+    lastname: sixtex
+    group: S
+    subgroups: []
+    permissions: []
+  bbcf392f-0be0-3674-afc1-8bbf6df4f616:
+    lastname: IRONSWORLD34
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  bbe7c316-44e0-3d83-b7bd-aa911d689d17:
+    lastname: UnknowMyName_
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    info:
+      suffix: ' &c&l[&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  bc2c409c-f6c9-38dc-affe-1549f7064ca3:
+    lastname: KANEKIIIII
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  bc61ac70-fb1b-3703-ab6a-60a7c6c01934:
+    lastname: ShawnLeGirafon
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.feed
+  bca10d45-d1ea-31df-8f19-1cbcb7988052:
+    lastname: BazBens
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.warps.Master
+    - some.discount.master
+    - test
+    info:
+      suffix: ' &c&l[&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  bcaa5dfd-3683-351a-a85e-bde4947fe204:
+    lastname: TheKilleurdu10
+    group: P
+    subgroups: []
+    permissions: []
+  bce7db06-d6c9-3abc-b0fa-56293dcd3837:
+    lastname: Waezen_
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - test
+  bcf594c3-f94e-36cc-b094-779319570bab:
+    lastname: jordan17
+    group: V
+    subgroups: []
+    permissions: []
+  bd149deb-9b22-3cd8-897c-197faa90874d:
+    lastname: chainferno
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  bd2d55f7-87f1-372c-b2e8-a2236c20a341:
+    lastname: Xelophus
+    group: W
+    subgroups: []
+    permissions:
+    - riendutout
+  bd862a03-7af3-332e-8579-33f61fdb3fa3:
+    lastname: NinjaOnYoutube
+    group: X
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  bdc3b2a6-c4d7-3ebe-9881-890775c34d6e:
+    lastname: keliann42
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.format
+    info:
+      suffix: ' &c&l[&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  be1d47d5-6c9d-305c-8065-e88bd8a2b51e:
+    lastname: novaDj
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  be68020c-9e52-3978-97da-897c5b4ca13e:
+    lastname: Kills
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vip+
+    - essentials.nick
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.teleport.timer.bypass
+    - essentials.warps.Master
+    - some.discount.master
+    - some.discount.vip
+    - some.discount.vipplus
+    - test
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&ct&c&le&4&lr&c&l]'
+  be6d473f-6b12-331f-aeae-d0e5b4de7200:
+    lastname: thesniper001
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+  bef18753-fc75-367f-86aa-84d1fd819eba:
+    lastname: YoloGaming61
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.master
+    - essentials.kits.prisonnier
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.Master
+    - essentials.warps.prisonnier
+    - plotme.limit.5
+    - rank.all
+    - some.discount.master
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  bf6ecefa-f484-3e84-8eaf-91d49b5dd518:
+    lastname: Syncronox
+    group: Y
+    subgroups: []
+    permissions: []
+  bf936163-7959-3bee-aa0c-64abd6b90ee0:
+    lastname: WolfyKingy
+    group: B
+    subgroups: []
+    permissions: []
+  bfd6b43f-90c2-3cee-b75a-8023f52d3960:
+    lastname: Hhugaur
+    group: D
+    subgroups: []
+    permissions:
+    - test
+  bfe7ae9c-1c02-380f-920b-b93f695a29f3:
+    lastname: Anarchy_69
+    group: C
+    subgroups: []
+    permissions: []
+  c1f3508a-5a4e-3c06-a437-41e3faf8ebac:
+    lastname: D4rkKilleur
+    group: Free
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - epp.use-autosmelt
+    - essentials.feed
+    - essentials.hat
+    - essentials.nick
+    - test
+  c27c7e5a-ea3a-36b8-a5e4-502a6293d212:
+    lastname: riftxnr
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  c33e3463-25b8-3dae-8295-780df89d509f:
+    lastname: EmmaLeDozo
+    group: E
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+  c42baa1e-bf5c-3629-94d6-bbdbd5ece1bb:
+    lastname: AlliageLyrique
+    group: Free
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - epp.use-autosmelt
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.master
+    - essentials.kits.prisonnier
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.msg.color
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.Master
+    - essentials.warps.Prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.21
+    - ezprestige.prestige.22
+    - ezprestige.prestige.23
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - permboosters.3.0
+    - plot.limit.11
+    - plotme.limit.11
+    - plotme.limit.5
+    - plotme.limit.6
+    - plots.plot.5
+    - rank.all
+    - riendutout
+    - some.discount.master
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  c43c5673-4608-3677-b89b-c2ac66f1a4cc:
+    lastname: aldou867
+    group: F
+    subgroups: []
+    permissions: []
+  c459f8f8-52b4-343f-a04c-a5a46e0264ac:
+    lastname: Xylophast
+    group: Free
+    subgroups: []
+    permissions: []
+  c49c5133-4f99-3e7c-8619-765e95166961:
+    lastname: Selken964
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - test
+  c4ca3fea-5c77-3270-9b77-657d54aac922:
+    lastname: LeVapeDeTryHarde
+    group: I
+    subgroups: []
+    permissions: []
+  c54b61fb-2d34-34da-9d39-d9558c373d17:
+    lastname: BunnyStraffing
+    group: B
+    subgroups: []
+    permissions: []
+  c5db12a5-5645-397b-afe2-44ae592dbddc:
+    lastname: dazapfeel2
+    group: C
+    subgroups: []
+    permissions: []
+  c61a07f2-7543-36f4-83aa-f5528205c799:
+    lastname: AzaAzadrax
+    group: B
+    subgroups: []
+    permissions: []
+  c71264e9-f8fd-39da-bef8-69aa29f4c645:
+    lastname: titivermu05
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.nick
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.teleport.timer.bypass
+    - essentials.warps.Master
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - some.discount.master
+    - some.discount.vip
+    - test
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&ct&c&le&4&lr&c&l]'
+  c7198eb4-96c4-390b-9dce-a37d2fab64a5:
+    lastname: SezoTak_92
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  c72d99e0-0ae0-3a61-8f3f-48de2447113a:
+    lastname: Erisium_iNeoxX
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  c84a11e3-89bf-327e-8c3e-9b2fe1f99c34:
+    lastname: Zephall
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  c8a6cb54-eb22-3727-a162-df0303131c86:
+    lastname: ThebestSawer
+    group: C
+    subgroups: []
+    permissions: []
+  c8cbd6d8-fd22-30c0-8c05-5283c88109b4:
+    lastname: luzmod
+    group: B
+    subgroups: []
+    permissions: []
+  c903ef78-e21a-30c2-b43e-30c46d2d1eb2:
+    lastname: Mister_Gaming38
+    group: Default
+    subgroups: []
+    permissions:
+    - autosell.sellall.prisonnier
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - riendutout
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  c917785f-11d0-34f1-8512-2454a60cfb5d:
+    lastname: vavalebg92
+    group: X
+    subgroups: []
+    permissions: []
+  c9196bbc-0ed4-399c-9ed9-b78d91204f5b:
+    lastname: BloodyTimBeR
+    group: T
+    subgroups: []
+    permissions: []
+  c92ce813-dcc7-3316-9be6-8064714c08e0:
+    lastname: DragonLight_
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+  c957fa79-10a7-311e-95b3-48d0026ca976:
+    lastname: riftxonier
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    info:
+      suffix: ' &7[&6VIP+&7]'
+  c959685b-3167-3bbf-bc28-48cc45f7a37d:
+    lastname: TOTO1423
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  c9699458-d387-34ca-ad6e-45a8990fe9d9:
+    lastname: Izoria
+    group: C
+    subgroups: []
+    permissions: []
+  c989de11-51a7-353a-9df1-75902da85c06:
+    lastname: xxgame62260
+    group: N
+    subgroups: []
+    permissions: []
+  c98b6a58-8f53-3e0c-87c4-affbbc9b59aa:
+    lastname: hugodu21
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  c9fad998-b16b-34ab-bda8-105527a1b91d:
+    lastname: Arthudu471
+    group: Q
+    subgroups: []
+    permissions: []
+  ca295424-5b25-3e21-bb5f-c977b6e04080:
+    lastname: NexosHD
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - test
+  ca65cc6f-a7ae-3a6e-96bd-92bea11d496b:
+    lastname: nathanlucas
+    group: Z
+    subgroups: []
+    permissions:
+    - test
+  cae4c152-14d9-3c38-957a-6e41a3e097ba:
+    lastname: theoi27
+    group: L
+    subgroups: []
+    permissions: []
+  cb151115-59af-3b4f-b3ae-9ee2e0fa9bbf:
+    lastname: TheWhiteKiller
+    group: C
+    subgroups: []
+    permissions: []
+  cbfe2c46-c4bc-3ccd-923d-ecea57adc604:
+    lastname: darkvachette
+    group: T
+    subgroups: []
+    permissions: []
+  cc6c9e16-7fa8-3d9e-95bf-b9cc31397da4:
+    lastname: Clement70050
+    group: B
+    subgroups: []
+    permissions: []
+  ccbbb70a-63d8-3ed5-9285-776302507a46:
+    lastname: Erisium_merluche
+    group: C
+    subgroups: []
+    permissions: []
+  cd20b7bf-a5d1-3eb2-9c28-0d8f1d49c451:
+    lastname: TinTin453
+    group: Moderator
+    subgroups: []
+    permissions:
+    - essentials.eco
+    - essentials.hat
+  cd66c241-b5f2-3692-a10c-5260f67b33a4:
+    lastname: DeViL_XS
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    info:
+      suffix: '&7[&bVIP&7]'
+  cd74336a-674d-35b1-bd22-8c1a09335185:
+    lastname: lapincretin
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  cda0d3f4-cce8-3870-a128-2252d1b84707:
+    lastname: Panda_Moqueur
+    group: C
+    subgroups: []
+    permissions: []
+  ce1d0ddc-c55e-36b8-95cd-ccb436e3d40c:
+    lastname: alan62
+    group: R
+    subgroups: []
+    permissions:
+    - test
+  ce5b6671-50f2-35fe-8ed4-295743f2237a:
+    lastname: mickael007
+    group: C
+    subgroups: []
+    permissions: []
+  ce904e77-793f-3251-a282-3437e511683f:
+    lastname: kay_PvP
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    info:
+      suffix: ' &7[&bVIP&7]'
+  ceae4fa3-0e88-35bd-ba26-5a6dc7726ca5:
+    lastname: Gnyter
+    group: B
+    subgroups: []
+    permissions: []
+  cfcab63a-a277-3e84-a7d5-6f7aa7b9bc01:
+    lastname: MrPiviPi
+    group: D
+    subgroups: []
+    permissions: []
+  d0202a5f-8611-3eb7-9c2a-b8f40ff205d9:
+    lastname: _Scouty_
+    group: C
+    subgroups: []
+    permissions: []
+  d0278afe-1771-35ba-91d2-03070d6cd700:
+    lastname: Sensinec
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.hat
+    - test
+  d069edad-a52b-3036-ae8a-ea4ca734588d:
+    lastname: bloody777
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  d08e6314-215f-3812-85fc-c1b8202bf1c2:
+    lastname: CBT_SkyWorld
+    group: Y
+    subgroups: []
+    permissions: []
+  d09cd420-4006-3950-a2fe-f595effbf79d:
+    lastname: NVIDIAGTX950M
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - test
+  d0a93ff1-706d-3849-91d6-326df2578489:
+    lastname: juliano
+    group: B
+    subgroups: []
+    permissions: []
+  d0e4e01c-d606-3c32-b897-0b91ce49f9b7:
+    lastname: Pro_Skill
+    group: X
+    subgroups: []
+    permissions: []
+  d193675a-ab46-3a49-8ce9-e05488a84058:
+    lastname: xcrow
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+  d2038cad-48f0-3eeb-a0b0-34e596bda5ef:
+    lastname: _Phillibert
+    group: T
+    subgroups: []
+    permissions: []
+  d25369ea-2bd8-3c87-a28d-9459326657e1:
+    lastname: Skineure
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - riendutout
+  d25d5bc3-c07e-3e26-b371-ada567bd7640:
+    lastname: thebosspvp
+    group: E
+    subgroups: []
+    permissions:
+    - test
+  d3238141-f3f4-38ef-8cb8-99da9176a71e:
+    lastname: monster2hunter
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  d3920d36-112b-3ba2-90c7-0aeae20172fe:
+    lastname: AntoGamesMC
+    group: B
+    subgroups: []
+    permissions: []
+  d3ee5bb5-95cf-3db0-b737-62d03e2ffa3d:
+    lastname: NeoXTo
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  d43d8721-ac16-3928-9dea-c0006dd001c7:
+    lastname: CarotteBox
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    info:
+      suffix: ' &7[&bVIP&7]'
+  d480912b-207c-3825-935e-50933ff400cf:
+    lastname: MrMessi974
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  d4f0c487-887a-3e6a-845b-e1b67e536f7c:
+    lastname: Mentos_Fresh
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  d522fe1d-1f7f-36d4-af19-3902a4fafa58:
+    lastname: xBouxSoufrance
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - test
+  d56cc52d-7caf-3954-b1a8-6006b5ef37c9:
+    lastname: Mamene
+    group: K
+    subgroups: []
+    permissions: []
+  d65cd150-7a7c-3509-9a17-cb16cfeca26e:
+    lastname: MrSpeccy
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+  d66c600c-ba4c-3987-b3ff-8191f33dec2d:
+    lastname: _Menthor_
+    group: D
+    subgroups: []
+    permissions: []
+  d69238f2-b7ce-30b0-8262-17cd9490f29d:
+    lastname: '1337'
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.vip
+    - essentials.kits.vivp
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - permboosters.1.2
+    - riendutout
+    - some.discount.vip
+    - test
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  d6c9087c-e021-354c-8998-ac7d4bdcf40f:
+    lastname: CALINE
+    group: M
+    subgroups: []
+    permissions: []
+  d6e43f47-f69f-31b9-887f-7fc6b5103953:
+    lastname: Ice_Tea_
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.nick.color
+    info:
+      suffix: ' &c&l[&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  d72b6c3b-71be-352a-ba56-f8a623e8446e:
+    lastname: PandaMiMi
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kick
+    - essentials.mute
+    - essentials.tempban
+    - essentials.tp
+    - mineresetlite.mine.reset
+    info:
+      prefix: '&2'
+      suffix: '&a&l[&2Modo-Test&a&l]'
+  d76de544-ee6b-3920-91ad-668d788569b8:
+    lastname: UmiZen_
+    group: N
+    subgroups: []
+    permissions: []
+  d77eb79c-71d5-39ad-8502-a994a4aa900f:
+    lastname: clemnx17
+    group: B
+    subgroups: []
+    permissions: []
+  d7959d0f-c6cc-392e-b94b-77ac9e8bf6f5:
+    lastname: TheCobaye68
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  d7a0c50f-476e-346f-8c22-bb60b7527447:
+    lastname: yasinkik
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  d7c6fb00-b7d9-3725-896b-c89c3e192615:
+    lastname: MrZababou
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  d8481130-b2ea-3b0a-99c6-2808d0ae911a:
+    lastname: Sk3zze
+    group: O
+    subgroups: []
+    permissions: []
+  d887691c-7880-3acd-a9e5-7fff5e99d8bb:
+    lastname: WilkiZ
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  d89dbe26-e921-3a91-a747-3370568bc75d:
+    lastname: RubixCube31
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  d8b064c4-4d80-39df-a767-bb223ad307a9:
+    lastname: LuckyPlayers
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  d8bdf753-96e1-3c48-8e78-e920fc6e7825:
+    lastname: JeSuisUnHackeur
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  d9527d29-8b20-39b5-8f74-7eeb18d235ca:
+    lastname: MrVuvux
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  d9df2e8a-72d3-3c70-96cd-1ddb38de8048:
+    lastname: yyyyyyyuuuuupppp
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  da4fd1e8-13b3-3add-9cf9-e2d663e91e82:
+    lastname: SecondTwo_
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  da74d5a4-2cd9-3ef9-a92e-4799ce532acf:
+    lastname: kakarottof13
+    group: K
+    subgroups: []
+    permissions: []
+  da787202-2e9c-3ad8-b2c9-621c60d5b7e7:
+    lastname: SyByX_69
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.21
+    - ezprestige.prestige.22
+    - ezprestige.prestige.23
+    - ezprestige.prestige.24
+    - ezprestige.prestige.25
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - some.discount.prisonnier
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  da91130b-cf7f-3082-9dae-e5de078fcd15:
+    lastname: gary953
+    group: X
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+  dae000db-b7b9-36d2-b403-7275cd6ddb13:
+    lastname: AlexMyoutou_PvP
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  db3bbd03-4cfd-3c32-9c0d-770916822509:
+    lastname: EnderFlyZz_
+    group: Free
+    subgroups: []
+    permissions:
+    - EnderFlyZz_
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.warps.Master
+    - permboosters.3.0
+    - riendutout
+    - some.discount.master
+    - test
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  db650fe4-f7ea-3653-9ef0-1fef7378e65c:
+    lastname: FourbiOxy
+    group: Free
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - epp.use-autosmelt
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.kits.vip
+    - essentials.kits.vip+
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.21
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - some.discount.prisonnier
+    - some.discount.vip
+    - some.discount.vip+
+    - some.discount.vipp
+    - some.discount.vipplus
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  dbbf541e-aeab-3869-a7ee-d0d5c50413b6:
+    lastname: Lenetnetnez
+    group: D
+    subgroups: []
+    permissions: []
+  dcd3b853-03a8-3b2c-93df-2760bdeffbce:
+    lastname: Simon555
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  dd2bd071-3fa0-316d-90e0-879607e0c2a6:
+    lastname: Azurion974
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.feed
+    - essentials.hat
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+  dd35695d-56e2-3318-a5ec-72acb0301940:
+    lastname: CBT_MrhuppieYtb
+    group: M
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  dddab10c-aa3f-3f6f-a6bf-2dcb13c7cb73:
+    lastname: L_Homme_Nu
+    group: C
+    subgroups: []
+    permissions: []
+  de6f7f8a-5dad-3b65-9345-5a259a6cb05c:
+    lastname: Murphylechien
+    group: N
+    subgroups: []
+    permissions: []
+  df0ae148-44d4-3d95-9212-21f6cf849dca:
+    lastname: TheBr0steam
+    group: B
+    subgroups: []
+    permissions: []
+  df1a72a5-4a72-34ce-abf1-e5a61ba7491f:
+    lastname: Shawzer_
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  e019b0af-40e9-3dfb-b7c8-d8859262d4f6:
+    lastname: Azogus
+    group: Q
+    subgroups: []
+    permissions: []
+  e0b50488-e7f8-3736-a642-3c9cc587cea8:
+    lastname: LaPomme150
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  e0ef0980-2493-313e-9038-0bf615e5c878:
+    lastname: theoxan
+    group: E
+    subgroups: []
+    permissions: []
+  e1051e4b-d7df-3adf-8ac9-b08da2d3ab88:
+    lastname: Vape_LinK
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  e172ea45-aea6-38bf-b43e-38ab0b95ca97:
+    lastname: StrafeEtTuFly
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.kits.vip
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - some.discount.vip
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  e239092b-1ab2-389c-b130-48d720f3180a:
+    lastname: Samsam34
+    group: O
+    subgroups: []
+    permissions:
+    - test
+  e262c8b9-57c9-3d71-82b3-2a9a5926d7d9:
+    lastname: MqdeByShqwn_
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+  e2912448-ee46-32cb-afce-b8d26bbe4276:
+    lastname: Bananix2
+    group: B
+    subgroups: []
+    permissions: []
+  e2a11e2e-a4dc-3cdf-ac43-cfe20f4ad5ef:
+    lastname: Hidnight
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  e3003bf1-5a25-3497-9c92-4dbb73a753e0:
+    lastname: BannedForFlaying
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.nick
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - test
+  e300a686-d646-32da-87dc-8c84c9a42806:
+    lastname: CobsiHD
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  e33db953-0ea3-3bd0-9f01-a78b9d434b7a:
+    lastname: sorrow
+    group: B
+    subgroups: []
+    permissions: []
+  e481cf22-8c56-309d-9905-f8a8c2bec50c:
+    lastname: firfoux
+    group: P
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - riendutout
+  e48b1f1c-e0ee-3515-9046-a62aeb7e6444:
+    lastname: WheathyInFamous
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  e4ba30c1-d954-36f4-9bd5-104cd521e61c:
+    lastname: Milane_
+    group: B
+    subgroups: []
+    permissions: []
+  e4ce9493-d37f-3aad-9b19-bb366d06aff5:
+    lastname: FireCat02
+    group: P
+    subgroups: []
+    permissions: []
+  e4ddf339-5772-323d-ae74-dd86a5d170a8:
+    lastname: FireHand19
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  e5366c21-e71d-3999-86c7-723e81ca21c2:
+    lastname: xGamer02190
+    group: B
+    subgroups: []
+    permissions:
+    - test
+  e54bf449-4ea2-3440-a3c6-4e06fa5b6493:
+    lastname: LuluDark02
+    group: B
+    subgroups: []
+    permissions: []
+  e5e7daa7-0462-304c-ae30-6843bd6c5077:
+    lastname: MrSneakDesSneak
+    group: Q
+    subgroups: []
+    permissions: []
+  e6d76c39-3eeb-30c9-9a45-05721ea746f4:
+    lastname: polo14
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  e75f01c1-5934-3e3f-af3d-0194abd7a843:
+    lastname: FERNAND1811
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - plotme.limit.6
+    - rank.all
+    - riendutout
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  e76afa15-9005-3ce9-8e12-63b26403dd74:
+    lastname: mineduty
+    group: B
+    subgroups: []
+    permissions:
+    - test
+  e7b27d9f-be50-3e3c-ab9e-b55ed0ffbf18:
+    lastname: Dylan82290
+    group: C
+    subgroups: []
+    permissions: []
+  e80294c7-1f89-3e8d-953b-ce7e3b969066:
+    lastname: Tryhard
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  e8a26b2f-766f-358e-889b-eddccaceebea:
+    lastname: SmIke_Pvp
+    group: B
+    subgroups: []
+    permissions: []
+  e8b6318f-803b-3c31-b5f3-24362c0a399b:
+    lastname: axelalpha230065
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  e8f4d683-7486-33d1-b273-f585f43187d1:
+    lastname: SkyGrow_
+    group: J
+    subgroups: []
+    permissions: []
+  e965d005-2319-348d-b4cf-e19326de517e:
+    lastname: DarkyMouleJunior
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  e9b3bb80-47f6-3ea9-a972-7a35dbfb94ca:
+    lastname: Caillou_u
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.master
+    - essentials.nick
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.teleport.timer.bypass
+    - essentials.warps.Master
+    - some.discount.master
+    - test
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  e9c11708-bb1a-383e-8253-06401c11b683:
+    lastname: AceSc0p
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  e9ea03a0-c9f3-3ad2-a612-6b15971caab6:
+    lastname: NeVerReaCh
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.vip+
+    - essentials.nick
+    - essentials.teleport.timer.bypass
+    - some.discount.vipplus
+    info:
+      suffix: '&7 [&6VIP +&7]'
+  ea08e395-34c4-3bc0-b841-c63d1d8a1877:
+    lastname: Theo02160
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  ea307b16-c12a-399b-b45f-dd685720131b:
+    lastname: Luffylecorse
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+  ea5df844-165d-36bc-8c8f-c01a468f905b:
+    lastname: ReLaX_BACCARAT
+    group: C
+    subgroups: []
+    permissions: []
+  ea61b30c-70ce-37a4-b161-b19aeff9f62e:
+    lastname: Wina21
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - rank.all
+    - riendutout
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  ea9c4f57-04f5-3440-9aae-1fafc008160f:
+    lastname: Erisium_Azzer
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  ea9ffaec-5984-3435-a1e2-fc5941f97b2c:
+    lastname: NoXis_gamer71
+    group: Q
+    subgroups: []
+    permissions: []
+  eaa2770e-db43-343c-9c69-fd15b10e6ea6:
+    lastname: MissValley
+    group: G
+    subgroups: []
+    permissions: []
+  eab526b2-db8e-3fd6-9ee8-cdc16b9ccbba:
+    lastname: TheFighter51
+    group: B
+    subgroups: []
+    permissions: []
+  eae3dae7-1a6c-30dc-aee5-e11323d1f57f:
+    lastname: TriX_FollOoW
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  eb30249c-4eff-3705-a283-7f5f605e69df:
+    lastname: Demonis_YT
+    group: E
+    subgroups: []
+    permissions: []
+  ebf4dc7e-156d-38a5-b628-4b41a00efb47:
+    lastname: UnderTackleuR
+    group: B
+    subgroups: []
+    permissions: []
+  ecd0299c-6d4c-34c8-920d-23fa04a137b2:
+    lastname: NatwiX29
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  ed84cd40-f247-328a-a27c-41703cfa49ce:
+    lastname: Anti_NOoB33
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  ed8bbba6-d1fb-3ef8-bf27-f6d0c1a1ccbf:
+    lastname: KaFc_
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  ee03bcf7-da6e-3956-ab46-7138b721fdcf:
+    lastname: RavageurPvP
+    group: F
+    subgroups: []
+    permissions: []
+  ee47a830-d800-3f0d-8b02-e58066584ed1:
+    lastname: agustad
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.prisonnier
+    - essentials.kits.vip+
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.prisonnier
+    - rank.all
+    - some.discount.prisonnier
+    - some.discount.vip
+    - some.discount.vipp
+    - some.discount.vipplus
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  eea57ee0-a810-35f1-971a-54d1832318d7:
+    lastname: creep99
+    group: F
+    subgroups: []
+    permissions: []
+  ef374d2e-848e-3ab9-ae9f-88aab257575d:
+    lastname: qazor
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  efa11b82-c64b-34fc-b6fe-2780aa31c0bf:
+    lastname: FireFlocon_
+    group: E
+    subgroups: []
+    permissions: []
+  efc9d670-40f6-33b4-b002-b26cdaf4b001:
+    lastname: Belzebug
+    group: B
+    subgroups: []
+    permissions:
+    - test
+  efe9fefb-e138-34d4-afbd-b0d39e66db00:
+    lastname: Daynox
+    group: B
+    subgroups: []
+    permissions: []
+  f02815fb-516e-3a9c-a604-b579aaaa8705:
+    lastname: yusuf
+    group: B
+    subgroups: []
+    permissions: []
+  f03bc560-11e8-34a0-9d87-cb5fbbf97029:
+    lastname: antonio_irch
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  f0768d24-cdfd-3c02-9e18-c9d456518247:
+    lastname: pamort58
+    group: B
+    subgroups: []
+    permissions: []
+  f0c740c3-3d5a-3675-99b1-cf671e937575:
+    lastname: FUNKY66
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.hat
+    - test
+  f0df7933-df3e-3319-8fd1-4cc2536e9096:
+    lastname: Biafine
+    group: Default
+    subgroups: []
+    permissions: []
+    info:
+      suffix: '&f&l[&7&lY&c&lT&f&l]'
+  f14192b1-8f83-300b-9324-8e2f7b0fd481:
+    lastname: KheyDeCoeur
+    group: Default
+    subgroups: []
+    permissions:
+    - autosell.sellAll
+    - autosell.sellAll.*
+    - test
+  f15fbb20-11e9-367a-bebf-b549da526373:
+    lastname: lawalid54
+    group: I
+    subgroups: []
+    permissions:
+    - test
+  f19e66e6-5a02-32b5-bed6-51809c4f64c9:
+    lastname: It0XiZ
+    group: C
+    subgroups: []
+    permissions: []
+  f2247b47-5a87-3ac5-8a43-2d5e3fe22695:
+    lastname: Skyjerem
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    - permboosters.1.2
+    info:
+      suffix: '&7&l [&3VIP&7&l]'
+  f240c397-b562-3995-a47c-4fcffcdf8e46:
+    lastname: WeeTiix
+    group: M
+    subgroups: []
+    permissions: []
+  f2474f54-0dd0-3f11-b3de-7786a256ada5:
+    lastname: AIKOS_
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kit.vip
+    - essentials.kitvip
+    info:
+      suffix: '&7&l[&3VIP&7&l]'
+  f2550866-320a-3540-8b71-0c82534dfe17:
+    lastname: Demonex_8
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  f34cc675-053a-3d45-ba83-fc3a67820817:
+    lastname: OxiKing_YT
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  f37d3402-50b0-3c9c-bbfe-a97c9d297d9d:
+    lastname: valentin38200
+    group: F
+    subgroups: []
+    permissions: []
+  f3b6b31a-913c-3ab5-9912-6789f3448c71:
+    lastname: LenoxFR
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - plotme.limit.5
+    info:
+      suffix: ' &7[&6VIP+&7]'
+  f49029bf-132d-3b27-9a94-72c9e0ee09ce:
+    lastname: iLeRRoX
+    group: C
+    subgroups: []
+    permissions: []
+  f4f7ba93-9751-3727-a684-023027086dbc:
+    lastname: BigwebSvK
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  f530bec4-5117-35ff-b2da-911b9c6bb97a:
+    lastname: jejekilleur
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  f5ea6d60-de59-3526-8bfd-1d22b29dab5d:
+    lastname: StrOOmFy_CraFt85
+    group: Default
+    subgroups: []
+    permissions:
+    - epp.use-autopickup
+    - test
+  f67abb5e-ea8e-3238-aa6d-62773490186c:
+    lastname: chevalfougeux
+    group: Q
+    subgroups: []
+    permissions: []
+  f6c5dc85-684d-357b-9442-1927ede22ea6:
+    lastname: KeiNett1
+    group: Default
+    subgroups: []
+    permissions:
+    - riendutout
+  f6d471b4-1cfa-37ca-b8da-bf910a42869c:
+    lastname: Agentxel
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.nick
+    - ezprestige.prestige.1
+    - test
+  f6e142fb-5b75-3abd-bfc9-b13b70ab95b9:
+    lastname: Palor
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.kits.vip
+    info:
+      suffix: '&7[&bVIP&7]'
+  f6e60cdd-cc9b-3dc7-844e-ea15237eb0e8:
+    lastname: TH4misscelia
+    group: B
+    subgroups: []
+    permissions: []
+  f78a4beb-bc98-30f5-abf7-f89c580ff0b2:
+    lastname: juan0910
+    group: C
+    subgroups: []
+    permissions: []
+  f78cd25d-0397-3210-ba58-ef7f9d0fd799:
+    lastname: starwolf
+    group: Free
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+    - ezprestige.prestige.2
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+  f7acb985-5bcc-3ea6-9386-c352b85d922c:
+    lastname: misterio34
+    group: Z
+    subgroups: []
+    permissions:
+    - ezprestige.prestige.1
+  f83040fa-c46d-31b5-b6be-8bc77496e52f:
+    lastname: superman1999
+    group: E
+    subgroups: []
+    permissions: []
+  f86dd70a-1495-3bff-be88-103322bd76cc:
+    lastname: DoctorGaming
+    group: B
+    subgroups: []
+    permissions: []
+  f886832e-aa1c-36c7-9656-1ce06e26c50c:
+    lastname: iSwordMC
+    group: B
+    subgroups: []
+    permissions: []
+  f8a2b5f2-3d48-3e56-b999-67fedc554008:
+    lastname: DYNAMITE
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.hat
+    - essentials.nick
+    - test
+  f8c9070a-608f-3e4f-8278-67869620a09d:
+    lastname: djyoshi
+    group: Q
+    subgroups: []
+    permissions:
+    - test
+  f8cc2ec9-3b0f-340b-9e2e-6dfa5ed0982d:
+    lastname: TheBawss
+    group: M
+    subgroups: []
+    permissions: []
+  f8cd152b-93b3-3070-9a29-30e57d8a082a:
+    lastname: _jujudu35_
+    group: K
+    subgroups: []
+    permissions:
+    - test
+  f9b95795-58cb-3831-8af8-62e2d0e8411f:
+    lastname: mane88
+    group: M
+    subgroups: []
+    permissions:
+    - test
+  f9ca4e01-b179-3491-9ca3-048cbee4d674:
+    lastname: LaCopine2Layrs
+    group: T
+    subgroups: []
+    permissions: []
+  fa013cfb-0664-3cb4-a07f-79cd9d3388f4:
+    lastname: MrTock
+    group: E
+    subgroups: []
+    permissions: []
+  faf93b08-ef67-3798-af09-c89821e3942b:
+    lastname: Spitch
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - permboosters.3.0
+    - plots.plot.5
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  fb0d4652-4545-35f7-a2d7-6fc165b4a41e:
+    lastname: pologne401895
+    group: C
+    subgroups: []
+    permissions:
+    - test
+  fb453691-27a0-3ef1-bcbb-2395e355908a:
+    lastname: Erisium_Alex159
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  fb6e9dcb-7c84-3678-b9c1-2b7141634b1a:
+    lastname: Koslov615
+    group: Moderator
+    subgroups: []
+    permissions: []
+  fb7a41fd-da04-3825-8833-445e3d018bf0:
+    lastname: Djpaulcraft
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.master
+    - essentials.kits.prisonnier
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.msg.color
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.Master
+    - essentials.warps.Prisonnier
+    - permboosters.3.0
+    - rank.all
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  fbc1e9c1-cc6f-362a-8b34-e4ce8d8358b3:
+    lastname: extracraft61
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - essentials.warps.Master
+    - permboosters.3.0
+    - some.discount.master
+    - test
+    info:
+      suffix: ' &c&l[&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  fbe85f59-fe42-3a37-94e1-4d45368871de:
+    lastname: glaiveTRD
+    group: B
+    subgroups: []
+    permissions: []
+  fc663958-09d7-380b-9a41-49844bb5e4d0:
+    lastname: CubeTroy
+    group: B
+    subgroups: []
+    permissions:
+    - essentials.hat
+    - test
+  fd4ff936-ee93-3289-9381-5a27d03f7b85:
+    lastname: Erwanf72110
+    group: Free
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.chat.color
+    - essentials.enderchest
+    - essentials.feed
+    - essentials.fly
+    - essentials.hat
+    - essentials.invsee
+    - essentials.kits.master
+    - essentials.kits.prisonnier
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.skull
+    - essentials.socialspy
+    - essentials.teleport.timer.bypass
+    - essentials.tp
+    - essentials.vanish
+    - essentials.warps.Master
+    - essentials.warps.prisonnier
+    - ezprestige.prestige.1
+    - ezprestige.prestige.10
+    - ezprestige.prestige.11
+    - ezprestige.prestige.12
+    - ezprestige.prestige.13
+    - ezprestige.prestige.14
+    - ezprestige.prestige.15
+    - ezprestige.prestige.16
+    - ezprestige.prestige.17
+    - ezprestige.prestige.18
+    - ezprestige.prestige.19
+    - ezprestige.prestige.2
+    - ezprestige.prestige.20
+    - ezprestige.prestige.21
+    - ezprestige.prestige.3
+    - ezprestige.prestige.4
+    - ezprestige.prestige.5
+    - ezprestige.prestige.6
+    - ezprestige.prestige.7
+    - ezprestige.prestige.8
+    - ezprestige.prestige.9
+    - plotme.limit.6
+    - rank.all
+    - riendutout
+    - some.discount.master
+    - some.discount.prisonnier
+    - test
+    info:
+      suffix: ' &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l]
+        &a&l&k||'
+  fd71c745-227d-3d3d-957f-9f26f1f06875:
+    lastname: theking558
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  fdf51dda-1714-3099-9538-713517dc7889:
+    lastname: Crypty_
+    group: B
+    subgroups: []
+    permissions: []
+  fe7cffd7-a0d7-36b3-8bde-3e9d0af9ef9e:
+    lastname: CorBing
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  fef88ca3-4c69-311e-942d-0117e085ddee:
+    lastname: Alerko
+    group: B
+    subgroups: []
+    permissions: []
+  ff30917f-3017-3b88-af22-b61695272d89:
+    lastname: 21juliette
+    group: Default
+    subgroups: []
+    permissions:
+    - test
+  ff4cd1de-715d-3ffe-a0d4-a15b60febee5:
+    lastname: clematator13
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.back
+    - essentials.fly
+    - essentials.hat
+    - essentials.kits.master
+    - essentials.kits.vip
+    - essentials.kits.vipp
+    - essentials.nick
+    - permboosters.3.0
+    info:
+      suffix: '&c&l [&4&lM&c&la&4&ls&c&lt&c&le&4&lr&c&l]'
+  ff6877e1-8da3-3066-9941-e047131040d8:
+    lastname: matheo03
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.fly
+    - essentials.nick
+    - test
+  KHobbits:
+    group: Default
+    subgroups: []
+    permissions:
+    - groupmanager.noofflineperms
+  snowleo:
+    group: Default
+    subgroups: []
+    permissions:
+    - groupmanager.noofflineperms

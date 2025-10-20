@@ -1,0 +1,343 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  # name - appears as the title - REQUIRED
+  name: '&d&lKITS'
+
+  # rows - the number of rows of the chest - REQUIRED
+  rows: 5
+
+  # command - OPTIONAL (you can remove this or set it to '')
+  # Bind multiple commands using ; (command: 'menu; m; me')
+  command: 'kit; kits'
+
+  # This command command will be execute when the menu is opened.
+  # Supports all the icon command types.
+  open-action: 'sound: portal_travel;'
+
+  # open-with-item - OPTIONAL
+  # The menu will open only right-clicking with orange wool [35:1]
+  open-with-item:
+    id: 170
+    left-click: false
+    right-click: false
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+kit-starter:
+  COMMAND: 'ekit starter'
+  NAME: '&b&lKit Starter'
+  LORE:
+    - '&7(&b&lToutes les semaines&7)'
+  ID: diamond pickaxe
+  POSITION-X: 2
+  POSITION-Y: 2
+  
+  
+kit-vip:
+  COMMAND: 'ekit vip'
+  NAME: '&b&lKit Vip'
+  ENCHANTMENT: 'sharpness, 1'
+  LORE:
+    - '&7(&b&lToutes les semaines&7)'
+  ID: diamond pickaxe
+  POSITION-X: 3
+  POSITION-Y: 2
+  
+kit-vip+:
+  COMMAND: 'ekit vip+'
+  NAME: '&b&lKit Vip+'
+  ENCHANTMENT: 'sharpness, 2'
+  LORE:
+    - '&7(&b&lToutes les semaines&7)'
+  ID: diamond pickaxe
+  POSITION-X: 4
+  POSITION-Y: 2
+ 
+kit-master:
+  COMMAND: 'ekit master'
+  NAME: '&b&lKit Master'
+  ENCHANTMENT: 'sharpness, 3'
+  LORE:
+    - '&7(&b&lToutes les semaines&7)'
+  ID: diamond pickaxe
+  POSITION-X: 2
+  POSITION-Y: 3
+  
+kit-prisonnier:
+  COMMAND: 'ekit prisonnier'
+  NAME: '&b&lKit Prisonnier'
+  ENCHANTMENT: 'sharpness, 3'
+  LORE:
+    - '&7(&b&lToutes les semaines&7)'
+  ID: diamond pickaxe
+  POSITION-X: 3
+  POSITION-Y: 3
+
+
+kit-pvp:
+  COMMAND: 'ekit pvp'
+  NAME: '&b&lKit PvP'
+  LORE:
+    - '&7(&b&lToutes les semaines&7)'
+  ID: diamond sword
+  POSITION-X: 8
+  POSITION-Y: 2
+  
+  
+kit-food:
+  COMMAND: 'ekit food'
+  NAME: '&b&lKit Nourriture'
+  LORE:
+    - '&7(&b&lToutes les heures&7)'
+  ID: steak
+  POSITION-X: 5
+  POSITION-Y: 2
+  
+  
+1:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 9
+  POSITION-Y: 5
+
+
+2:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 8
+  POSITION-Y: 5
+
+
+3:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 7
+  POSITION-Y: 5
+
+
+4:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 6
+  POSITION-Y: 5
+
+
+5:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 5
+  POSITION-Y: 5
+
+
+6:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 4
+  POSITION-Y: 5
+
+
+7:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 3
+  POSITION-Y: 5
+
+
+8:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 2
+  POSITION-Y: 5
+
+
+9:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 1
+  POSITION-Y: 5
+
+
+10:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 9
+  POSITION-Y: 1
+
+
+11:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 8
+  POSITION-Y: 1
+
+
+12:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 7
+  POSITION-Y: 1
+
+
+13:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 6
+  POSITION-Y: 1
+
+
+14:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 5
+  POSITION-Y: 1
+
+
+15:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 4
+  POSITION-Y: 1
+
+
+16:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 3
+  POSITION-Y: 1
+
+
+17:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 2
+  POSITION-Y: 1
+  
+82:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 1
+  POSITION-Y: 3
+
+  
+84:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 1
+  POSITION-Y: 4  
+
+  
+86:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 9
+  POSITION-Y: 3  
+  
+  
+34:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 9
+  POSITION-Y: 4  
+
+18:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 1
+  POSITION-Y: 1
+
+
+19:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 1
+  POSITION-Y: 2
+
+
+20:
+  COMMAND: ''
+  NAME: ''
+  LORE:
+    - ''
+  ID: Iron Bars
+  POSITION-X: 9
+  POSITION-Y: 2

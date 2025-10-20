@@ -1,0 +1,18 @@
+mine:
+  ==: com.koletar.jj.mineresetlite.Mine
+  resetDelay: 1
+  surface: ''
+  maxZ: -61
+  maxY: 77
+  maxX: 108
+  fillMode: false
+  world: MineWorld
+  minY: 41
+  resetWarnings: []
+  minX: 88
+  composition:
+    '133:0': 1.0
+  name: Prisonnier
+  resetClock: 1
+  minZ: -77
+  isSilent: true

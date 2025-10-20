@@ -1,0 +1,17 @@
+mine:
+  ==: com.koletar.jj.mineresetlite.Mine
+  resetDelay: 0
+  surface: ''
+  maxZ: -67
+  maxY: 28
+  maxX: -275
+  fillMode: false
+  world: MineWorld
+  minY: 4
+  resetWarnings: []
+  minX: -303
+  composition: {}
+  name: emeraldore 100%
+  resetClock: 0
+  minZ: -95
+  isSilent: false

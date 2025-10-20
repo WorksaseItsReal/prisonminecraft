@@ -1,0 +1,366 @@
+# 
+# +------------------------------------------------------+ #
+# |                       Notes                          | #
+# +------------------------------------------------------+ #
+ops-name-color: ''
+nickname-prefix: ''
+max-nick-length: 40
+change-displayname: true
+change-playerlist: false
+teleport-safety: true
+teleport-cooldown: 2
+teleport-delay: 4
+teleport-invulnerability: 0
+heal-cooldown: 60
+permission-based-item-spawn: false
+spawnmob-limit: 10
+warn-on-smite: true
+socialspy-commands:
+- msg
+- w
+- r
+- mail
+- m
+- t
+- whisper
+- emsg
+- tell
+- er
+- reply
+- ereply
+- email
+- action
+- describe
+- eme
+- eaction
+- edescribe
+- etell
+- ewhisper
+- pm
+player-commands:
+- afk
+- afk.auto
+- back
+- back.ondeath
+- balance
+- balance.others
+- balancetop
+- build
+- chat.color
+- chat.format
+- chat.shout
+- chat.question
+- clearinventory
+- compass
+- depth
+- delhome
+- getpos
+- geoip.show
+- help
+- helpop
+- home
+- home.others
+- ignore
+- info
+- itemdb
+- kit
+- kits.tools
+- list
+- mail
+- mail.send
+- me
+- motd
+- msg
+- msg.color
+- nick
+- near
+- pay
+- ping
+- protect
+- r
+- rules
+- realname
+- seen
+- sell
+- sethome
+- setxmpp
+- signs.create.protection
+- signs.create.trade
+- signs.break.protection
+- signs.break.trade
+- signs.use.balance
+- signs.use.buy
+- signs.use.disposal
+- signs.use.enchant
+- signs.use.free
+- signs.use.gamemode
+- signs.use.heal
+- signs.use.info
+- signs.use.kit
+- signs.use.mail
+- signs.use.protection
+- signs.use.repair
+- signs.use.sell
+- signs.use.time
+- signs.use.trade
+- signs.use.warp
+- signs.use.weather
+- spawn
+- suicide
+- time
+- tpa
+- tpaccept
+- tpahere
+- tpdeny
+- warp
+- warp.list
+- world
+- worth
+- xmpp
+kits:
+  PVP:
+    delay: 172800
+    items:
+    - 276 1 sharpness:5 unbreaking:3 name:&8(&aPVP&8)
+    - 310 1 protection:5 unbreaking:3 name:&8(&aPVP&8)
+    - 311 1 protection:5 unbreaking:3 name:&8(&aPVP&8)
+    - 312 1 protection:5 unbreaking:3 name:&8(&aPVP&8)
+    - 313 1 protection:5 unbreaking:3 name:&8(&aPVP&8)
+    - 322:1 1
+  Plots:
+    delay: -1
+    items:
+    - 326 2
+    - 327 2
+    - 338 10
+    - 295 10
+    - 4 128
+    - 57 1
+    - 89 16
+    - 54 16
+  Pickaxe:
+    delay: -1
+    items:
+    - 278 1 efficiency:10 unbreaking:10 fortune:10 name:&8(&aExtra&7&lPickaxe&8)
+  Food:
+    delay: 3600
+    items:
+    - 364 64 unbreaking:10 name:&D&lFOOD
+  Starter:
+    delay: 1500
+    items:
+    - 310 1 protection:7 unbreaking:5
+    - 311 1 protection:7 unbreaking:5
+    - 312 1 protection:7 unbreaking:5
+    - 313 1 protection:7 unbreaking:5
+    - 276 1 sharpness:7 unbreaking:5
+    - 278 1 efficiency:12 unbreaking:12 loot_bonus_blocks:20
+    - 279 1 efficiency:12 unbreaking:12
+    - 277 1 efficiency:12 unbreaking:12
+    - 322:1 2
+  Vip:
+    delay: 1500
+    items:
+    - 310 1 protection:12 unbreaking:7
+    - 311 1 protection:12 unbreaking:7
+    - 312 1 protection:12 unbreaking:7
+    - 313 1 protection:12 unbreaking:7
+    - 276 1 sharpness:12 unbreaking:7
+    - 278 1 efficiency:20 unbreaking:14 loot_bonus_blocks:60
+    - 279 1 efficiency:16 unbreaking:14
+    - 277 1 efficiency:16 unbreaking:14
+    - 322:1 5
+  VIP+:
+    delay: 1500
+    items:
+    - 310:0 1 protection_environmental:16 durability:10
+    - 311:0 1 protection_environmental:16 durability:10
+    - 312:0 1 protection_environmental:16 durability:10
+    - 313:0 1 protection_environmental:16 durability:10
+    - 276:0 1 damage_all:15 durability:10
+    - 278:0 1 dig_speed:30 durability:18 loot_bonus_blocks:100
+    - 279:0 1 dig_speed:30 durability:18
+    - 277:0 1 dig_speed:30 durability:18
+    - 322:1 12
+  Master:
+    delay: 1500
+    items:
+    - 310:0 1 protection_environmental:25 durability:10
+    - 311:0 1 protection_environmental:25 durability:10
+    - 312:0 1 protection_environmental:25 durability:10
+    - 313:0 1 protection_environmental:25 durability:10
+    - 276:0 1 damage_all:19 durability:10
+    - 278:0 1 dig_speed:40 durability:18 loot_bonus_blocks:150
+    - 279:0 1 dig_speed:30 durability:18
+    - 277:0 1 dig_speed:30 durability:18
+    - 322:1 12
+  Prisonnier:
+    delay: 1500
+    items:
+    - 310:0 1 protection_environmental:40 durability:10
+    - 311:0 1 protection_environmental:40 durability:10
+    - 312:0 1 protection_environmental:40 durability:10
+    - 313:0 1 protection_environmental:40 durability:10
+    - 276:0 1 damage_all:30 durability:10
+    - 278:0 1 dig_speed:50 durability:40 loot_bonus_blocks:200
+    - 279:0 1 dig_speed:30 durability:18
+    - 277:0 1 dig_speed:30 durability:18
+    - 322:1 12
+enabledSigns:
+- color
+- balance
+- buy
+- sell
+- trade
+- free
+- disposal
+- warp
+- kit
+- mail
+- enchant
+- gamemode
+- heal
+- info
+- spawnmob
+- repair
+- time
+- weather
+sign-use-per-second: 4
+backup:
+  interval: 30
+per-warp-permission: true
+list:
+  Staff: owner admin moderator
+  Admin: owner admin
+  Players: Default b c d e f g h i j k l m n o p q r s t u v w x y z
+debug: false
+remove-god-on-disconnect: false
+auto-afk: -1
+auto-afk-kick: -1
+freeze-afk-players: false
+disable-item-pickup-while-afk: false
+cancel-afk-on-interact: true
+cancel-afk-on-move: true
+death-messages: true
+allow-silent-join-quit: false
+custom-join-message: '&7&l>&a&l>&7&l> {USERNAME} &avient de se connecter.'
+custom-quit-message: '&7&l>&c&l>&7&l> {USERNAME} &cvient de se déconnecter.'
+world-teleport-permissions: false
+default-stack-size: -1
+oversized-stacksize: 64
+repair-enchanted: true
+unsafe-enchantments: true
+register-back-in-listener: false
+login-attack-delay: 5
+max-fly-speed: 0.8
+max-walk-speed: 0.8
+mails-per-minute: 1000
+max-tempban-time: -1
+update-bed-at-daytime: true
+world-home-permissions: false
+sethome-multiple:
+  default: 3
+  vip: 5
+  staff: 10
+tpa-accept-cancellation: 120
+starting-balance: 0
+currency-symbol: $
+max-money: 10000000000000000000000000000
+min-money: 0
+economy-log-enabled: false
+non-ess-in-help: true
+hide-permissionless-help: true
+chat:
+  radius: 0
+  format: '{prestige}&7 {DISPLAYNAME} &7»&f {MESSAGE}'
+  group-formats:
+    Owner: '{DISPLAYNAME} &e➠&f {MESSAGE}'
+    Admin: '{DISPLAYNAME} &e➠&f {MESSAGE}'
+protect:
+  prevent:
+    lava-flow: false
+    water-flow: false
+    water-bucket-flow: false
+    fire-spread: true
+    lava-fire-spread: true
+    flint-fire: false
+    lightning-fire-spread: true
+    portal-creation: false
+    tnt-explosion: false
+    tnt-playerdamage: false
+    tnt-minecart-explosion: false
+    tnt-minecart-playerdamage: false
+    fireball-explosion: false
+    fireball-fire: false
+    fireball-playerdamage: false
+    witherskull-explosion: false
+    witherskull-playerdamage: false
+    wither-spawnexplosion: false
+    wither-blockreplace: false
+    creeper-explosion: false
+    creeper-playerdamage: false
+    creeper-blockdamage: false
+    enderdragon-blockdamage: true
+    enderman-pickup: false
+    villager-death: false
+    entitytarget: false
+    spawn:
+      creeper: false
+      skeleton: false
+      spider: false
+      giant: false
+      zombie: false
+      slime: false
+      ghast: false
+      pig_zombie: false
+      enderman: false
+      cave_spider: false
+      silverfish: false
+      blaze: false
+      magma_cube: false
+      ender_dragon: false
+      pig: false
+      sheep: false
+      cow: false
+      chicken: false
+      squid: false
+      wolf: false
+      mushroom_cow: false
+      snowman: false
+      ocelot: false
+      iron_golem: false
+      villager: false
+      wither: false
+      bat: false
+      witch: false
+      horse: false
+  creeper:
+    max-height: -1
+  disable:
+    fall: false
+    pvp: false
+    drown: false
+    suffocate: false
+    lavadmg: false
+    projectiles: false
+    contactdmg: false
+    firedmg: false
+    lightning: false
+    wither: false
+    weather:
+      storm: false
+      thunder: false
+      lightning: false
+    build: true
+    use: true
+    warn-on-build-disallow: true
+  alert:
+    on-use: 327
+  blacklist:
+    usage: 327
+newbies:
+  announce-format: '&b&lBienvenue à {DISPLAYNAME} &b&lsur &d&lMinestia&b&l (OpPrison)!'
+  spawnpoint: newbies
+  kit: starter
+respawn-listener-priority: high
+respawn-at-home: false

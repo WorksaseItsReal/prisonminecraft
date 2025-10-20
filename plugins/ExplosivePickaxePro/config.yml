@@ -1,0 +1,100 @@
+##############################################################
+# +--------------------------------------------------------+ #
+# |                  ExplosivePickaxePro                   | #
+# +                      config.yml                        + #
+# |               Created by LegendBuilders                + #
+# +--------------------------------------------------------+ #
+##############################################################  
+
+ ############################################################
+ # +------------------------------------------------------+ #
+ # |                     Messages                         | #
+ # +------------------------------------------------------+ #
+ ############################################################
+
+prefix: '&6&lEPP>>'
+no-perm: '&cYou dont have permission to this command!'
+pickaxe-in-hand: '&cYou need a pickaxe in your hand!'
+
+ ############################################################
+ # +------------------------------------------------------+ #
+ # |                     BroadCast                        | #
+ # +------------------------------------------------------+ #
+ ############################################################
+ 
+use-broadcast-on-enchant: true
+broadcast-epp1: '&a&l%player% &r&6just bought explosion &alevel 1'
+broadcast-epp2: '&a&l%player% &r&6just bought explosion &alevel 2'
+broadcast-epp3: '&a&l%player% &r&6just bought explosion &alevel 3'
+broadcast-epp4: '&a&l%player% &r&6just bought explosion &alevel 4'
+broadcast-epp5: '&a&l%player% &r&6just bought explosion &alevel 5'
+broadcast-epp6: '&a&l%player% &r&6just bought explosion &alevel 6'
+broadcast-epp7: '&a&l%player% &r&6just bought explosion &alevel 7'
+broadcast-epp8: '&a&l%player% &r&6just bought explosion &alevel 8'
+broadcast-epp9: '&a&l%player% &r&6just bought explosion &alevel 9'
+broadcast-epp10: '&a&l%player% &r&6just bought explosion &alevel 10'
+
+ ############################################################
+ # +------------------------------------------------------+ #
+ # |                   Pickaxe Names                      | #
+ # +------------------------------------------------------+ #
+ ############################################################
+
+pickaxe-name-1: '&9E&fx&9p&fl&9o&fs&9i&fv&9e &fP&9i&fc&9k&fa&9x&fe &9I'
+pickaxe-name-2: '&9E&fx&9p&fl&9o&fs&9i&fv&9e &fP&9i&fc&9k&fa&9x&fe &9II'
+pickaxe-name-3: '&9E&fx&9p&fl&9o&fs&9i&fv&9e &fP&9i&fc&9k&fa&9x&fe &9III'
+pickaxe-name-4: '&9E&fx&9p&fl&9o&fs&9i&fv&9e &fP&9i&fc&9k&fa&9x&fe &9IV'
+pickaxe-name-5: '&9E&fx&9p&fl&9o&fs&9i&fv&9e &fP&9i&fc&9k&fa&9x&fe &9V'
+pickaxe-name-6: '&9E&fx&9p&fl&9o&fs&9i&fv&9e &fP&9i&fc&9k&fa&9x&fe &9VI'
+pickaxe-name-7: '&9E&fx&9p&fl&9o&fs&9i&fv&9e &fP&9i&fc&9k&fa&9x&fe &9VII'
+pickaxe-name-8: '&9E&fx&9p&fl&9o&fs&9i&fv&9e &fP&9i&fc&9k&fa&9x&fe &9VIII'
+pickaxe-name-9: '&9E&fx&9p&fl&9o&fs&9i&fv&9e &fP&9i&fc&9k&fa&9x&fe &9IX'
+pickaxe-name-10: '&9E&fx&9p&fl&9o&fs&9i&fv&9e &fP&9i&fc&9k&fa&9x&fe &9X'
+
+ ############################################################
+ # +------------------------------------------------------+ #
+ # |                     Blacklist                        | #
+ # +------------------------------------------------------+ #
+ ############################################################
+ 
+#Blocks that Doesn't Broke Using Explosion
+blacklistedblocks:
+      - 7
+  
+ ############################################################
+ # +------------------------------------------------------+ #
+ # |                    AutoPickup                        | #
+ # +------------------------------------------------------+ #
+ ############################################################
+ 
+use-autopickup: true 
+
+ ############################################################
+ # +------------------------------------------------------+ #
+ # |                     AutoSmelt                        | #
+ # +------------------------------------------------------+ #
+ ############################################################
+ 
+use-autosmelt: true 
+
+ ############################################################
+ # +------------------------------------------------------+ #
+ # |                     Particles                        | #
+ # +------------------------------------------------------+ #
+ ############################################################
+
+use-particles-on-enchant: true
+use-flame-on-enchant: true
+use-firework-spark-on-enchant: true
+use-portal-on-enchant: false
+use-lava-on-enchant: false
+use-happy-villager-on-enchant: false
+
+ ############################################################
+ # +------------------------------------------------------+ #
+ # |                 Explosion chance                     | #
+ # +------------------------------------------------------+ #
+ ############################################################
+
+#100 is always, 0 is never.
+explosion-chance: 100

@@ -1,0 +1,28 @@
+# MessageAnnouncer v1.5 Main configuration
+deluxechat_placeholders: false
+announcer_enabled: true
+announcer_random: true
+announce_interval: 60
+sound:
+  enabled: true
+  sound_name: NOTE_PLING
+  volume: 10
+  pitch: 1
+interval_announcement_list:
+- 1
+- 2
+- 3
+announcements:
+  '1':
+  - '{"text": "&7&m-------------------------------------"}'
+  - '{"text": "      &d&lBienvenue sur Minestia !"}'
+  - '{"text": "&d&lVous êtes sur le serveur &5&lPrison &d&l!"}'
+  - '{"text": "&7&m-------------------------------------"}'
+  '2':
+  - '{"text": "&7&m-------------------------------------"}'
+  - '{"text": "&d&lVisitez notre site: https://minestia.fr"}'
+  - '{"text": "&7&m-------------------------------------"}'
+  '3':
+  - '{"text": "&7&m-------------------------------------"}'
+  - '{"text": "&d&lDes grades sont disponibles sur &5&lhttps://minestia.fr !"}'
+  - '{"text": "&7&m-------------------------------------"}'

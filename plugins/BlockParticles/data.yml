@@ -1,0 +1,37 @@
+Locations:
+  Arank:
+    World: world
+    X: 51
+    Y: 80
+    Z: -135
+    Particle: Spiral
+  Asell:
+    World: world
+    X: 51
+    Y: 80
+    Z: -137
+    Particle: Spiral
+  coffre:
+    World: world
+    X: 87
+    Y: 82
+    Z: -136
+    Particle: magic
+  hype:
+    World: world
+    X: 87
+    Y: 81
+    Z: -136
+    Particle: Spiral
+  prems:
+    World: world
+    X: 74
+    Y: 81
+    Z: -136
+    Particle: doublespiral
+  Lol:
+    World: world
+    X: 78
+    Y: 79
+    Z: -131
+    Particle: Spiral

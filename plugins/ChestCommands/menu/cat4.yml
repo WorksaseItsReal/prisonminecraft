@@ -1,0 +1,364 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  # name - appears as the title - REQUIRED
+  name: '&6&lSpawner'
+
+  # rows - the number of rows of the chest - REQUIRED
+  rows: 6
+
+  # command - OPTIONAL (you can remove this or set it to '')
+  # Bind multiple commands using ; (command: 'menu; m; me')
+  command: 'menucategorieune'
+
+  # auto-refresh - OPTIONAL
+  # How frequently the menu will be refreshed, in seconds.
+  # Useful if you have variables in items' descriptions.
+  auto-refresh: 5
+
+  # This command command will be execute when the menu is opened.
+  # Supports all the icon command types.
+  open-action: 'sound: note pling;'
+
+  # open-with-item - OPTIONAL
+  # The menu will open only right-clicking with orange wool [35:1]
+  open-with-item:
+    id: bedrock
+    left-click: false
+    right-click: false
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+obj:
+  COMMAND: 'buyitem @13'
+  NAME: '&c&lSpawner Zombie'
+  LORE:
+    - 'Prix : &c200 &7Points Boutique'
+  ID: 52
+  AMOUNT: 1
+  POSITION-X: 3
+  POSITION-Y: 2
+obj2:
+  COMMAND: 'buyitem @14'
+  NAME: '&c&lSpawner Squelette'
+  LORE:
+    - 'Prix : &c200 &7Points Boutique'
+  ID: 52
+  AMOUNT: 1
+  POSITION-X: 4
+  POSITION-Y: 2
+obj3:
+  COMMAND: 'buyitem @15'
+  NAME: '&c&lSpawner Araignee'
+  LORE:
+    - 'Prix : &c200 &7Points Boutique'
+  ID: 52
+  AMOUNT: 1
+  POSITION-X: 5
+  POSITION-Y: 2
+obj4:
+  COMMAND: 'buyitem @16'
+  NAME: '&c&lSpawner Creeper'
+  LORE:
+    - 'Prix : &c250 &7Points Boutique'
+  ID: 52
+  AMOUNT: 1
+  POSITION-X: 6
+  POSITION-Y: 2
+obj5:
+  COMMAND: 'buyitem @17'
+  NAME: '&c&lSpawner Sorciere'
+  LORE:
+    - 'Prix : &c250 &7Points Boutique'
+  ID: 52
+  AMOUNT: 1
+  POSITION-X: 7
+  POSITION-Y: 2
+obj6:
+  COMMAND: 'buyitem @25'
+  NAME: '&c&lSpawner Cochon Zombie'
+  LORE:
+    - 'Prix : &c250 &7Points Boutique'
+  ID: 52
+  AMOUNT: 1
+  POSITION-X: 4
+  POSITION-Y: 3
+obj7:
+  COMMAND: 'buyitem @26'
+  NAME: '&c&lSpawner Vache'
+  LORE:
+    - 'Prix : &c200 &7Points Boutique'
+  ID: 52
+  AMOUNT: 1
+  POSITION-X: 5
+  POSITION-Y: 3
+obj8:
+  COMMAND: 'buyitem @27'
+  NAME: '&c&lSpawner Cochon'
+  LORE:
+    - 'Prix : &c200 &7Points Boutique'
+  ID: 52
+  AMOUNT: 1
+  POSITION-X: 6
+  POSITION-Y: 3
+points:
+  COMMAND: 'getcredit'
+  NAME: '&c&lMes Points'
+  LORE:
+    - 'Clique ici pour voir ton nombre'
+    - 'de points boutiques'
+  ID: 399
+  AMOUNT: 1
+  POSITION-X: 7
+  POSITION-Y: 5
+quitter:
+  COMMAND: ''
+  NAME: '&4&lQuitter'
+  LORE:
+    - 'Fermer le Menu'
+  ID: 166
+  AMOUNT: 1
+  POSITION-X: 5
+  POSITION-Y: 5
+pane1:
+  NAME: ''
+  ID: 160
+  AMOUNT: 1
+  POSITION-X: 2
+  POSITION-Y: 2
+pane2:
+  NAME: ''
+  ID: 160
+  AMOUNT: 1
+  POSITION-X: 2
+  POSITION-Y: 3
+pane3:
+  NAME: ''
+  ID: 160
+  AMOUNT: 1
+  POSITION-X: 2
+  POSITION-Y: 4
+pane4:
+  NAME: ''
+  ID: 160
+  AMOUNT: 1
+  POSITION-X: 2
+  POSITION-Y: 5
+pane5:
+  NAME: ''
+  ID: 160
+  AMOUNT: 1
+  POSITION-X: 8
+  POSITION-Y: 2
+pane6:
+  NAME: ''
+  ID: 160
+  AMOUNT: 1
+  POSITION-X: 8
+  POSITION-Y: 3
+pane7:
+  NAME: ''
+  ID: 160
+  AMOUNT: 1
+  POSITION-X: 8
+  POSITION-Y: 4
+pane8:
+  NAME: ''
+  ID: 160
+  AMOUNT: 1
+  POSITION-X: 8
+  POSITION-Y: 5
+  
+pane9:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 1
+  POSITION-Y: 1
+pane10:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 9
+  POSITION-Y: 2
+pane11:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 4
+  POSITION-Y: 6
+pane12:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 2
+  POSITION-Y: 1
+pane13:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 3
+  POSITION-Y: 6
+pane14:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 9
+  POSITION-Y: 3
+pane15:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 3
+  POSITION-Y: 1
+pane16:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 9
+  POSITION-Y: 4
+pane17:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 2
+  POSITION-Y: 6
+pane18:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 4
+  POSITION-Y: 1
+pane19:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 9
+  POSITION-Y: 5
+pane20:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 1
+  POSITION-Y: 6
+pane21:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 5
+  POSITION-Y: 1
+pane22:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 9
+  POSITION-Y: 6
+pane23:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 1
+  POSITION-Y: 5
+pane24:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 6
+  POSITION-Y: 1
+pane25:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 8
+  POSITION-Y: 6
+pane26:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 1
+  POSITION-Y: 4
+pane27:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 7
+  POSITION-Y: 1
+pane28:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 1
+  POSITION-Y: 3
+pane29:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 7
+  POSITION-Y: 6
+pane30:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 8
+  POSITION-Y: 1
+pane31:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 1
+  POSITION-Y: 2
+pane32:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 6
+  POSITION-Y: 6
+pane33:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 9
+  POSITION-Y: 1
+pane34:
+  NAME: ''
+  ID: 160
+  DATA-VALUE: 4
+  AMOUNT: 1
+  POSITION-X: 5
+  POSITION-Y: 6

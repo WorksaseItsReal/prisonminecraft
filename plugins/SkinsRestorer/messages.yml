@@ -1,0 +1,66 @@
+NOT_PLAYER: '&cYou need to be a player!'
+NOT_ONLINE: '&cPlayer is not online!'
+NO_SKIN: '&9You don''t have anything to clear.'
+SKIN_CHANGE_SKIN_DATA_CLEARED: '&9Your skin data has been removed.'
+SKIN_COOLDOWN: '&cYou can change your skin only once per %s seconds.'
+SKIN_CHANGE_SUCCESS: '&9Your skin has been updated.'
+SKIN_CLEAR_SUCCESS: '&9Your skin has been removed.'
+SKIN_CHANGE_SUCCESS_DATABASE: '&9Your skin has been updated from database.'
+PLAYER_HAS_NO_PERMISSION: '&cYou don''t have permission to do this.'
+SKIN_DISABLED: '&cThis skin is disabled by an Administrator.'
+UNKNOWN_COMMAND: Unknown command. Type "/help" for help.
+ALT_API_FAILED: '&cAPI is overloaded, please try again later!'
+NOT_PREMIUM: '&cPremium player with that name does not exist.'
+RATE_LIMITED: '&cRate limited. Please wait 10 minutes before requesting the same skin
+  again.'
+GENERIC_ERROR: '&cAn error occured while requesting skin data.'
+SKIN_DATA_DROPPED: '&9Skin data for player %player dropped.'
+SKIN_DATA_SAVED: '&9Skin data saved successfully.'
+SKIN_DATA_UPDATED: '&9Skin data updated.'
+PLAYER_HELP: |-
+  &e&m-------------&r&8[ &aSkinsRestorer &8]&e&m-------------&r
+   &9/skin <skinname> &f-&a Sets your skin.
+   &9/clearskin &f-&a Removes your skin.
+ADMIN_SET_SKIN: You set %player''s skin.
+ADMIN_HELP: |-
+  &a&m-------------&r&8[ &9SkinsRestorer Admin &8]&a&m-------------&r
+   &9/skinsrestorer set <player> <skin name> &9-&a Sets Player's skin.
+  &9/skinsrestorer drop <player> &9-&a Drops player skin data.
+   &9/skinsrestorer debug &9- &aCreates a debug.txt file for reporting issues
+   &9/skinsrestorer reload &9- &aReloads the config and locale
+   &9/skinsrestorer reloadskins &9- &aReloads the skins menu
+   &9/skinsrestorer props [player] &9- &aReloads the config and locale
+RELOAD: '&9Config and Locale has been reloaded!'
+RELOAD_SKINS: '&9The skins menu has been reloaded!'
+NO_SKIN_DATA: '&9No skin data!'
+OUTDATED: "&4You are running an outdated version of SKINSRESTORER!\n&cPlease update\
+  \ to latest version on Spigot: \n&ehttps://www.spigotmc.org/resources/skinsrestorer.2124/"
+SR_LINE: '&7&m----------------------------------------'
+HELP_PLAYER: |2-
+    &2&lSkinsRestorer &7- &f&lv%ver%
+     &2/skin set <skinname> &7-&f Changes your skin.
+      &2/skin <skinname> &7-&f Shortened version of "/skin set".
+      &2/skin clear &7-&f Clears your skin.
+HELP_SR: '    &2/sr &7- &fDisplay admin commands.'
+SKIN_COOLDOWN_NEW: '&e[&2SkinsRestorer&e] &4Error&8: &cYou can change your skin again
+  in &e%s &cseconds.'
+SKIN_CLEAR_ISSUER: '&e[&2SkinsRestorer&e] &2Skin cleared for player %player.'
+HELP_ADMIN: |2-
+    &2&lSkinsRestorer &7- &f&lv%ver% &c&lAdmin
+
+     &2/sr config &7- &fhelp page for usefull in game config settings
+      &2/sr set <player> <skin name> &7- &fChanges the skin of a player..
+      &2/sr drop <player> &7- &fDrops player skin data.
+      &2/sr clear <player> &7- &fClears player data.
+      &2/sr reload &7- &fReloads the config and locale
+      &2/sr props [player] &7- &fDisplays the players actual skin as properties
+INVALID_PLAYER: '&e[&2SkinsRestorer&e] &4Error&8: &c%player is not a valid username.'
+STATUS_OK: '&e[&2SkinsRestorer&e] &2Mojang API connection successful!'
+WAIT_A_MINUTE: '&e[&2SkinsRestorer&e] &4Error&8: &cPlease wait a minute before requesting
+  that skin again. (Rate Limited)'
+MENU_OPEN: '&2Opening the skins menu...'
+PLAYERS_ONLY: '&4These commands are only for players!'
+NEXT_PAGE: '&a&l»&7 Next Page&a&l »'
+PREVIOUS_PAGE: '&e&l»&7 Previous Page&e&l «'
+REMOVE_SKIN: '&c&l»&7 Remove Skin&c&l »'
+SELECT_SKIN: '&2Click to select this skin'

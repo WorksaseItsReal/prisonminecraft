@@ -1,0 +1,367 @@
+# EZPrestige prestiges file
+# 
+# YOU MUST INCLUDE A COMMAND TO ADD THE PERMISSION
+# ezprestige.prestige.<prestige> TO THE PLAYER IN ORDER FOR
+# EZPrestige TO KNOW WHAT PRESTIGE A PLAYER IS
+# IN EVERY prestige_commands LIST
+# 
+# Prestige format:
+# 
+# prestiges:
+#   <prestigeName>:
+#     prestige: <number> MUST START AT 1, NO DUPLICATE NUMBERS OR SKIPPING
+#     cost: <amount>
+#     display_tag: <prefix>
+#     prestige_commands:
+#     - <commands here>
+# 
+# Use {prestige} in your chat formatting plugin to show the 
+# display_tag if a player has a Prestige!
+# 
+# valid placeholders for prestige_commands: 
+# %cost% - cost to prestige
+# %balance% - players balance
+# %prestige% - next prestige number
+# %displaytag% - next prestige displaytag
+# %prestigerank% - rank player needs to be to use /prestige
+# %rank% - players permission group
+prestiges:
+  prestige1:
+    prestige: 1
+    cost: 100000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.1
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&8[&c1&8]'
+  prestige2:
+    prestige: 2
+    cost: 200000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.2
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&8[&c2&8]'
+  prestige3:
+    prestige: 3
+    cost: 300000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.3
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&8[&63&8]'
+  prestige4:
+    prestige: 4
+    cost: 400000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.4
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&8[&e4&8]'
+  prestige5:
+    prestige: 5
+    cost: 500000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.5
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&8[&e5&8]'
+  prestige6:
+    prestige: 6
+    cost: 600000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.6
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&8[&36&8]'
+  prestige7:
+    prestige: 7
+    cost: 700000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.7
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&8[&57&8]'
+  prestige8:
+    prestige: 8
+    cost: 800000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.8
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&8[&98&8]'
+  prestige9:
+    prestige: 9
+    cost: 1000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.9
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&8[&e9&8]'
+  prestige10:
+    prestige: 10
+    cost: 5000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.10
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lau plus au Prestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&4[&c&l10&4]'
+  prestige11:
+    prestige: 11
+    cost: 20000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.11
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&c&l[&f&lS&e&l1&c&l]'
+  prestige12:
+    prestige: 12
+    cost: 50000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.12
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&c&l[&f&lS&e&l2&c&l]'
+  prestige13:
+    prestige: 13
+    cost: 100000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.13
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&c&l[&f&lS&e&l3&c&l]'
+  prestige14:
+    prestige: 14
+    cost: 200000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.14
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&c&l[&f&lS&e&l4&c&l]'
+  prestige15:
+    prestige: 15
+    cost: 350000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.15
+    - manuaddp %player% essentials.nick
+    - asa setmultiplier %player% 3 0:1:0
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - ezmsg &b&lVous Ãªtes Silver 5, nous vous avons donc offert la commande: /nick et un Booster x3 d'1 heure
+    - spawn %player%
+    display_tag: '&c&l[&f&lS&e&l5&c&l]'
+  prestige16:
+    prestige: 16
+    cost: 500000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.16
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&c&l[&f&lS&e&l6&c&l]'
+  prestige17:
+    prestige: 17
+    cost: 1500000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.17
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&c&l[&f&lS&e&l7&c&l]'
+  prestige18:
+    prestige: 18
+    cost: 2800000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.18
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&c&l[&f&lS&e&l8&c&l]'
+  prestige19:
+    prestige: 19
+    cost: 4000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.19
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&c&l[&f&lS&e&l9&c&l]'
+  prestige20:
+    prestige: 20
+    cost: 9000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.20
+    - asa setmultiplier %player% 4 0:2:0
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lPrestige &d&l%displaytag%&b&l!
+    - ezmsg &b&lVous Ãªtes Silver 10, nous vous avons donc offert la commande: /nick et un Booster x4 de 2 heures
+    - spawn %player%
+    display_tag: '&c&l[&f&lS&e&l10&c&l]'
+  prestige21:
+    prestige: 21
+    cost: 15000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.21
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lNova 1 &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&9&l[&3&lN&7&lo&l&3&lv&7&la &3&lI&9&l]'
+  prestige22:
+    prestige: 22
+    cost: 28000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.22
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lNova 2 &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&9&l[&3&lN&7&lo&l&3&lv&7&la &3&lII&9&l]'
+  prestige23:
+    prestige: 23
+    cost: 40000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.23
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lNova 3 &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&9&l[&3&lN&7&lo&l&3&lv&7&la &3&lIII&9&l]'
+  prestige24:
+    prestige: 24
+    cost: 60000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.24
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lNova 4 &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&9&l[&3&lN&7&lo&l&3&lv&7&la &3&lIV&9&l]'
+  prestige25:
+    prestige: 25
+    cost: 80000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.25
+    - asa setmultiplier %player% 8 0:2:0
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lNova 5 &d&l%displaytag%&b&l!
+    - spawn %player%
+    - ezmsg &b&lVous Ãªtes Nova 5, nous vous avons un Booster x8 de 2 heures
+    display_tag: '&9&l[&3&lN&7&lo&l&3&lv&7&la &3&lV&9&l]'
+  prestige26:
+    prestige: 26
+    cost: 120000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.26
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lNova 6 &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&9&l[&3&lN&7&lo&l&3&lv&7&la &3&lVI&9&l]'
+  prestige27:
+    prestige: 27
+    cost: 180000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.27
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lNova 7 &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&9&l[&3&lN&7&lo&l&3&lv&7&la &3&lVII&9&l]'
+  prestige28:
+    prestige: 28
+    cost: 260000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.28
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lNova 8 &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&9&l[&3&lN&7&lo&l&3&lv&7&la &3&lVIII&9&l]'
+  prestige29:
+    prestige: 29
+    cost: 350000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.29
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lNova 9 &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&9&l[&3&lN&7&lo&l&3&lv&7&la &3&lIX&9&l]'
+  prestige30:
+    prestige: 30
+    cost: 500000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.30
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &d&lNova 10 &d&l%displaytag%&b&l!
+    - asa setmultiplier %player% 16 0:2:0
+    - ezmsg &b&lVous Ãªtes Nova 10, nous vous avons un Booster x16 de 2 heures
+    - spawn %player%
+    display_tag: '&c&k&l|&9&l [&3&lN&7&lo&l&3&lv&7&la &3&lX&9&l] &c&k&l|'
+  prestige31:
+    prestige: 31
+    cost: 900000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.31
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &6&lElite I &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&e&l[&6&lElite &6&lI&e&l]'
+  prestige32:
+    prestige: 32
+    cost: 1200000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.32
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &6&lElite II &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&e&l[&6&lElite &6&lII&e&l]'
+  prestige33:
+    prestige: 33
+    cost: 140000000000
+    prestige_commands:
+    - manuadd %player% Default
+    - manuaddp %player% ezprestige.prestige.33
+    - ezmsg &b&lVous Ãªtes maintenant &d&l%displaytag%&b&l!
+    - ezbroadcast &d&l%player% &b&la augmentÃ© de Prestige, il est &6&lElite III &d&l%displaytag%&b&l!
+    - spawn %player%
+    display_tag: '&e&l[&6&lElite &6&lIII&e&l]'

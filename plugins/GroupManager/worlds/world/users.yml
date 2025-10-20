@@ -1,0 +1,26 @@
+users:
+  339e6a70-4ff9-3cbd-bd71-a3d251728513:
+    lastname: greshyme
+    group: Default
+    subgroups: []
+    permissions:
+    - essentials.chat.color
+    - essentials.nick.color
+    - essentials.warps.Master
+    - essentials.warps.Prisonnier
+    - rank.all
+  ElgarL:
+    group: Moderator
+    subgroups: []
+    permissions:
+    - groupmanager.noofflineperms
+  KHobbits:
+    group: Moderator
+    subgroups: []
+    permissions:
+    - groupmanager.noofflineperms
+  snowleo:
+    group: Default
+    subgroups: []
+    permissions:
+    - groupmanager.noofflineperms

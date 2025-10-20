@@ -1,0 +1,73 @@
+on join:
+    if player has permission "essentials.kits.prisonnier":
+        wait 5 seconds
+        execute console command "/manuaddp %player% essentials.warps.Prisonnier"
+        execute console command "/manuaddp %player% essentials.nick.color"
+        execute console command "/manuaddp %player% essentials.chat.color"
+        execute console command "/manuaddp %player% rank.all"
+        if {message.prisoup2.%player%} is not set:
+            message "&7[&a+&7] &aUpdate du 29/10/2016 &7[&a+&7]"
+            message "&7[&a+&7] &7- &aAjout d'une mine Prisonnier (/warp Prisonnier)"
+            message "&7[&a+&7] &7- &aAjout de permissions aux Prisonnier (nick color)"
+            message "&7[&a+&7] &7- &aAjout du /rankall aux prisonniers pour passer de A à Z !"
+            set {message.prisoup2.%player%} to 1
+    else:
+        stop
+        
+        
+command /rankall:
+    permission: rank.all
+    permission message: &e[&6Minestia&e] &eTu n'as pas la permission !
+    trigger:
+        player's balance is greater than 169000000:
+            remove 169000000 from the player's money
+            execute console command "/manuadd %player% Free"
+            execute console command "/bc &2&l%player% &avient de passer Free !"
+            message "&e[&6Minestia&e] &eTu est passé Rank Free"
+        else:
+            message "&e[&6Minestia&e] &cTu n'as pas assez d'argent, tu dois avoir 169M"
+            
+on join:
+    if player has permission "essentials.kits.master":
+        wait 5 seconds
+        execute console command "/manuaddp %player% essentials.warps.Master"
+        if {message.prisoup3.%player%} is not set:
+            message "&7[&a+&7] &aUpdate du 06/11/2016 &7[&a+&7]"
+            message "&7[&a+&7] &7- &aAjout d'une mine Master (/warp Master)"
+            set {message.prisoup3.%player%} to 1
+    else:
+        stop
+        
+        
+        
+        
+on join:
+    if player has permission "some.discount.master":
+        execute console command "/nte player %player% prefix &c[&4M&c] &4"
+    else:
+        stop
+     
+on join:
+    if player has permission "some.discount.prisonnier":
+        execute console command "/nte player %player% prefix &2[&aP&2] &a"
+    else:
+        stop
+        
+on join:
+    if player has permission "some.discount.vip":
+        execute console command "/nte player %player% prefix &7[&3V&7] &3"
+    else:
+        stop
+    
+on join:
+    if player has permission "some.discount.vipplus":
+        execute console command "/nte player %player% prefix &7[&6V+&7] &6"
+    else:
+        stop
+        
+on join:
+    if player has permission "*":
+        wait 2 seconds
+        execute console command "/nte player %player% clear"
+    else:
+        stop

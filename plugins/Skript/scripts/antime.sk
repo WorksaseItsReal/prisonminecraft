@@ -1,0 +1,2 @@
+on command "/minecraft:me":
+	cancel event

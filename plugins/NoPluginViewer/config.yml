@@ -1,0 +1,7 @@
+'?': '§b§fPlugins (1): §aMinestiaCore'
+plugins: '§b§fPlugins (1): §aMinestiaCore'
+pl: '§b§fPlugins (1): §aMinestiaCore'
+Blocked-cmds:
+- '?'
+- plugins
+- pl

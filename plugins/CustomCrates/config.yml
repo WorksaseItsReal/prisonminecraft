@@ -1,0 +1,115 @@
+#Chances are 1 out of 100 and the lower the chance is the rarer the item is.
+Crates:
+  Default:
+    ParticleEffect:
+      enabled: true
+      particle: DRIP_LAVA​
+    Key: 
+      material: TRIPWIRE_HOOK
+      name: '&8&l(&2&lClef Mystère&8&l)'
+      enchanted: true
+      lore:
+      - '&7&oCliquez droit sur le coffre au spawn !'
+    Sound:
+      movingSound: WOOD_CLICK
+      prizeSound: BAT_TAKEOFF
+      closeInventorySound: CHEST_CLOSE
+    LeftClickInv:
+      chancelore: true
+    PrizeItem:
+      material: REDSTONE_TORCH_ON
+      name: '&aPrix'
+      enchanted: false
+    PreCommands:
+    BlockType: ENDER_CHEST
+    Items:
+      1:
+        enchanted: true
+        material: PAPER
+        name: '&c&l10 millions'
+        chance: 80
+        commands:
+        - 'eco give %player% 10000000'
+        - 'bc &c&l%player% &e&la remporté &c&l10 millions de $ &e&len ouvrant un &2&lCoffre Mystère &e&l!'
+        - 'bc &e&lLes clefs du &2&lCoffre Mystère &e&lse trouvent sur la boutique ! &6&lhttps://minestia.fr'
+      2:
+        enchanted: true
+        material: PAPER
+        name: '&c&l50 millions'
+        chance: 50
+        commands:
+        - 'eco give %player% 50000000'
+        - 'bc &c&l%player% &e&la remporté &c&l50 millions de $ &e&len ouvrant un &2&lCoffre Mystère &e&l!'
+        - 'bc &e&lLes clefs du &2&lCoffre Mystère &e&lse trouvent sur la boutique ! &6&lhttps://minestia.fr'
+      3:
+        enchanted: true
+        material: PAPER
+        name: '&c&l100 millions !'
+        chance: 25
+        commands:
+        - 'eco give %player% 100000000'
+        - 'bc &c&l%player% &e&la remporté &c&l100 millions de $ &e&len ouvrant un &2&lCoffre Mystère &e&l! &4&lWoaw !'
+        - 'bc &e&lLes clefs du &2&lCoffre Mystère &e&lse trouvent sur la boutique ! &6&lhttps://minestia.fr'
+      4:
+        enchanted: true
+        material: PAPER
+        name: '&c&l250 millions !'
+        chance: 10
+        commands:
+        - 'eco give %player% 250000000'
+        - 'bc &c&l%player% &e&la remporté &c&l10 millions de $ &e&len ouvrant un &2&lCoffre Mystère &e&l! &4&lC''est le plus gros montant !'
+        - 'bc &e&lLes clefs du &2&lCoffre Mystère &e&lse trouvent sur la boutique ! &6&lhttps://minestia.fr'
+      5:
+        enchanted: false
+        material: FEATHER
+        name: '&e&lCommande /fly'
+        chance: 10
+        commands:
+        - 'manuaddp %player% essentials.fly'
+        - 'bc &c&l%player% &e&la remporté &c&lla commande /fly &e&len ouvrant un &2&lCoffre Mystère &e&l!'
+        - 'bc &e&lLes clefs du &2&lCoffre Mystère &e&lse trouvent sur la boutique ! &6&lhttps://minestia.fr'
+      6:
+        enchanted: false
+        material: HOPPER
+        name: '&6&lCommande /hat'
+        chance: 20
+        commands:
+        - 'manuaddp %player% essentials.hat'
+        - 'bc &c&l%player% &e&la remporté &c&lla commande /hat &e&len ouvrant un &2&lCoffre Mystère &e&l!'
+        - 'bc &e&lLes clefs du &2&lCoffre Mystère &e&lse trouvent sur la boutique ! &6&lhttps://minestia.fr'
+      7:
+        enchanted: false
+        material: STEAK
+        name: '&2&lCommande /feed'
+        chance: 30
+        commands:
+        - 'manuaddp %player% essentials.feed'
+        - 'bc &c&l%player% &e&la remporté &c&lla commande /feed &e&len ouvrant un &2&lCoffre Mystère &e&l!'
+        - 'bc &e&lLes clefs du &2&lCoffre Mystère &e&lse trouvent sur la boutique ! &6&lhttps://minestia.fr'
+      8:
+        enchanted: false
+        material: BOTTLEXP
+        name: '&d&lBooster 1.5 pendant 2 heures '
+        chance: 30
+        commands:
+        - 'asa setmultiplier %player% 1.5 0:2:0'
+        - 'bc &c&l%player% &e&la remporté &c&lun booster x1.5 pendant 2h &e&len ouvrant un &2&lCoffre Mystère &e&l!'
+        - 'bc &e&lLes clefs du &2&lCoffre Mystère &e&lse trouvent sur la boutique ! &6&lhttps://minestia.fr'
+      9:
+        enchanted: true
+        material: BOTTLEXP
+        name: '&d&lBooster 3 pendant 2 heures '
+        chance: 10
+        commands:
+        - 'asa setmultiplier %player% 3 0:2:0'
+        - 'bc &c&l%player% &e&la remporté &c&lun booster x3 pendant 2h &e&len ouvrant un &2&lCoffre Mystère &e&l!'
+        - 'bc &e&lLes clefs du &2&lCoffre Mystère &e&lse trouvent sur la boutique ! &6&lhttps://minestia.fr'
+      10:
+        enchanted: true
+        material: TRIPWIRE_HOOK
+        name: '&5&l2 Clefs Mystères '
+        chance: 10
+        commands:
+        - 'crate gk %player% Default 2'
+        - 'bc &c&l%player% &e&la remporté &c&l2 Clefs Mystères &e&len ouvrant un &2&lCoffre Mystère &e&l!'
+        - 'bc &e&lLes clefs du &2&lCoffre Mystère &e&lse trouvent sur la boutique ! &6&lhttps://minestia.fr'

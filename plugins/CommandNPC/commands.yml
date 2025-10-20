@@ -1,0 +1,119 @@
+NPCS:
+  '17':
+    Commands:
+    - rankup~~false
+  '18':
+    Commands:
+    - sellall a~~false
+  '21':
+    Commands:
+    - sellall b~~false
+  '19':
+    Commands:
+    - rankup~~false
+  '23':
+    Commands:
+    - rankup~~false
+  '22':
+    Commands:
+    - sellall c~~false
+  '25':
+    Commands:
+    - rankup~~false
+  '24':
+    Commands:
+    - Sellall d~~false
+  '27':
+    Commands:
+    - rankup~~false
+  '26':
+    Commands:
+    - Sellall e~~false
+  '28':
+    Commands:
+    - rankup~~false
+  '29':
+    Commands:
+    - sellallf~~false
+    - sellall f~~false
+  '30':
+    Commands:
+    - rankup~~false
+  '32':
+    Commands:
+    - sellall g~~false
+  '33':
+    Commands:
+    - sellall h~~false
+  '34':
+    Commands:
+    - sellall i~~false
+  '35':
+    Commands:
+    - sellall j~~false
+  '36':
+    Commands:
+    - sellall k~~false
+  '37':
+    Commands:
+    - sellall l~~false
+  '38':
+    Commands:
+    - sellall m~~false
+  '39':
+    Commands:
+    - sellall n~~false
+  '41':
+    Commands:
+    - sellall o~~false
+  '42':
+    Commands:
+    - sellall p~~false
+  '43':
+    Commands:
+    - sellall q~~false
+  '44':
+    Commands:
+    - sellall r~~false
+  '45':
+    Commands:
+    - sellall s~~false
+  '46':
+    Commands:
+    - sellall t~~false
+  '47':
+    Commands:
+    - sellall u~~false
+  '48':
+    Commands:
+    - sellall v~~false
+  '49':
+    Commands:
+    - sellall w~~false
+  '50':
+    Commands:
+    - sellall x~~false
+  '52':
+    Commands:
+    - sellall z~~false
+  '51':
+    Commands:
+    - sellall y~~false
+  '63':
+    Commands:
+    - sellall prisonnier~~false
+  '64':
+    Commands:
+    - rankup~~false
+  '74':
+    Commands:
+    - sellall Master~~false
+  '75':
+    Commands:
+    - rankup~~false
+  '76':
+    Commands:
+    - rankup~~false
+  '77':
+    Commands:
+    - sellall c~~false

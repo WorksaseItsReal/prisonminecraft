@@ -1,0 +1,53 @@
+disconnection:
+    you-were-kicked: "&eVous avez été kick par &6{banner}&e - Raison: \n&6'{reason}'&e"
+    you-are-banned: "&eVous êtes banni !\n Raison: &6'{reason}'&e\nPar &6{banner}&a.\n{Vous pouvez acheter un unban sur Minestia.fr}"
+    you-are-ipbanned: "&eVous êtes banniip!\n Raison: &6'{reason}'&e\nPar &6{banner}&a.\n{Vous pouvez acheter un unban sur Minestia.fr}"
+    you-are-temp-banned: "&eVous êtes temporairement ban\n Raison: &6'{reason}'&e\nPar &6{banner}&e.\nExpire dans: &6{time}&a.\n{Vous pouvez acheter un unban sur Minestia.fr}"
+    you-are-temp-ipbanned: "&fYou're temporarily IP Banned!\n Reason: &a'{reason}'&f\nBy &a{banner}&f.\nExpires in: {time}.\n{appeal-message}"
+    
+    you-are-rangebanned: "&fYour IP Address (&e{range}&f) is RangeBanned.\nReason: &a{reason}&f\nBy: &a{banner}&f.\n{appeal-message}"
+    you-are-temp-rangebanned: "&fYour IP Address (&e{range}&f) is RangeBanned.\nThe ban expires in &a{time}&f.\nReason: &a{reason}&f\nBy: &a{banner}&f.\n{appeal-message}"
+    
+    you-are-proxied: "Kicked by Maxbans:\n Your IP ({ip}) is listed as a proxy."
+    
+    lockdown-active: "&fServer is in lockdown mode. Try again shortly. Reason: \n{reason}"
+    invalid-letters: "&fKicked by MaxBans.\nYour name contains invalid characters:\n&e'{letters}'&f"
+    invalid-name: "&fKicked by MaxBans.\nYour name is invalid!"
+    
+    
+announcement:
+    player-was-kicked: "&e{name}&6 a été kick par &e{banner}&6 pour &6'{reason}'&f."
+    player-was-banned: "&e{banner}&6 a ban &e{name}&6 pour &e'{reason}'&f."
+    player-was-ip-banned: "&e{banner}&6 a banip &e{name}&6 ('&a{ip}&f') pour &e'{reason}'&f."
+    player-was-muted: "&e{banner}&6 a mute &e{name}&6 pour &e{reason}"
+    player-was-tempbanned: "&6{banner}&e a tempban &6{name}&e pendant &6{time}&e pour &6'{reason}'&f"
+    player-was-tempipbanned: "&6{banner}&e a tempbanip &6{name}&e ('&a{ip}&f') pendant &6{time}&e pour &6'{reason}'&f"
+    player-was-temp-muted: "&6{banner}&e a mute &6{name}&e pour &6{reason}&e pendant &6{time}."
+    player-was-unbanned: "&6{banner}&e a deban &6{name}&f"
+    player-was-unmuted: "&6{banner}&e a demute &6{name}&f"
+    player-was-warned: "&a{banner}&f warned &a{name}&f for &a'{reason}'&f"
+    ip-was-unbanned: "&f&a{ip}&f has been unbanned by &a{banner}&f."
+    player-warnings-cleared: "&a{banner}&f cleared &a{name}&f's warnings."
+    unwarn-success: "&a{banner}&f pardoned one of &a{name}&f's warnings."
+    
+error:
+    no-player-given: "&eNo name given."
+    no-permission: "&eYou don't have permission to do that."
+    no-ip-known: "&eThat player has no IP history!"
+    no-ipban-found: "&eCould not find a ban for &a{ip}&f."
+    no-ban-found: "&eCould not find a ban for &a{name}&f."
+    no-mute-found: "&a{name}&e is not muted."
+    no-dupeip-duplicates: "&fNo duplicates!"
+    no-history: "&fNo history."
+    no-warnings: "&a{name}&e has no warnings to their name."
+    
+    unknown-player: "&eNo player found: &a{name}&f"
+    player-already-banned: "&eThat player is already banned."
+    ip-already-banned: "&eThat IP is already banned."
+    
+    
+    tempban-shorter-than-last: "&eThat player has a tempban which will last longer than the one you supplied!"
+    tempipban-shorter-than-last: "&eThat IP has a tempban which will last longer than the one you supplied!"
+    tempmute-shorter-than-last: "&eThat player already has a mute which lasts longer than the one you tried to give."
+
+    

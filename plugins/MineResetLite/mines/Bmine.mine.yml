@@ -1,0 +1,18 @@
+mine:
+  ==: com.koletar.jj.mineresetlite.Mine
+  resetDelay: 8
+  surface: ''
+  maxZ: -191
+  maxY: 78
+  maxX: 113
+  fillMode: false
+  world: world
+  minY: 43
+  resetWarnings: []
+  minX: 91
+  composition:
+    '4:0': 1.0
+  name: Bmine
+  resetClock: 2
+  minZ: -222
+  isSilent: true

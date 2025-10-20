@@ -1,0 +1,32 @@
+on left click:
+    if player has permissions "some.discount.vip":
+        stop
+    else:
+        if player is holding diamond pickaxe:
+            if tool of player is enchanted with efficiency 20:
+                message "<light red>Tu n'as pas le droit d'utiliser la pioche VIP, achète le grade pour cela !"
+                remove tool from the player	
+on left click:
+    if player has permissions "some.discount.vipp":
+        stop
+    else:
+        if player is holding diamond pickaxe:
+            if tool of player is enchanted with efficiency 30:
+                message "<light red>Tu n'as pas le droit d'utiliser la pioche VIP+, achète le grade pour cela !"
+                remove tool from the player
+on left click:
+    if player has permissions "some.discount.master":
+        stop
+    else:
+        if player is holding diamond pickaxe:
+            if tool of player is enchanted with efficiency 40:
+                message "<light red>Tu n'as pas le droit d'utiliser la pioche Master, achète le grade pour cela !"
+                remove tool from the player
+on left click:
+    if player has permissions "some.discount.prisonnier":
+        stop
+    else:
+        if player is holding diamond pickaxe:
+            if tool of player is enchanted with efficiency 50:
+                message "<light red>Tu n'as pas le droit d'utiliser la pioche Prisonnier, achète le grade pour cela !"
+                remove tool from the player

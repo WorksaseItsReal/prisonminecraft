@@ -1,0 +1,65 @@
+# EZRanksLite version: v1.6 Main Configuration
+debug: false
+server_name: Server
+ranks:
+  enabled: true
+  format_has_access: '&a=b%rankfrom% &dÃ  &b%rankto%  &dcoÃ»t: &b%cost%'
+  format_no_access: '&d%rankfrom% &bÃ  &d%rankto%  &bcoÃ»t: &d%cost%'
+  format_last_rank: '&d%rankfrom%: &bDernier rank!'
+  header:
+  - none
+  footer:
+  - none
+rankup_cooldown:
+  enabled: true
+  time: 2
+scoreboard:
+  enabled: false
+  refresh_time: 30
+  title: '&d&lMINESTIA &7&L(%onlineplayers%/%onlinemax%)'
+  display:
+  - '&d&lGrade actuel:'
+  - '&b%rankfrom%'
+  - blank
+  - '&d&l/rankup:'
+  - '&b%rankto%'
+  - blank
+  - '&d&lCoÃ»t:'
+  - '&d$&b%cost%'
+  - '&d&lArgent:'
+  - '&d$&b%balance%'
+  no_rankups: '&cnone'
+  can_rankup: '&d/rankup'
+  progress_bar:
+    bar_color: '&a'
+    needs_color: '&8'
+    end_color: '&f&l'
+    left_character: ÃƒÂ¢Ã¢â‚¬ï¿½Ã†â€™
+    bar_character: ':'
+    right_character: ÃƒÂ¢Ã¢â‚¬ï¿½Ã†â€™
+  disabled_worlds:
+  - world_nether
+  - world_the_end
+staff_scoreboard:
+  enabled: true
+  title: '&cStaff'
+  display:
+  - '&cJoueurs connectÃ©s:'
+  - '%onlineplayers%/%onlinemax%'
+  - blank
+  - '&cStaff connectÃ©s:'
+  - '%onlinestaff%'
+  - blank
+  - '&cTPS:'
+  - '&a%tps%'
+  - '&cPing:'
+  - '&a%ping%'
+money:
+  fix_thousands: true
+  fix_millions: true
+  thousands_format: k
+  millions_format: M
+  billions_format: B
+  trillions_format: T
+  quadrillions_format: Q
+check_updates: true

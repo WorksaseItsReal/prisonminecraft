@@ -1,0 +1,54 @@
+wb:
+  location: world, 96.472, 86.608, -135.486
+  lines:
+  - '&f&m----&7&m--------------&f&m----'
+  - '&b&lBienvenue sur &u&lMinestia'
+  - '&f&m----&7&m--------------&f&m----'
+  - '&b&lLa mine &u&lA &b&lest derrière vous !'
+  - '&u&l/Rankup &b&lpour rankup'
+  - '&u&l/Kit &b&lpour voir les kits'
+  - '&u&l/Warp &b&lpour voir les warps'
+  - '&u&l/Prestige &b&lpour passer les prestiges'
+  - '&f&m----&7&m--------------&f&m----'
+b:
+  location: world, 102.444, 86.200, -142.859
+  lines:
+  - '&b&lMine B'
+c:
+  location: world, 109.273, 86.200, -135.337
+  lines:
+  - '&b&lMine C'
+d:
+  location: world, 102.611, 86.200, -128.740
+  lines:
+  - '&b&lMine D'
+top:
+  location: world, 77.829, 82.865, -135.462
+  lines:
+  - '&f&m----&7&m--------------&f&m----'
+  - '&b&lTOP PRESTIGES'
+  - '&f&m----&7&m--------------&f&m----'
+top2:
+  location: world, 78.864, 82.529, -141.311
+  lines:
+  - '&f&m----&7&m--------------&f&m----'
+  - '&b&lTOP ARGENT'
+  - '&f&m----&7&m--------------&f&m----'
+top3:
+  location: world, 79.068, 82.529, -129.685
+  lines:
+  - '&f&m----&7&m--------------&f&m----'
+  - '&b&lTOP BLOCS CASSES'
+  - '&f&m----&7&m--------------&f&m----'
+mystere:
+  location: world, 89.382, 83.654, -135.495
+  lines:
+  - '&c&u&m--------------------'
+  - '&2&lCoffre Mystère'
+  - '&6&l(clefs disponibles à l''achat sur: &e&lMinestia.fr&6&l)'
+  - '&c&u&m--------------------'
+lel:
+  location: MineWorld, -8.606, 30.344, -10.692
+  lines:
+  - '&cCette partie de la mine est possédée par Herobrine.'
+  - '&cLes admins ont tout essayé; en vain....'

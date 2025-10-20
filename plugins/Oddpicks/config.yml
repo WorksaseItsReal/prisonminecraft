@@ -1,0 +1,56 @@
+# --- OddPicks v1.0.7 by NoSkillNewbie --- #
+# --- Default configuration file.
+
+# Custom or Natural Explosions.
+naturalExplosion: false
+
+# Radius to Explode with Explosive Pickaxes.
+Explosion-Radius: 4
+
+# Radius to search for higher ores on Bountiful Pickaxes.
+Bounty-Radius: 9
+
+# Enable Explosive Pickaxe?
+ePickEnable: true
+
+# Explosive Pickaxe Name
+ePickName: "Explosive Pickaxe"
+
+# Explosive Pickaxe Lore
+ePickLoreSt: "Handle with Care!"
+
+# Enable Smelter's Pickaxe?
+sPickEnable: true
+
+# Smelter's Pickaxe Name
+sPickName: "Smelter's Pickaxe"
+
+# Smelter's Pickaxe Lore
+sPickLoreSt: "Hot to the Touch!"
+
+# Enable Lumberjack's Axe?
+lAxeEnable: true
+
+# Lumberjack's Axe Name
+lAxeName: "Lumberjack's Axe"
+
+# Lumberjack's Axe Lore
+lAxeLoreSt: "Extra Sharp!"
+
+# Enable Bountiful Pickaxe?
+bPickEnable: true
+
+# Bountiful Pickaxe Name
+bPickName: "Bountiful Pickaxe"
+
+# Bountiful Pickaxe Lore
+bPickLoreSt: "Such Bounty, much wow!"
+
+# Enable Explosive Bountiful Pickaxe?
+ebPickEnable: true
+
+# Explosive Bountiful Pickaxe Name
+ebPickName: "Explosive Bountiful Pickaxe"
+
+# Explosive Bountiful Pickaxe Lore
+ebPickLoreSt: "Such Bounty, much pow!"

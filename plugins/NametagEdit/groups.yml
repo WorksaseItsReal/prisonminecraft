@@ -1,0 +1,146 @@
+Groups:
+  Admin:
+    Permission: nte.admin
+    Prefix: '&7[&4A&7] &4'
+    Suffix: ''
+    SortPriority: 1
+  Moderator:
+    Permission: nte.moderator
+    Prefix: '&7[&6M&7] &6'
+    Suffix: ''
+    SortPriority: 2
+  Default:
+    Permission: nte.a
+    Prefix: '&8[&4A&8] &7'
+    Suffix: ''
+    SortPriority: 29
+  B:
+    Permission: nte.b
+    Prefix: '&8[&4B&8] &7'
+    Suffix: ''
+    SortPriority: 28
+  C:
+    Permission: nte.c
+    Prefix: '&8[&4C&8] &7'
+    Suffix: ''
+    SortPriority: 27
+  D:
+    Permission: nte.d
+    Prefix: '&8[&4D&8] &7'
+    Suffix: ''
+    SortPriority: 26
+  E:
+    Permission: nte.e
+    Prefix: '&8[&4E&8] &7'
+    Suffix: ''
+    SortPriority: 25
+  F:
+    Permission: nte.f
+    Prefix: '&8[&4F&8] &7'
+    Suffix: ''
+    SortPriority: 24
+  G:
+    Permission: nte.g
+    Prefix: '&8[&4G&8] &7'
+    Suffix: ''
+    SortPriority: 23
+  H:
+    Permission: nte.h
+    Prefix: '&8[&4H&8] &7'
+    Suffix: ''
+    SortPriority: 22
+  I:
+    Permission: nte.i
+    Prefix: '&8[&4I&8] &7'
+    Suffix: ''
+    SortPriority: 21
+  J:
+    Permission: nte.j
+    Prefix: '&8[&4J&8] &7'
+    Suffix: ''
+    SortPriority: 20
+  K:
+    Permission: nte.k
+    Prefix: '&8[&4K&8] &7'
+    Suffix: ''
+    SortPriority: 19
+  L:
+    Permission: nte.l
+    Prefix: '&8[&4L&8] &7'
+    Suffix: ''
+    SortPriority: 18
+  M:
+    Permission: nte.m
+    Prefix: '&8[&4M&8] &7'
+    Suffix: ''
+    SortPriority: 17
+  N:
+    Permission: nte.n
+    Prefix: '&8[&4N&8] &7'
+    Suffix: ''
+    SortPriority: 16
+  O:
+    Permission: nte.o
+    Prefix: '&8[&4O&8] &7'
+    Suffix: ''
+    SortPriority: 15
+  P:
+    Permission: nte.p
+    Prefix: '&8[&4P&8] &7'
+    Suffix: ''
+    SortPriority: 14
+  Q:
+    Permission: nte.q
+    Prefix: '&8[&4Q&8] &7'
+    Suffix: ''
+    SortPriority: 13
+  R:
+    Permission: nte.r
+    Prefix: '&8[&4R&8] &7'
+    Suffix: ''
+    SortPriority: 12
+  S:
+    Permission: nte.s
+    Prefix: '&8[&4S&8] &7'
+    Suffix: ''
+    SortPriority: 11
+  T:
+    Permission: nte.t
+    Prefix: '&8[&4T&8] &7'
+    Suffix: ''
+    SortPriority: 10
+  U:
+    Permission: nte.u
+    Prefix: '&8[&4U&8] &7'
+    Suffix: ''
+    SortPriority: 9
+  V:
+    Permission: nte.v
+    Prefix: '&8[&4V&8] &7'
+    Suffix: ''
+    SortPriority: 8
+  W:
+    Permission: nte.w
+    Prefix: '&8[&4W&8] &7'
+    Suffix: ''
+    SortPriority: 7
+  X:
+    Permission: nte.x
+    Prefix: '&8[&4X&8] &7'
+    Suffix: ''
+    SortPriority: 6
+  Y:
+    Permission: nte.y
+    Prefix: '&8[&4Y&8] &7'
+    Suffix: ''
+    SortPriority: 5
+  Z:
+    Permission: nte.z
+    Prefix: '&8[&4Z&8] &7'
+    Suffix: ''
+    SortPriority: 4
+  Free:
+    Permission: nte.free
+    Prefix: '&8[&9Free&8] &8'
+    Suffix: ''
+    SortPriority: 3

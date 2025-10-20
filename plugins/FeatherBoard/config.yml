@@ -1,0 +1,192 @@
+# ------------------------------ #
+#
+#  FeatherBoard 2
+#  Runs like a feather on your server
+#  (c) Maxim Van de Wynckel
+#
+# ------------------------------ #
+
+# Permissions: To use the action groups give them the permission
+#              featherboard.group.<group>
+#              Make sure to remove them from the other groups
+#              when giving a new permission.
+
+# Variables: These variables can be used in the TEXT section
+#            of both the header as the footer.
+#            
+#            {PLAYER}       - Player name
+#            {PLAYERNICK}   - Player nickname
+#            {SERVER}       - Server name
+#            {PLAYERCOUNT}  - Server player count
+#            {BUNGEECOUNT}  - Bungee network player count
+#            850+ more ... see spigot page
+
+# Formatting: These are formatting tags allowing you to format the animations
+#             or placeholders.
+#
+#             Substring: This allows you to split a word (even a placeholder) in parts
+#               example: <substring begin=0 end=3>Hello World</substring> = Hel
+#               usage: This can be used to split placeholders when creating a typewriter
+#                      or to split the colors in a placeholder.
+#
+#             Scroll: This creates a scrolling animation of the text inside it. It accepts
+#                     two arguments (the length and space between scrolls).
+#               example: <scroll width=20 spaces=20>&2This is a &atest</scroll>
+#
+#             PLENTY MORE! See spigot page
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+# GENERAL PLUGIN SETTINGS
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+
+## Config version (DO NOT EDIT)
+config: 3
+
+## Language file
+lang: 'en'
+
+## Debug mode
+debug: false
+
+## Log to file
+log:
+  enabled: true
+  # Reset log on startup
+  reset: false
+
+## Update checking
+update:
+  check: true # RECOMMENDED YOU LEAVE THIS TRUE
+
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+# PLUGIN SPECIFIC SETTINGS
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+
+# Placeholder settings
+placeholder:
+  # logs the memory usage of placeholders on startup
+  log-memory: false
+  # Clear unused placeholders that are not enabled.
+  clear-unused: true
+  
+# Tweaks to increase performance (Use at own risk)
+tweaks:
+  # This option does not send scoreboard remove packets
+  # to the client on quit. This can increase performance on servers
+  # where players quit a lot (hubs, ...)
+  #
+  # Removal of the plugin requires you to manually delete the scoreboard.dat in the worlds
+  # /data folder
+  #
+  # Enabling this can cause the scoreboard not to work anymore. Use at your own risk
+  keepScoreboardOnQuit: false
+  
+
+# Disabled worlds. Add your world name in this list to
+# disable it.
+disabled-worlds:
+- 'example_world'
+
+# Show delay on join. Usefull if you wish to let the user
+# enjoy a Title MOTD without having the scoreboard obstructing
+# the view.
+show-delay: 0
+
+# Anti Flicker will use a new engine that will allow you to use fast animations
+# without any flicker.
+# You can disable this feature if you do not have fast refresh rates.
+antiflicker: true
+
+# A list of different scoreboards
+boards:
+  default:
+    title: # The first element in the group will be title.
+      # We will show the server name animated, with a glow effect every 20 sec
+      text:
+      - '&4&lM&c&linestia'
+      - '&c&lM&4&li&c&lnestia'
+      - '&c&lMi&4&ln&c&lestia'
+      - '&c&lMin&4&le&c&lstia'
+      - '&c&lMine&4&ls&c&ltia'
+      - '&c&lMines&4&lt&c&lia'
+      - '&c&lMinest&4&li&c&la'
+      # Interval the animation loops in ticks (20 ticks = 1 sec)
+      # If you need waiting intervals look at the DELAY placeholder
+      interval: 3
+      # Do you want to randomize the animation frames?
+      random: false
+    header: # A header is recommended to make sure the scoreboard remains the same size
+      text:
+      - '&7&l&m----------------'
+      interval: 100
+      random: false
+    player-label: # You can add elements to the group and name them like you want
+      # Lets make a static label
+      text:
+      - '&5╔ &dGrades &f&l:'
+      interval: 100 # The interval is not important since its just 1 static text.
+      # Do you want to randomize the animation frames?
+      random: false
+    player: # Under the label we will show the actual player name
+      text:
+      - '&5║ &7Grade actuel: &f{ezrankslite1_rankfrom}'
+      interval: 100
+      # Do you want to randomize the animation frames?
+      random: false
+    spacer-money: # Another spacer (empty line) again you don't need to call this 'spacer'
+      text:
+      - '&5║ &7Prochain grade: &f{ezrankslite1_rankto}'
+      interval: 100
+      random: false
+    spacer-moneeeey: # Another spacer (empty line) again you don't need to call this 'spacer'
+      text:
+      - '&5║ &7Coût: &f{ezrankslite1_cost_formatted}'
+      interval: 100
+      random: false
+    moneytimesplayed-labele: #Switch between site, times played and health
+      text:
+      - '&5║ &7Progression: &f{ezrankslite1_progress}%'
+      interval: 100
+      random: false
+    spacer-player: # This is a spacer an empty line
+      text:
+      - '&5╠ &dPersonnel &f&l:'
+      interval: 100
+      # Do you want to randomize the animation frames?
+      random: false
+    connectes-label: #Switch between site, times played and health
+      text:
+      - '&5║ &7Argent: &f{ezrankslite1_balance}'
+      interval: 100
+      random: false
+    spacer-playerez: # This is a spacer an empty line
+      text:
+      - '&5╠ &dPrestige &f&l:'
+      interval: 100
+      # Do you want to randomize the animation frames?
+      random: false
+    moneytimesplayed-label: #Switch between site, times played and health
+      text:
+      - '&5║ {ezprestige_currentprestige_tag}'
+      interval: 100
+      random: false
+    moneytimesplayed-labeeel: #Switch between site, times played and health
+      text:
+      - '&5║ &7Coût prochain: &f{ezprestige_nextprestige_cost}$'
+      interval: 100
+      random: false
+    connectes-label2: #Switch between site, times played and health
+      text:
+      - '&5╚'
+      interval: 100
+      random: false
+    moneytimesplayed-label2: #Switch between site, times played and health
+      text:
+      - '&dMine&5stia &7| &fminestia.fr'
+      interval: 100
+      random: false
+    footer: # A footer is recommended to make sure the scoreboard remains the same size
+      text:
+      - '&7&l&m----------------'
+      interval: 100
+      random: false

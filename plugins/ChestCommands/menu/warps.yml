@@ -1,0 +1,324 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  # name - appears as the title - REQUIRED
+  name: '&d&lWarps'
+
+  # rows - the number of rows of the chest - REQUIRED
+  rows: 4
+
+  # command - OPTIONAL (you can remove this or set it to '')
+  # Bind multiple commands using ; (command: 'menu; m; me')
+  command: 'warp; warps,'
+
+  # This command command will be execute when the menu is opened.
+  # Supports all the icon command types.
+  open-action: 'sound: ANVIL_USE;'
+
+  # open-with-item - OPTIONAL
+  # The menu will open only right-clicking with orange wool [35:1]
+  open-with-item:
+    ID: feather
+    left-click: false
+    right-click: true
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+warpa:
+  COMMAND: 'ewarp A'
+  NAME: '&d&l[++]&b A &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp A'
+  ID: '160'
+  POSITION-X: 1
+  POSITION-Y: 1
+
+
+warpb:
+  COMMAND: 'ewarp B'
+  NAME: '&d&l[++]&b B &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp B'
+  ID: '160'
+  POSITION-X: 2
+  POSITION-Y: 1
+  
+  
+warpc:
+  COMMAND: 'ewarp C'
+  NAME: '&d&l[++]&b C &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp C'
+  ID: '160'
+  POSITION-X: 3
+  POSITION-Y: 1
+  
+  
+warpd:
+  COMMAND: 'ewarp D'
+  NAME: '&d&l[++]&b D &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp D'
+  ID: '160'
+  POSITION-X: 4
+  POSITION-Y: 1
+  
+  
+warpe:
+  COMMAND: 'ewarp E'
+  NAME: '&d&l[++]&b E &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp E'
+  ID: '160'
+  POSITION-X: 5
+  POSITION-Y: 1
+  
+  
+warpf:
+  COMMAND: 'ewarp F'
+  NAME: '&d&l[++]&b F &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp F'
+  ID: '160'
+  POSITION-X: 6
+  POSITION-Y: 1
+  
+  
+warpg:
+  COMMAND: 'ewarp G'
+  NAME: '&d&l[++]&b G &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp G'
+  ID: '160'
+  POSITION-X: 7
+  POSITION-Y: 1
+  
+  
+warph:
+  COMMAND: 'ewarp H'
+  NAME: '&d&l[++]&b H &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp H'
+  ID: '160'
+  POSITION-X: 8
+  POSITION-Y: 1
+  
+  
+warpi:
+  COMMAND: 'ewarp I'
+  NAME: '&d&l[++]&b I &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp I'
+  ID: '160'
+  POSITION-X: 9
+  POSITION-Y: 1
+  
+
+warpj:
+  COMMAND: 'ewarp J'
+  NAME: '&d&l[++]&b J &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp J'
+  ID: '160'
+  POSITION-X: 1
+  POSITION-Y: 2
+
+
+warpk:
+  COMMAND: 'ewarp K'
+  NAME: '&d&l[++]&b K &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp K'
+  ID: '160'
+  POSITION-X: 2
+  POSITION-Y: 2
+  
+  
+warpl:
+  COMMAND: 'ewarp L'
+  NAME: '&d&l[++]&b L &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp L'
+  ID: '160'
+  POSITION-X: 3
+  POSITION-Y: 2
+  
+  
+warpm:
+  COMMAND: 'ewarp M'
+  NAME: '&d&l[++]&b M &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp M'
+  ID: '160'
+  POSITION-X: 4
+  POSITION-Y: 2
+  
+  
+warpn:
+  COMMAND: 'ewarp N'
+  NAME: '&d&l[++]&b N &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp N'
+  ID: '160'
+  POSITION-X: 5
+  POSITION-Y: 2
+  
+  
+warpo:
+  COMMAND: 'ewarp O'
+  NAME: '&d&l[++]&b O &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp O'
+  ID: '160'
+  POSITION-X: 6
+  POSITION-Y: 2
+  
+  
+warpP:
+  COMMAND: 'ewarp P'
+  NAME: '&d&l[++]&b P &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp P'
+  ID: '160'
+  POSITION-X: 7
+  POSITION-Y: 2
+  
+  
+warpq:
+  COMMAND: 'ewarp Q'
+  NAME: '&d&l[++]&b Q &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp Q'
+  ID: '160'
+  POSITION-X: 8
+  POSITION-Y: 2
+  
+  
+warpr:
+  COMMAND: 'ewarp R'
+  NAME: '&d&l[++]&b R &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp R'
+  ID: '160'
+  POSITION-X: 9
+  POSITION-Y: 2
+  
+  
+warps:
+  COMMAND: 'ewarp S'
+  NAME: '&d&l[++]&b S &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp S'
+  ID: '160'
+  POSITION-X: 1
+  POSITION-Y: 3
+
+
+warpt:
+  COMMAND: 'ewarp T'
+  NAME: '&d&l[++]&b T &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp T'
+  ID: '160'
+  POSITION-X: 2
+  POSITION-Y: 3
+  
+  
+warpu:
+  COMMAND: 'ewarp U'
+  NAME: '&d&l[++]&b U &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp U'
+  ID: '160'
+  POSITION-X: 3
+  POSITION-Y: 3
+  
+  
+warpv:
+  COMMAND: 'ewarp V'
+  NAME: '&d&l[++]&b V &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp V'
+  ID: '160'
+  POSITION-X: 4
+  POSITION-Y: 3
+  
+  
+warpw:
+  COMMAND: 'ewarp W'
+  NAME: '&d&l[++]&b W &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp W'
+  ID: '160'
+  POSITION-X: 5
+  POSITION-Y: 3
+  
+  
+warpx:
+  COMMAND: 'ewarp X'
+  NAME: '&d&l[++]&b X &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp X'
+  ID: '160'
+  POSITION-X: 6
+  POSITION-Y: 3
+  
+  
+warpy:
+  COMMAND: 'ewarp Y'
+  NAME: '&d&l[++]&b Y &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp Y'
+  ID: '160'
+  POSITION-X: 7
+  POSITION-Y: 3
+  
+  
+warpz:
+  COMMAND: 'ewarp Z'
+  NAME: '&d&l[++]&b Z &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp Z'
+  ID: '160'
+  POSITION-X: 8
+  POSITION-Y: 3
+  
+  
+warp-plots:
+  COMMAND: 'ewarp plots'
+  NAME: '&d&l[++]&b PLOTS &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp Plots.'
+  ID: '2'
+  POSITION-X: 1
+  POSITION-Y: 4
+
+warp-pvp:
+  COMMAND: 'ewarp wOOD'
+  NAME: '&d&l[++]&b Mine Bois &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp Bois.'
+  ID: '17'
+  POSITION-X: 2
+  POSITION-Y: 4
+  
+  
+warp-pvp2:
+  COMMAND: 'ewarp pvp'
+  NAME: '&d&l[++]&b Warp &b&lPVP &d&l[++] '
+  LORE:
+    - 'Vous téléporte au warp PvP.'
+  ID: '276'
+  POSITION-X: 3
+  POSITION-Y: 4

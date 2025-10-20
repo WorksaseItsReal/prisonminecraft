@@ -1,0 +1,2623 @@
+15/06/2016 15:05:24 [DEBUG] 	Adding sub command 'uploadconfig'
+15/06/2016 15:05:23 [INFO] Copying 'plugins/AnimatedNames/placeholders/placeholder_bukkit.yml' from the resources!
+15/06/2016 15:05:24 [DEBUG] 	Adding sub command 'permissions'
+15/06/2016 15:05:23 [INFO] Copying 'plugins/AnimatedNames/placeholders/placeholder_autosell.yml' from the resources!
+15/06/2016 15:05:23 [INFO] Copying 'plugins/AnimatedNames/placeholders/placeholder_mysql.yml' from the resources!
+15/06/2016 15:05:24 [DEBUG] 	Adding sub command 'about'
+15/06/2016 15:05:24 [DEBUG] 	Adding sub command 'resetconfig'
+15/06/2016 15:05:23 [INFO] Copying 'plugins/AnimatedNames/placeholders/placeholder_economy.yml' from the resources!
+15/06/2016 15:05:23 [INFO] Loaded 726 of the 996 placholders
+15/06/2016 15:05:24 [DEBUG] 	Adding sub command 'changelog'
+15/06/2016 15:05:23 [INFO] Adding teamname group 'default' ...
+15/06/2016 15:05:24 [DEBUG] 	Adding sub command 'help'
+15/06/2016 15:05:23 [INFO] Copying 'plugins/AnimatedNames/placeholders/placeholder_player.yml' from the resources!
+15/06/2016 15:05:23 [INFO] Copying 'plugins/AnimatedNames/placeholders/placeholder_statistics.yml' from the resources!
+15/06/2016 15:05:23 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+15/06/2016 15:05:23 [INFO] Copying 'plugins/AnimatedNames/placeholders/placeholder_previousnames.yml' from the resources!
+15/06/2016 15:05:23 [INFO] Loading messages ...
+15/06/2016 15:05:23 [INFO] Global refresh rate of all animated names: 100 ticks
+15/06/2016 15:05:23 [INFO] Creating new file 'plugins/AnimatedNames/lang/lang_en.yml'!
+15/06/2016 15:05:24 [DEBUG] 	Adding sub command 'uploadlog'
+15/06/2016 15:05:24 [DEBUG] 	Adding sub command 'reload'
+15/06/2016 15:05:24 [DEBUG] 	Adding sub command 'placeholders'
+15/06/2016 15:05:24 [DEBUG] 	Adding sub command 'groups'
+15/06/2016 15:05:24 [INFO] Adding command 'animatednames'
+15/06/2016 15:05:24 [MESSAGE] &cMissing message for: &oprefix&cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+15/06/2016 15:05:24 [MESSAGE] &cMissing message for: &oprefix&cA new update for AnimatedNames is available for download on Spigot!
+15/06/2016 15:05:23 [INFO] Copying 'plugins/AnimatedNames/placeholders/placeholder_bungeecord.yml' from the resources!
+15/06/2016 15:05:23 [SEVERE] Error while loading plugins/AnimatedNames/lang/lang_en.yml!
+15/06/2016 15:05:23 [INFO] Loading language file: lang_en
+15/06/2016 15:05:23 [INFO] Creating new file 'plugins/AnimatedNames/data/plugindata.dat'!
+15/06/2016 15:05:23 [INFO] Copying 'plugins/AnimatedNames/placeholders/placeholder_pinger.yml' from the resources!
+15/06/2016 15:05:23 [INFO] Copying 'plugins/AnimatedNames/placeholders/placeholder_towny.yml' from the resources!
+15/06/2016 15:05:23 [INFO] Hooked into Multiverse!
+15/06/2016 15:05:23 [INFO] Loading placeholders ...
+15/06/2016 15:05:23 [INFO] Copying 'plugins/AnimatedNames/placeholders/placeholder_ultimatevotes.yml' from the resources!
+15/06/2016 15:05:23 [INFO] Copying 'plugins/AnimatedNames/placeholders/placeholder_worldguard.yml' from the resources!
+15/06/2016 15:12:22 [INFO] Loading configuration ...
+15/06/2016 15:12:22 [INFO] Loading placeholders ...
+15/06/2016 15:12:22 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+15/06/2016 15:12:22 [INFO] Adding teamname group 'default' ...
+15/06/2016 15:12:22 [INFO] Global refresh rate of all animated names: 100 ticks
+15/06/2016 15:12:22 [INFO] Hooked into Multiverse!
+15/06/2016 15:12:22 [INFO] Loaded 741 of the 1011 placholders
+15/06/2016 15:12:47 [INFO] Loading configuration ...
+15/06/2016 15:12:47 [INFO] Loading placeholders ...
+15/06/2016 15:12:47 [INFO] Loaded 741 of the 1011 placholders
+15/06/2016 15:12:47 [INFO] Adding teamname group 'default' ...
+15/06/2016 15:12:47 [INFO] Global refresh rate of all animated names: 100 ticks
+15/06/2016 15:12:47 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+15/06/2016 15:12:47 [INFO] Hooked into Multiverse!
+01/07/2016 11:42:28 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+01/07/2016 11:42:27 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+01/07/2016 11:42:28 [INFO] Adding command 'animatednames'
+01/07/2016 11:42:27 [INFO] Hooked into Multiverse!
+01/07/2016 11:42:27 [INFO] Loaded 726 of the 996 placholders
+01/07/2016 11:42:27 [INFO] Adding teamname group 'default' ...
+01/07/2016 11:42:28 [DEBUG] 	Adding sub command 'placeholders'
+01/07/2016 11:42:28 [DEBUG] 	Adding sub command 'help'
+01/07/2016 11:42:28 [DEBUG] 	Adding sub command 'groups'
+01/07/2016 11:42:28 [DEBUG] 	Adding sub command 'resetconfig'
+01/07/2016 11:42:28 [DEBUG] 	Adding sub command 'about'
+01/07/2016 11:42:27 [INFO] Loading language file: lang_en
+01/07/2016 11:42:27 [INFO] Loading messages ...
+01/07/2016 11:42:28 [DEBUG] 	Adding sub command 'changelog'
+01/07/2016 11:42:28 [DEBUG] 	Adding sub command 'permissions'
+01/07/2016 11:42:27 [INFO] Global refresh rate of all animated names: 100 ticks
+01/07/2016 11:42:28 [DEBUG] 	Adding sub command 'uploadlog'
+01/07/2016 11:42:27 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+01/07/2016 11:42:28 [DEBUG] 	Adding sub command 'reload'
+01/07/2016 11:42:27 [INFO] Loading placeholders ...
+01/07/2016 11:42:28 [DEBUG] 	Adding sub command 'uploadconfig'
+01/07/2016 11:49:21 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+01/07/2016 11:49:21 [INFO] Adding command 'animatednames'
+01/07/2016 11:49:20 [INFO] Adding teamname group 'default' ...
+01/07/2016 11:49:21 [DEBUG] 	Adding sub command 'placeholders'
+01/07/2016 11:49:21 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+01/07/2016 11:49:20 [INFO] Loaded 726 of the 996 placholders
+01/07/2016 11:49:18 [INFO] Hooked into Multiverse!
+01/07/2016 11:49:21 [DEBUG] 	Adding sub command 'reload'
+01/07/2016 11:49:21 [DEBUG] 	Adding sub command 'groups'
+01/07/2016 11:49:21 [INFO] Loading language file: lang_en
+01/07/2016 11:49:21 [DEBUG] 	Adding sub command 'resetconfig'
+01/07/2016 11:49:20 [INFO] Global refresh rate of all animated names: 100 ticks
+01/07/2016 11:49:21 [DEBUG] 	Adding sub command 'uploadconfig'
+01/07/2016 11:49:21 [INFO] Loading messages ...
+01/07/2016 11:49:17 [INFO] Loading placeholders ...
+01/07/2016 11:49:21 [DEBUG] 	Adding sub command 'uploadlog'
+01/07/2016 11:49:21 [DEBUG] 	Adding sub command 'permissions'
+01/07/2016 11:49:21 [DEBUG] 	Adding sub command 'about'
+01/07/2016 11:49:21 [DEBUG] 	Adding sub command 'changelog'
+01/07/2016 11:49:21 [DEBUG] 	Adding sub command 'help'
+01/07/2016 11:49:20 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+01/07/2016 11:56:43 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+01/07/2016 11:56:42 [INFO] Loaded 726 of the 996 placholders
+01/07/2016 11:56:43 [INFO] Adding command 'animatednames'
+01/07/2016 11:56:43 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+01/07/2016 11:56:42 [INFO] Hooked into Multiverse!
+01/07/2016 11:56:42 [INFO] Adding teamname group 'default' ...
+01/07/2016 11:56:43 [DEBUG] 	Adding sub command 'resetconfig'
+01/07/2016 11:56:42 [INFO] Loading messages ...
+01/07/2016 11:56:42 [INFO] Loading language file: lang_en
+01/07/2016 11:56:43 [DEBUG] 	Adding sub command 'uploadconfig'
+01/07/2016 11:56:42 [INFO] Global refresh rate of all animated names: 100 ticks
+01/07/2016 11:56:42 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+01/07/2016 11:56:41 [INFO] Loading placeholders ...
+01/07/2016 11:56:43 [DEBUG] 	Adding sub command 'uploadlog'
+01/07/2016 11:56:43 [DEBUG] 	Adding sub command 'reload'
+01/07/2016 11:56:43 [DEBUG] 	Adding sub command 'permissions'
+01/07/2016 11:56:43 [DEBUG] 	Adding sub command 'placeholders'
+01/07/2016 11:56:43 [DEBUG] 	Adding sub command 'changelog'
+01/07/2016 11:56:43 [DEBUG] 	Adding sub command 'groups'
+01/07/2016 11:56:43 [DEBUG] 	Adding sub command 'help'
+01/07/2016 11:56:43 [DEBUG] 	Adding sub command 'about'
+02/07/2016 20:16:05 [INFO] Adding command 'animatednames'
+02/07/2016 20:16:04 [INFO] Loaded 726 of the 996 placholders
+02/07/2016 20:16:05 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+02/07/2016 20:16:05 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+02/07/2016 20:16:04 [INFO] Adding teamname group 'default' ...
+02/07/2016 20:16:03 [INFO] Hooked into Multiverse!
+02/07/2016 20:16:05 [DEBUG] 	Adding sub command 'placeholders'
+02/07/2016 20:16:05 [DEBUG] 	Adding sub command 'help'
+02/07/2016 20:16:05 [DEBUG] 	Adding sub command 'groups'
+02/07/2016 20:16:05 [DEBUG] 	Adding sub command 'resetconfig'
+02/07/2016 20:16:05 [DEBUG] 	Adding sub command 'uploadconfig'
+02/07/2016 20:16:05 [DEBUG] 	Adding sub command 'about'
+02/07/2016 20:16:04 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+02/07/2016 20:16:05 [DEBUG] 	Adding sub command 'reload'
+02/07/2016 20:16:05 [DEBUG] 	Adding sub command 'uploadlog'
+02/07/2016 20:16:02 [INFO] Loading placeholders ...
+02/07/2016 20:16:05 [DEBUG] 	Adding sub command 'permissions'
+02/07/2016 20:16:04 [INFO] Global refresh rate of all animated names: 100 ticks
+02/07/2016 20:16:05 [DEBUG] 	Adding sub command 'changelog'
+02/07/2016 20:16:04 [INFO] Loading messages ...
+02/07/2016 20:16:04 [INFO] Loading language file: lang_en
+03/07/2016 01:28:30 [INFO] Adding teamname group 'default' ...
+03/07/2016 01:28:31 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/07/2016 01:28:31 [INFO] Adding command 'animatednames'
+03/07/2016 01:28:31 [DEBUG] 	Adding sub command 'help'
+03/07/2016 01:28:31 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/07/2016 01:28:30 [INFO] Loaded 726 of the 996 placholders
+03/07/2016 01:28:31 [DEBUG] 	Adding sub command 'placeholders'
+03/07/2016 01:28:30 [INFO] Hooked into Multiverse!
+03/07/2016 01:28:31 [INFO] Loading language file: lang_en
+03/07/2016 01:28:30 [INFO] Loading messages ...
+03/07/2016 01:28:31 [DEBUG] 	Adding sub command 'changelog'
+03/07/2016 01:28:30 [INFO] Global refresh rate of all animated names: 100 ticks
+03/07/2016 01:28:31 [DEBUG] 	Adding sub command 'permissions'
+03/07/2016 01:28:31 [DEBUG] 	Adding sub command 'uploadlog'
+03/07/2016 01:28:30 [INFO] Loading placeholders ...
+03/07/2016 01:28:31 [DEBUG] 	Adding sub command 'uploadconfig'
+03/07/2016 01:28:30 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/07/2016 01:28:31 [DEBUG] 	Adding sub command 'groups'
+03/07/2016 01:28:31 [DEBUG] 	Adding sub command 'resetconfig'
+03/07/2016 01:28:31 [DEBUG] 	Adding sub command 'about'
+03/07/2016 01:28:31 [DEBUG] 	Adding sub command 'reload'
+04/07/2016 12:46:34 [INFO] Hooked into Multiverse!
+04/07/2016 12:46:35 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+04/07/2016 12:46:35 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+04/07/2016 12:46:34 [INFO] Loaded 726 of the 996 placholders
+04/07/2016 12:46:34 [INFO] Adding teamname group 'default' ...
+04/07/2016 12:46:35 [INFO] Adding command 'animatednames'
+04/07/2016 12:46:35 [DEBUG] 	Adding sub command 'placeholders'
+04/07/2016 12:46:35 [DEBUG] 	Adding sub command 'help'
+04/07/2016 12:46:35 [DEBUG] 	Adding sub command 'about'
+04/07/2016 12:46:35 [DEBUG] 	Adding sub command 'resetconfig'
+04/07/2016 12:46:35 [DEBUG] 	Adding sub command 'uploadconfig'
+04/07/2016 12:46:35 [DEBUG] 	Adding sub command 'reload'
+04/07/2016 12:46:34 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+04/07/2016 12:46:35 [DEBUG] 	Adding sub command 'groups'
+04/07/2016 12:46:35 [DEBUG] 	Adding sub command 'uploadlog'
+04/07/2016 12:46:33 [INFO] Loading placeholders ...
+04/07/2016 12:46:35 [DEBUG] 	Adding sub command 'permissions'
+04/07/2016 12:46:34 [INFO] Global refresh rate of all animated names: 100 ticks
+04/07/2016 12:46:35 [DEBUG] 	Adding sub command 'changelog'
+04/07/2016 12:46:34 [INFO] Loading messages ...
+04/07/2016 12:46:34 [INFO] Loading language file: lang_en
+04/07/2016 15:16:12 [INFO] Loaded 726 of the 996 placholders
+04/07/2016 15:16:12 [INFO] Hooked into Multiverse!
+04/07/2016 15:16:12 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+04/07/2016 15:16:12 [DEBUG] 	Adding sub command 'placeholders'
+04/07/2016 15:16:12 [INFO] Adding command 'animatednames'
+04/07/2016 15:16:12 [INFO] Adding teamname group 'default' ...
+04/07/2016 15:16:12 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+04/07/2016 15:16:12 [DEBUG] 	Adding sub command 'help'
+04/07/2016 15:16:12 [DEBUG] 	Adding sub command 'resetconfig'
+04/07/2016 15:16:12 [DEBUG] 	Adding sub command 'about'
+04/07/2016 15:16:12 [DEBUG] 	Adding sub command 'uploadconfig'
+04/07/2016 15:16:12 [DEBUG] 	Adding sub command 'reload'
+04/07/2016 15:16:12 [DEBUG] 	Adding sub command 'groups'
+04/07/2016 15:16:12 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+04/07/2016 15:16:12 [DEBUG] 	Adding sub command 'uploadlog'
+04/07/2016 15:16:12 [INFO] Loading placeholders ...
+04/07/2016 15:16:12 [DEBUG] 	Adding sub command 'permissions'
+04/07/2016 15:16:12 [INFO] Global refresh rate of all animated names: 100 ticks
+04/07/2016 15:16:12 [INFO] Loading messages ...
+04/07/2016 15:16:12 [DEBUG] 	Adding sub command 'changelog'
+04/07/2016 15:16:12 [INFO] Loading language file: lang_en
+04/07/2016 15:20:37 [INFO] Hooked into Multiverse!
+04/07/2016 15:20:37 [INFO] Loaded 726 of the 996 placholders
+04/07/2016 15:20:38 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+04/07/2016 15:20:38 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+04/07/2016 15:20:37 [INFO] Adding teamname group 'default' ...
+04/07/2016 15:20:38 [INFO] Adding command 'animatednames'
+04/07/2016 15:20:38 [DEBUG] 	Adding sub command 'placeholders'
+04/07/2016 15:20:38 [DEBUG] 	Adding sub command 'groups'
+04/07/2016 15:20:38 [DEBUG] 	Adding sub command 'help'
+04/07/2016 15:20:38 [DEBUG] 	Adding sub command 'resetconfig'
+04/07/2016 15:20:38 [DEBUG] 	Adding sub command 'about'
+04/07/2016 15:20:37 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+04/07/2016 15:20:38 [DEBUG] 	Adding sub command 'uploadconfig'
+04/07/2016 15:20:38 [DEBUG] 	Adding sub command 'reload'
+04/07/2016 15:20:38 [DEBUG] 	Adding sub command 'uploadlog'
+04/07/2016 15:20:38 [DEBUG] 	Adding sub command 'permissions'
+04/07/2016 15:20:37 [INFO] Global refresh rate of all animated names: 100 ticks
+04/07/2016 15:20:37 [INFO] Loading placeholders ...
+04/07/2016 15:20:38 [DEBUG] 	Adding sub command 'changelog'
+04/07/2016 15:20:37 [INFO] Loading messages ...
+04/07/2016 15:20:37 [INFO] Loading language file: lang_en
+04/07/2016 15:26:36 [INFO] Hooked into Multiverse!
+04/07/2016 15:26:36 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+04/07/2016 15:26:36 [INFO] Adding command 'animatednames'
+04/07/2016 15:26:36 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+04/07/2016 15:26:36 [INFO] Loaded 726 of the 996 placholders
+04/07/2016 15:26:36 [INFO] Adding teamname group 'default' ...
+04/07/2016 15:26:36 [DEBUG] 	Adding sub command 'placeholders'
+04/07/2016 15:26:36 [DEBUG] 	Adding sub command 'help'
+04/07/2016 15:26:36 [DEBUG] 	Adding sub command 'groups'
+04/07/2016 15:26:36 [DEBUG] 	Adding sub command 'changelog'
+04/07/2016 15:26:36 [DEBUG] 	Adding sub command 'permissions'
+04/07/2016 15:26:36 [DEBUG] 	Adding sub command 'about'
+04/07/2016 15:26:36 [DEBUG] 	Adding sub command 'reload'
+04/07/2016 15:26:35 [INFO] Loading placeholders ...
+04/07/2016 15:26:36 [DEBUG] 	Adding sub command 'uploadconfig'
+04/07/2016 15:26:36 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+04/07/2016 15:26:36 [DEBUG] 	Adding sub command 'uploadlog'
+04/07/2016 15:26:36 [DEBUG] 	Adding sub command 'resetconfig'
+04/07/2016 15:26:36 [INFO] Loading messages ...
+04/07/2016 15:26:36 [INFO] Global refresh rate of all animated names: 100 ticks
+04/07/2016 15:26:36 [INFO] Loading language file: lang_en
+04/07/2016 16:06:34 [INFO] Hooked into Multiverse!
+04/07/2016 16:06:34 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+04/07/2016 16:06:34 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+04/07/2016 16:06:34 [INFO] Adding command 'animatednames'
+04/07/2016 16:06:34 [DEBUG] 	Adding sub command 'placeholders'
+04/07/2016 16:06:34 [INFO] Adding teamname group 'default' ...
+04/07/2016 16:06:34 [DEBUG] 	Adding sub command 'groups'
+04/07/2016 16:06:34 [DEBUG] 	Adding sub command 'help'
+04/07/2016 16:06:34 [DEBUG] 	Adding sub command 'changelog'
+04/07/2016 16:06:34 [DEBUG] 	Adding sub command 'about'
+04/07/2016 16:06:34 [DEBUG] 	Adding sub command 'permissions'
+04/07/2016 16:06:34 [DEBUG] 	Adding sub command 'reload'
+04/07/2016 16:06:34 [DEBUG] 	Adding sub command 'uploadlog'
+04/07/2016 16:06:34 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+04/07/2016 16:06:34 [INFO] Loaded 726 of the 996 placholders
+04/07/2016 16:06:34 [INFO] Loading placeholders ...
+04/07/2016 16:06:34 [DEBUG] 	Adding sub command 'uploadconfig'
+04/07/2016 16:06:34 [DEBUG] 	Adding sub command 'resetconfig'
+04/07/2016 16:06:34 [INFO] Global refresh rate of all animated names: 100 ticks
+04/07/2016 16:06:34 [INFO] Loading language file: lang_en
+04/07/2016 16:06:34 [INFO] Loading messages ...
+04/07/2016 16:09:11 [INFO] Hooked into Multiverse!
+04/07/2016 16:09:11 [INFO] Loaded 726 of the 996 placholders
+04/07/2016 16:09:11 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+04/07/2016 16:09:11 [INFO] Adding teamname group 'default' ...
+04/07/2016 16:09:11 [INFO] Adding command 'animatednames'
+04/07/2016 16:09:11 [DEBUG] 	Adding sub command 'placeholders'
+04/07/2016 16:09:11 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+04/07/2016 16:09:11 [DEBUG] 	Adding sub command 'groups'
+04/07/2016 16:09:11 [DEBUG] 	Adding sub command 'about'
+04/07/2016 16:09:11 [DEBUG] 	Adding sub command 'uploadconfig'
+04/07/2016 16:09:11 [DEBUG] 	Adding sub command 'reload'
+04/07/2016 16:09:11 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+04/07/2016 16:09:11 [DEBUG] 	Adding sub command 'resetconfig'
+04/07/2016 16:09:11 [INFO] Loading placeholders ...
+04/07/2016 16:09:11 [DEBUG] 	Adding sub command 'uploadlog'
+04/07/2016 16:09:11 [DEBUG] 	Adding sub command 'permissions'
+04/07/2016 16:09:11 [INFO] Global refresh rate of all animated names: 100 ticks
+04/07/2016 16:09:11 [INFO] Loading messages ...
+04/07/2016 16:09:11 [INFO] Loading language file: lang_en
+04/07/2016 16:09:11 [DEBUG] 	Adding sub command 'changelog'
+04/07/2016 16:09:11 [DEBUG] 	Adding sub command 'help'
+04/07/2016 16:09:57 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+04/07/2016 16:09:57 [INFO] Hooked into Multiverse!
+04/07/2016 16:09:57 [INFO] Adding command 'animatednames'
+04/07/2016 16:09:57 [INFO] Loaded 726 of the 996 placholders
+04/07/2016 16:09:57 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+04/07/2016 16:09:57 [DEBUG] 	Adding sub command 'placeholders'
+04/07/2016 16:09:57 [INFO] Adding teamname group 'default' ...
+04/07/2016 16:09:57 [DEBUG] 	Adding sub command 'help'
+04/07/2016 16:09:57 [DEBUG] 	Adding sub command 'about'
+04/07/2016 16:09:57 [DEBUG] 	Adding sub command 'changelog'
+04/07/2016 16:09:57 [DEBUG] 	Adding sub command 'uploadlog'
+04/07/2016 16:09:57 [DEBUG] 	Adding sub command 'reload'
+04/07/2016 16:09:57 [DEBUG] 	Adding sub command 'groups'
+04/07/2016 16:09:57 [DEBUG] 	Adding sub command 'permissions'
+04/07/2016 16:09:57 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+04/07/2016 16:09:57 [DEBUG] 	Adding sub command 'uploadconfig'
+04/07/2016 16:09:57 [INFO] Loading placeholders ...
+04/07/2016 16:09:57 [INFO] Global refresh rate of all animated names: 100 ticks
+04/07/2016 16:09:57 [DEBUG] 	Adding sub command 'resetconfig'
+04/07/2016 16:09:57 [INFO] Loading messages ...
+04/07/2016 16:09:57 [INFO] Loading language file: lang_en
+04/07/2016 16:11:57 [INFO] Hooked into Multiverse!
+04/07/2016 16:11:58 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+04/07/2016 16:11:57 [INFO] Loaded 726 of the 996 placholders
+04/07/2016 16:11:58 [INFO] Adding command 'animatednames'
+04/07/2016 16:11:58 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+04/07/2016 16:11:57 [INFO] Adding teamname group 'default' ...
+04/07/2016 16:11:58 [DEBUG] 	Adding sub command 'placeholders'
+04/07/2016 16:11:58 [DEBUG] 	Adding sub command 'help'
+04/07/2016 16:11:58 [DEBUG] 	Adding sub command 'groups'
+04/07/2016 16:11:58 [DEBUG] 	Adding sub command 'changelog'
+04/07/2016 16:11:58 [DEBUG] 	Adding sub command 'about'
+04/07/2016 16:11:58 [DEBUG] 	Adding sub command 'permissions'
+04/07/2016 16:11:58 [DEBUG] 	Adding sub command 'reload'
+04/07/2016 16:11:58 [DEBUG] 	Adding sub command 'uploadlog'
+04/07/2016 16:11:54 [INFO] Loading placeholders ...
+04/07/2016 16:11:57 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+04/07/2016 16:11:58 [DEBUG] 	Adding sub command 'uploadconfig'
+04/07/2016 16:11:57 [INFO] Global refresh rate of all animated names: 100 ticks
+04/07/2016 16:11:58 [DEBUG] 	Adding sub command 'resetconfig'
+04/07/2016 16:11:57 [INFO] Loading messages ...
+04/07/2016 16:11:57 [INFO] Loading language file: lang_en
+04/07/2016 16:15:08 [INFO] Hooked into Multiverse!
+04/07/2016 16:15:08 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+04/07/2016 16:15:08 [INFO] Loaded 726 of the 996 placholders
+04/07/2016 16:15:08 [INFO] Adding command 'animatednames'
+04/07/2016 16:15:08 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+04/07/2016 16:15:08 [INFO] Adding teamname group 'default' ...
+04/07/2016 16:15:08 [DEBUG] 	Adding sub command 'placeholders'
+04/07/2016 16:15:08 [DEBUG] 	Adding sub command 'help'
+04/07/2016 16:15:08 [DEBUG] 	Adding sub command 'groups'
+04/07/2016 16:15:08 [DEBUG] 	Adding sub command 'about'
+04/07/2016 16:15:08 [DEBUG] 	Adding sub command 'changelog'
+04/07/2016 16:15:08 [DEBUG] 	Adding sub command 'permissions'
+04/07/2016 16:15:08 [DEBUG] 	Adding sub command 'reload'
+04/07/2016 16:15:08 [INFO] Loading placeholders ...
+04/07/2016 16:15:08 [DEBUG] 	Adding sub command 'uploadlog'
+04/07/2016 16:15:08 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+04/07/2016 16:15:08 [DEBUG] 	Adding sub command 'uploadconfig'
+04/07/2016 16:15:08 [INFO] Global refresh rate of all animated names: 100 ticks
+04/07/2016 16:15:08 [INFO] Loading messages ...
+04/07/2016 16:15:08 [DEBUG] 	Adding sub command 'resetconfig'
+04/07/2016 16:15:08 [INFO] Loading language file: lang_en
+04/07/2016 16:25:30 [INFO] Hooked into Multiverse!
+04/07/2016 16:25:30 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+04/07/2016 16:25:30 [INFO] Loaded 726 of the 996 placholders
+04/07/2016 16:25:30 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+04/07/2016 16:25:30 [INFO] Adding command 'animatednames'
+04/07/2016 16:25:30 [INFO] Adding teamname group 'default' ...
+04/07/2016 16:25:30 [DEBUG] 	Adding sub command 'placeholders'
+04/07/2016 16:25:30 [DEBUG] 	Adding sub command 'groups'
+04/07/2016 16:25:30 [DEBUG] 	Adding sub command 'help'
+04/07/2016 16:25:30 [DEBUG] 	Adding sub command 'changelog'
+04/07/2016 16:25:30 [DEBUG] 	Adding sub command 'permissions'
+04/07/2016 16:25:30 [DEBUG] 	Adding sub command 'reload'
+04/07/2016 16:25:30 [INFO] Loading placeholders ...
+04/07/2016 16:25:30 [DEBUG] 	Adding sub command 'uploadconfig'
+04/07/2016 16:25:30 [DEBUG] 	Adding sub command 'resetconfig'
+04/07/2016 16:25:30 [DEBUG] 	Adding sub command 'about'
+04/07/2016 16:25:30 [INFO] Loading messages ...
+04/07/2016 16:25:30 [INFO] Global refresh rate of all animated names: 100 ticks
+04/07/2016 16:25:30 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+04/07/2016 16:25:30 [DEBUG] 	Adding sub command 'uploadlog'
+04/07/2016 16:25:30 [INFO] Loading language file: lang_en
+04/07/2016 16:30:34 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+04/07/2016 16:30:34 [INFO] Hooked into Multiverse!
+04/07/2016 16:30:34 [INFO] Loaded 726 of the 996 placholders
+04/07/2016 16:30:35 [INFO] Adding command 'animatednames'
+04/07/2016 16:30:34 [INFO] Adding teamname group 'default' ...
+04/07/2016 16:30:35 [DEBUG] 	Adding sub command 'placeholders'
+04/07/2016 16:30:35 [DEBUG] 	Adding sub command 'help'
+04/07/2016 16:30:35 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+04/07/2016 16:30:35 [DEBUG] 	Adding sub command 'changelog'
+04/07/2016 16:30:35 [DEBUG] 	Adding sub command 'about'
+04/07/2016 16:30:35 [DEBUG] 	Adding sub command 'permissions'
+04/07/2016 16:30:35 [DEBUG] 	Adding sub command 'groups'
+04/07/2016 16:30:35 [DEBUG] 	Adding sub command 'uploadlog'
+04/07/2016 16:30:34 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+04/07/2016 16:30:34 [INFO] Global refresh rate of all animated names: 100 ticks
+04/07/2016 16:30:35 [DEBUG] 	Adding sub command 'resetconfig'
+04/07/2016 16:30:35 [DEBUG] 	Adding sub command 'uploadconfig'
+04/07/2016 16:30:34 [INFO] Loading placeholders ...
+04/07/2016 16:30:35 [DEBUG] 	Adding sub command 'reload'
+04/07/2016 16:30:34 [INFO] Loading language file: lang_en
+04/07/2016 16:30:34 [INFO] Loading messages ...
+04/07/2016 16:32:44 [INFO] Hooked into Multiverse!
+04/07/2016 16:32:44 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+04/07/2016 16:32:44 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+04/07/2016 16:32:44 [INFO] Loaded 726 of the 996 placholders
+04/07/2016 16:32:44 [INFO] Adding command 'animatednames'
+04/07/2016 16:32:44 [DEBUG] 	Adding sub command 'placeholders'
+04/07/2016 16:32:44 [INFO] Adding teamname group 'default' ...
+04/07/2016 16:32:44 [DEBUG] 	Adding sub command 'help'
+04/07/2016 16:32:44 [DEBUG] 	Adding sub command 'groups'
+04/07/2016 16:32:44 [DEBUG] 	Adding sub command 'changelog'
+04/07/2016 16:32:44 [DEBUG] 	Adding sub command 'permissions'
+04/07/2016 16:32:44 [DEBUG] 	Adding sub command 'uploadlog'
+04/07/2016 16:32:44 [DEBUG] 	Adding sub command 'reload'
+04/07/2016 16:32:44 [INFO] Loading placeholders ...
+04/07/2016 16:32:44 [DEBUG] 	Adding sub command 'uploadconfig'
+04/07/2016 16:32:44 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+04/07/2016 16:32:44 [DEBUG] 	Adding sub command 'resetconfig'
+04/07/2016 16:32:44 [INFO] Global refresh rate of all animated names: 100 ticks
+04/07/2016 16:32:44 [INFO] Loading messages ...
+04/07/2016 16:32:44 [INFO] Loading language file: lang_en
+04/07/2016 16:32:44 [DEBUG] 	Adding sub command 'about'
+06/07/2016 13:28:04 [INFO] Adding command 'animatednames'
+06/07/2016 13:28:03 [INFO] Adding teamname group 'default' ...
+06/07/2016 13:28:03 [INFO] Hooked into Multiverse!
+06/07/2016 13:28:04 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+06/07/2016 13:28:04 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+06/07/2016 13:28:03 [INFO] Loaded 726 of the 996 placholders
+06/07/2016 13:28:04 [DEBUG] 	Adding sub command 'help'
+06/07/2016 13:28:01 [INFO] Loading placeholders ...
+06/07/2016 13:28:03 [INFO] Global refresh rate of all animated names: 100 ticks
+06/07/2016 13:28:04 [INFO] Loading language file: lang_en
+06/07/2016 13:28:04 [DEBUG] 	Adding sub command 'placeholders'
+06/07/2016 13:28:04 [DEBUG] 	Adding sub command 'groups'
+06/07/2016 13:28:04 [DEBUG] 	Adding sub command 'resetconfig'
+06/07/2016 13:28:04 [DEBUG] 	Adding sub command 'uploadconfig'
+06/07/2016 13:28:04 [DEBUG] 	Adding sub command 'about'
+06/07/2016 13:28:04 [DEBUG] 	Adding sub command 'reload'
+06/07/2016 13:28:03 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+06/07/2016 13:28:04 [DEBUG] 	Adding sub command 'uploadlog'
+06/07/2016 13:28:04 [DEBUG] 	Adding sub command 'permissions'
+06/07/2016 13:28:04 [DEBUG] 	Adding sub command 'changelog'
+06/07/2016 13:28:04 [INFO] Loading messages ...
+06/07/2016 13:32:51 [INFO] Hooked into Multiverse!
+06/07/2016 13:32:52 [DEBUG] 	Adding sub command 'placeholders'
+06/07/2016 13:32:52 [INFO] Adding command 'animatednames'
+06/07/2016 13:32:52 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+06/07/2016 13:32:52 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+06/07/2016 13:32:52 [INFO] Loaded 726 of the 996 placholders
+06/07/2016 13:32:52 [DEBUG] 	Adding sub command 'uploadlog'
+06/07/2016 13:32:52 [DEBUG] 	Adding sub command 'reload'
+06/07/2016 13:32:52 [DEBUG] 	Adding sub command 'about'
+06/07/2016 13:32:52 [DEBUG] 	Adding sub command 'groups'
+06/07/2016 13:32:52 [INFO] Adding teamname group 'default' ...
+06/07/2016 13:32:51 [INFO] Loading placeholders ...
+06/07/2016 13:32:52 [DEBUG] 	Adding sub command 'changelog'
+06/07/2016 13:32:52 [DEBUG] 	Adding sub command 'permissions'
+06/07/2016 13:32:52 [DEBUG] 	Adding sub command 'help'
+06/07/2016 13:32:52 [INFO] Loading language file: lang_en
+06/07/2016 13:32:52 [INFO] Loading messages ...
+06/07/2016 13:32:52 [DEBUG] 	Adding sub command 'resetconfig'
+06/07/2016 13:32:52 [DEBUG] 	Adding sub command 'uploadconfig'
+06/07/2016 13:32:52 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+06/07/2016 13:32:52 [INFO] Global refresh rate of all animated names: 100 ticks
+06/07/2016 13:35:21 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+06/07/2016 13:35:21 [INFO] Adding command 'animatednames'
+06/07/2016 13:35:21 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+06/07/2016 13:35:18 [INFO] Hooked into Multiverse!
+06/07/2016 13:35:20 [INFO] Loaded 726 of the 996 placholders
+06/07/2016 13:35:21 [DEBUG] 	Adding sub command 'help'
+06/07/2016 13:35:21 [DEBUG] 	Adding sub command 'placeholders'
+06/07/2016 13:35:20 [INFO] Adding teamname group 'default' ...
+06/07/2016 13:35:21 [DEBUG] 	Adding sub command 'changelog'
+06/07/2016 13:35:21 [DEBUG] 	Adding sub command 'groups'
+06/07/2016 13:35:20 [INFO] Loading language file: lang_en
+06/07/2016 13:35:20 [INFO] Loading messages ...
+06/07/2016 13:35:20 [INFO] Global refresh rate of all animated names: 100 ticks
+06/07/2016 13:35:21 [DEBUG] 	Adding sub command 'reload'
+06/07/2016 13:35:21 [DEBUG] 	Adding sub command 'permissions'
+06/07/2016 13:35:21 [DEBUG] 	Adding sub command 'about'
+06/07/2016 13:35:21 [DEBUG] 	Adding sub command 'resetconfig'
+06/07/2016 13:35:20 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+06/07/2016 13:35:17 [INFO] Loading placeholders ...
+06/07/2016 13:35:21 [DEBUG] 	Adding sub command 'uploadconfig'
+06/07/2016 13:35:21 [DEBUG] 	Adding sub command 'uploadlog'
+06/07/2016 14:24:46 [DEBUG] 	Adding sub command 'uploadlog'
+06/07/2016 14:24:46 [INFO] Adding teamname group 'default' ...
+06/07/2016 14:24:46 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+06/07/2016 14:24:46 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+06/07/2016 14:24:46 [DEBUG] 	Adding sub command 'about'
+06/07/2016 14:24:46 [DEBUG] 	Adding sub command 'placeholders'
+06/07/2016 14:24:45 [INFO] Hooked into Multiverse!
+06/07/2016 14:24:46 [DEBUG] 	Adding sub command 'help'
+06/07/2016 14:24:46 [INFO] Adding command 'animatednames'
+06/07/2016 14:24:46 [DEBUG] 	Adding sub command 'resetconfig'
+06/07/2016 14:24:46 [DEBUG] 	Adding sub command 'reload'
+06/07/2016 14:24:46 [DEBUG] 	Adding sub command 'groups'
+06/07/2016 14:24:46 [INFO] Loaded 726 of the 996 placholders
+06/07/2016 14:24:46 [DEBUG] 	Adding sub command 'permissions'
+06/07/2016 14:24:46 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+06/07/2016 14:24:46 [INFO] Loading messages ...
+06/07/2016 14:24:46 [INFO] Loading language file: lang_en
+06/07/2016 14:24:46 [DEBUG] 	Adding sub command 'changelog'
+06/07/2016 14:24:45 [INFO] Loading placeholders ...
+06/07/2016 14:24:46 [INFO] Global refresh rate of all animated names: 100 ticks
+06/07/2016 14:24:46 [DEBUG] 	Adding sub command 'uploadconfig'
+06/07/2016 15:02:34 [INFO] Hooked into Multiverse!
+06/07/2016 15:02:35 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+06/07/2016 15:02:35 [INFO] Loaded 726 of the 996 placholders
+06/07/2016 15:02:35 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+06/07/2016 15:02:35 [DEBUG] 	Adding sub command 'uploadconfig'
+06/07/2016 15:02:35 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+06/07/2016 15:02:34 [INFO] Loading placeholders ...
+06/07/2016 15:02:35 [DEBUG] 	Adding sub command 'reload'
+06/07/2016 15:02:35 [DEBUG] 	Adding sub command 'permissions'
+06/07/2016 15:02:35 [DEBUG] 	Adding sub command 'about'
+06/07/2016 15:02:35 [DEBUG] 	Adding sub command 'changelog'
+06/07/2016 15:02:35 [DEBUG] 	Adding sub command 'groups'
+06/07/2016 15:02:35 [DEBUG] 	Adding sub command 'placeholders'
+06/07/2016 15:02:35 [INFO] Adding teamname group 'default' ...
+06/07/2016 15:02:35 [DEBUG] 	Adding sub command 'help'
+06/07/2016 15:02:35 [DEBUG] 	Adding sub command 'resetconfig'
+06/07/2016 15:02:35 [INFO] Global refresh rate of all animated names: 100 ticks
+06/07/2016 15:02:35 [INFO] Adding command 'animatednames'
+06/07/2016 15:02:35 [INFO] Loading language file: lang_en
+06/07/2016 15:02:35 [INFO] Loading messages ...
+06/07/2016 15:02:35 [DEBUG] 	Adding sub command 'uploadlog'
+06/07/2016 15:42:40 [DEBUG] 	Adding sub command 'changelog'
+06/07/2016 15:42:40 [DEBUG] 	Adding sub command 'permissions'
+06/07/2016 15:42:39 [INFO] Loading messages ...
+06/07/2016 15:42:39 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+06/07/2016 15:42:40 [DEBUG] 	Adding sub command 'groups'
+06/07/2016 15:42:40 [DEBUG] 	Adding sub command 'reload'
+06/07/2016 15:42:39 [INFO] Loading placeholders ...
+06/07/2016 15:42:39 [INFO] Global refresh rate of all animated names: 100 ticks
+06/07/2016 15:42:40 [DEBUG] 	Adding sub command 'uploadlog'
+06/07/2016 15:42:40 [DEBUG] 	Adding sub command 'uploadconfig'
+06/07/2016 15:42:40 [DEBUG] 	Adding sub command 'about'
+06/07/2016 15:42:40 [DEBUG] 	Adding sub command 'placeholders'
+06/07/2016 15:42:40 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+06/07/2016 15:42:39 [INFO] Hooked into Multiverse!
+06/07/2016 15:42:40 [DEBUG] 	Adding sub command 'help'
+06/07/2016 15:42:40 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+06/07/2016 15:42:40 [DEBUG] 	Adding sub command 'resetconfig'
+06/07/2016 15:42:39 [INFO] Adding teamname group 'default' ...
+06/07/2016 15:42:39 [INFO] Loading language file: lang_en
+06/07/2016 15:42:40 [INFO] Adding command 'animatednames'
+06/07/2016 15:42:39 [INFO] Loaded 726 of the 996 placholders
+07/07/2016 12:05:27 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+07/07/2016 12:05:26 [INFO] Adding teamname group 'default' ...
+07/07/2016 12:05:27 [DEBUG] 	Adding sub command 'uploadconfig'
+07/07/2016 12:05:27 [DEBUG] 	Adding sub command 'permissions'
+07/07/2016 12:05:26 [INFO] Global refresh rate of all animated names: 100 ticks
+07/07/2016 12:05:27 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+07/07/2016 12:05:26 [INFO] Hooked into Multiverse!
+07/07/2016 12:05:27 [DEBUG] 	Adding sub command 'groups'
+07/07/2016 12:05:27 [DEBUG] 	Adding sub command 'help'
+07/07/2016 12:05:27 [DEBUG] 	Adding sub command 'placeholders'
+07/07/2016 12:05:27 [INFO] Adding command 'animatednames'
+07/07/2016 12:05:26 [INFO] Loaded 726 of the 996 placholders
+07/07/2016 12:05:27 [DEBUG] 	Adding sub command 'changelog'
+07/07/2016 12:05:26 [INFO] Loading messages ...
+07/07/2016 12:05:27 [DEBUG] 	Adding sub command 'about'
+07/07/2016 12:05:26 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+07/07/2016 12:05:27 [DEBUG] 	Adding sub command 'resetconfig'
+07/07/2016 12:05:27 [DEBUG] 	Adding sub command 'reload'
+07/07/2016 12:05:27 [DEBUG] 	Adding sub command 'uploadlog'
+07/07/2016 12:05:26 [INFO] Loading placeholders ...
+07/07/2016 12:05:26 [INFO] Loading language file: lang_en
+07/07/2016 12:25:15 [INFO] Hooked into Multiverse!
+07/07/2016 12:25:17 [INFO] Loaded 813 of the 1083 placholders
+07/07/2016 12:25:18 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+07/07/2016 12:25:19 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+07/07/2016 12:25:19 [INFO] Adding command 'animatednames'
+07/07/2016 12:25:17 [INFO] Adding teamname group 'default' ...
+07/07/2016 12:25:19 [DEBUG] 	Adding sub command 'placeholders'
+07/07/2016 12:25:19 [DEBUG] 	Adding sub command 'uploadlog'
+07/07/2016 12:25:17 [INFO] Loading language file: lang_en
+07/07/2016 12:25:19 [DEBUG] 	Adding sub command 'resetconfig'
+07/07/2016 12:25:17 [INFO] Global refresh rate of all animated names: 100 ticks
+07/07/2016 12:25:17 [INFO] Loading messages ...
+07/07/2016 12:25:19 [DEBUG] 	Adding sub command 'uploadconfig'
+07/07/2016 12:25:17 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+07/07/2016 12:25:15 [INFO] Loading placeholders ...
+07/07/2016 12:25:19 [DEBUG] 	Adding sub command 'reload'
+07/07/2016 12:25:19 [DEBUG] 	Adding sub command 'help'
+07/07/2016 12:25:19 [DEBUG] 	Adding sub command 'groups'
+07/07/2016 12:25:19 [DEBUG] 	Adding sub command 'permissions'
+07/07/2016 12:25:19 [DEBUG] 	Adding sub command 'changelog'
+07/07/2016 12:25:19 [DEBUG] 	Adding sub command 'about'
+07/07/2016 12:27:25 [INFO] Hooked into Multiverse!
+07/07/2016 12:27:25 [INFO] Loaded 813 of the 1083 placholders
+07/07/2016 12:27:29 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+07/07/2016 12:27:29 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+07/07/2016 12:27:29 [INFO] Adding command 'animatednames'
+07/07/2016 12:27:25 [INFO] Adding teamname group 'default' ...
+07/07/2016 12:27:29 [DEBUG] 	Adding sub command 'placeholders'
+07/07/2016 12:27:29 [DEBUG] 	Adding sub command 'help'
+07/07/2016 12:27:29 [DEBUG] 	Adding sub command 'changelog'
+07/07/2016 12:27:29 [DEBUG] 	Adding sub command 'groups'
+07/07/2016 12:27:29 [DEBUG] 	Adding sub command 'about'
+07/07/2016 12:27:29 [DEBUG] 	Adding sub command 'permissions'
+07/07/2016 12:27:25 [INFO] Loading messages ...
+07/07/2016 12:27:25 [INFO] Loading language file: lang_en
+07/07/2016 12:27:29 [DEBUG] 	Adding sub command 'resetconfig'
+07/07/2016 12:27:25 [INFO] Global refresh rate of all animated names: 100 ticks
+07/07/2016 12:27:24 [INFO] Loading placeholders ...
+07/07/2016 12:27:29 [DEBUG] 	Adding sub command 'uploadlog'
+07/07/2016 12:27:29 [DEBUG] 	Adding sub command 'reload'
+07/07/2016 12:27:25 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+07/07/2016 12:27:29 [DEBUG] 	Adding sub command 'uploadconfig'
+07/07/2016 12:40:50 [INFO] Adding command 'animatednames'
+07/07/2016 12:40:49 [INFO] Loaded 813 of the 1083 placholders
+07/07/2016 12:40:49 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+07/07/2016 12:40:48 [INFO] Hooked into Multiverse!
+07/07/2016 12:40:49 [INFO] Adding teamname group 'default' ...
+07/07/2016 12:40:50 [DEBUG] 	Adding sub command 'groups'
+07/07/2016 12:40:50 [DEBUG] 	Adding sub command 'placeholders'
+07/07/2016 12:40:50 [DEBUG] 	Adding sub command 'help'
+07/07/2016 12:40:49 [INFO] Loading messages ...
+07/07/2016 12:40:49 [INFO] Loading language file: lang_en
+07/07/2016 12:40:50 [DEBUG] 	Adding sub command 'changelog'
+07/07/2016 12:40:49 [INFO] Global refresh rate of all animated names: 100 ticks
+07/07/2016 12:40:50 [DEBUG] 	Adding sub command 'permissions'
+07/07/2016 12:40:49 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+07/07/2016 12:40:48 [INFO] Loading placeholders ...
+07/07/2016 12:40:50 [DEBUG] 	Adding sub command 'uploadconfig'
+07/07/2016 12:40:50 [DEBUG] 	Adding sub command 'uploadlog'
+07/07/2016 12:40:50 [DEBUG] 	Adding sub command 'reload'
+07/07/2016 12:40:50 [DEBUG] 	Adding sub command 'resetconfig'
+07/07/2016 12:40:50 [DEBUG] 	Adding sub command 'about'
+07/07/2016 14:12:17 [INFO] Adding teamname group 'default' ...
+07/07/2016 14:12:18 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+07/07/2016 14:12:18 [INFO] Adding command 'animatednames'
+07/07/2016 14:12:17 [INFO] Loaded 813 of the 1083 placholders
+07/07/2016 14:12:18 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+07/07/2016 14:12:16 [INFO] Hooked into Multiverse!
+07/07/2016 14:12:18 [DEBUG] 	Adding sub command 'placeholders'
+07/07/2016 14:12:18 [DEBUG] 	Adding sub command 'help'
+07/07/2016 14:12:18 [DEBUG] 	Adding sub command 'groups'
+07/07/2016 14:12:18 [DEBUG] 	Adding sub command 'changelog'
+07/07/2016 14:12:18 [DEBUG] 	Adding sub command 'reload'
+07/07/2016 14:12:18 [DEBUG] 	Adding sub command 'permissions'
+07/07/2016 14:12:18 [DEBUG] 	Adding sub command 'uploadlog'
+07/07/2016 14:12:16 [INFO] Loading placeholders ...
+07/07/2016 14:12:17 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+07/07/2016 14:12:18 [DEBUG] 	Adding sub command 'uploadconfig'
+07/07/2016 14:12:17 [INFO] Global refresh rate of all animated names: 100 ticks
+07/07/2016 14:12:18 [DEBUG] 	Adding sub command 'about'
+07/07/2016 14:12:18 [INFO] Loading messages ...
+07/07/2016 14:12:18 [INFO] Loading language file: lang_en
+07/07/2016 14:12:18 [DEBUG] 	Adding sub command 'resetconfig'
+08/07/2016 10:13:42 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+08/07/2016 10:13:41 [INFO] Loaded 726 of the 996 placholders
+08/07/2016 10:13:42 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+08/07/2016 10:13:41 [INFO] Hooked into Multiverse!
+08/07/2016 10:13:41 [INFO] Adding teamname group 'default' ...
+08/07/2016 10:13:42 [INFO] Adding command 'animatednames'
+08/07/2016 10:13:42 [DEBUG] 	Adding sub command 'help'
+08/07/2016 10:13:41 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+08/07/2016 10:13:41 [INFO] Loading language file: lang_en
+08/07/2016 10:13:41 [INFO] Loading messages ...
+08/07/2016 10:13:42 [DEBUG] 	Adding sub command 'changelog'
+08/07/2016 10:13:42 [DEBUG] 	Adding sub command 'permissions'
+08/07/2016 10:13:42 [DEBUG] 	Adding sub command 'uploadlog'
+08/07/2016 10:13:42 [DEBUG] 	Adding sub command 'reload'
+08/07/2016 10:13:40 [INFO] Loading placeholders ...
+08/07/2016 10:13:42 [DEBUG] 	Adding sub command 'about'
+08/07/2016 10:13:41 [INFO] Global refresh rate of all animated names: 100 ticks
+08/07/2016 10:13:42 [DEBUG] 	Adding sub command 'groups'
+08/07/2016 10:13:42 [DEBUG] 	Adding sub command 'placeholders'
+08/07/2016 10:13:42 [DEBUG] 	Adding sub command 'uploadconfig'
+08/07/2016 10:13:42 [DEBUG] 	Adding sub command 'resetconfig'
+08/07/2016 11:30:16 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+08/07/2016 11:30:15 [INFO] Loaded 813 of the 1083 placholders
+08/07/2016 11:30:16 [INFO] Adding command 'animatednames'
+08/07/2016 11:30:15 [INFO] Adding teamname group 'default' ...
+08/07/2016 11:30:16 [DEBUG] 	Adding sub command 'placeholders'
+08/07/2016 11:30:16 [DEBUG] 	Adding sub command 'groups'
+08/07/2016 11:30:16 [DEBUG] 	Adding sub command 'permissions'
+08/07/2016 11:30:16 [DEBUG] 	Adding sub command 'uploadconfig'
+08/07/2016 11:30:16 [DEBUG] 	Adding sub command 'reload'
+08/07/2016 11:30:16 [DEBUG] 	Adding sub command 'uploadlog'
+08/07/2016 11:30:16 [DEBUG] 	Adding sub command 'help'
+08/07/2016 11:30:15 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+08/07/2016 11:30:15 [INFO] Loading placeholders ...
+08/07/2016 11:30:16 [DEBUG] 	Adding sub command 'about'
+08/07/2016 11:30:16 [DEBUG] 	Adding sub command 'changelog'
+08/07/2016 11:30:15 [INFO] Global refresh rate of all animated names: 100 ticks
+08/07/2016 11:30:16 [DEBUG] 	Adding sub command 'resetconfig'
+08/07/2016 11:30:15 [INFO] Loading messages ...
+08/07/2016 11:30:15 [INFO] Loading language file: lang_en
+08/07/2016 11:30:15 [INFO] Hooked into Multiverse!
+08/07/2016 11:30:15 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+08/07/2016 14:22:26 [INFO] Hooked into Multiverse!
+08/07/2016 14:22:28 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+08/07/2016 14:22:27 [INFO] Loaded 813 of the 1083 placholders
+08/07/2016 14:22:28 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+08/07/2016 14:22:27 [INFO] Loading language file: lang_en
+08/07/2016 14:22:27 [INFO] Loading messages ...
+08/07/2016 14:22:28 [DEBUG] 	Adding sub command 'resetconfig'
+08/07/2016 14:22:27 [INFO] Global refresh rate of all animated names: 100 ticks
+08/07/2016 14:22:28 [DEBUG] 	Adding sub command 'changelog'
+08/07/2016 14:22:28 [DEBUG] 	Adding sub command 'about'
+08/07/2016 14:22:28 [DEBUG] 	Adding sub command 'help'
+08/07/2016 14:22:28 [DEBUG] 	Adding sub command 'permissions'
+08/07/2016 14:22:28 [DEBUG] 	Adding sub command 'reload'
+08/07/2016 14:22:28 [DEBUG] 	Adding sub command 'uploadconfig'
+08/07/2016 14:22:27 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+08/07/2016 14:22:28 [DEBUG] 	Adding sub command 'groups'
+08/07/2016 14:22:28 [DEBUG] 	Adding sub command 'uploadlog'
+08/07/2016 14:22:25 [INFO] Loading placeholders ...
+08/07/2016 14:22:28 [DEBUG] 	Adding sub command 'placeholders'
+08/07/2016 14:22:27 [INFO] Adding teamname group 'default' ...
+08/07/2016 14:22:28 [INFO] Adding command 'animatednames'
+08/07/2016 15:54:48 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+08/07/2016 15:54:49 [DEBUG] 	Adding sub command 'resetconfig'
+08/07/2016 15:54:49 [DEBUG] 	Adding sub command 'about'
+08/07/2016 15:54:49 [DEBUG] 	Adding sub command 'uploadconfig'
+08/07/2016 15:54:49 [DEBUG] 	Adding sub command 'permissions'
+08/07/2016 15:54:49 [DEBUG] 	Adding sub command 'changelog'
+08/07/2016 15:54:49 [DEBUG] 	Adding sub command 'reload'
+08/07/2016 15:54:49 [DEBUG] 	Adding sub command 'uploadlog'
+08/07/2016 15:54:48 [INFO] Global refresh rate of all animated names: 100 ticks
+08/07/2016 15:54:49 [DEBUG] 	Adding sub command 'help'
+08/07/2016 15:54:49 [DEBUG] 	Adding sub command 'groups'
+08/07/2016 15:54:48 [INFO] Adding teamname group 'default' ...
+08/07/2016 15:54:49 [DEBUG] 	Adding sub command 'placeholders'
+08/07/2016 15:54:48 [INFO] Loading messages ...
+08/07/2016 15:54:45 [INFO] Loading placeholders ...
+08/07/2016 15:54:49 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+08/07/2016 15:54:49 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+08/07/2016 15:54:49 [INFO] Adding command 'animatednames'
+08/07/2016 15:54:48 [INFO] Loading language file: lang_en
+08/07/2016 15:54:48 [INFO] Loaded 911 of the 1170 placholders
+08/07/2016 15:54:46 [INFO] Hooked into Multiverse!
+08/07/2016 15:57:41 [INFO] Hooked into Multiverse!
+08/07/2016 15:57:42 [DEBUG] 	Adding sub command 'groups'
+08/07/2016 15:57:42 [INFO] Adding teamname group 'default' ...
+08/07/2016 15:57:42 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+08/07/2016 15:57:42 [INFO] Loaded 911 of the 1170 placholders
+08/07/2016 15:57:42 [INFO] Adding command 'animatednames'
+08/07/2016 15:57:42 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+08/07/2016 15:57:42 [DEBUG] 	Adding sub command 'uploadlog'
+08/07/2016 15:57:42 [DEBUG] 	Adding sub command 'placeholders'
+08/07/2016 15:57:42 [DEBUG] 	Adding sub command 'reload'
+08/07/2016 15:57:42 [DEBUG] 	Adding sub command 'uploadconfig'
+08/07/2016 15:57:42 [DEBUG] 	Adding sub command 'permissions'
+08/07/2016 15:57:42 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+08/07/2016 15:57:42 [DEBUG] 	Adding sub command 'about'
+08/07/2016 15:57:42 [INFO] Loading messages ...
+08/07/2016 15:57:41 [INFO] Loading placeholders ...
+08/07/2016 15:57:42 [DEBUG] 	Adding sub command 'help'
+08/07/2016 15:57:42 [INFO] Global refresh rate of all animated names: 100 ticks
+08/07/2016 15:57:42 [DEBUG] 	Adding sub command 'changelog'
+08/07/2016 15:57:42 [DEBUG] 	Adding sub command 'resetconfig'
+08/07/2016 15:57:42 [INFO] Loading language file: lang_en
+27/08/2016 15:28:09 [DEBUG] 	Adding sub command 'about'
+27/08/2016 15:28:09 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+27/08/2016 15:28:09 [INFO] Loading language file: lang_en
+27/08/2016 15:28:09 [INFO] Hooked into Multiverse!
+27/08/2016 15:28:09 [INFO] Loaded 737 of the 996 placholders
+27/08/2016 15:28:09 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+27/08/2016 15:28:09 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+27/08/2016 15:28:09 [INFO] Loading placeholders ...
+27/08/2016 15:28:09 [DEBUG] 	Adding sub command 'placeholders'
+27/08/2016 15:28:09 [INFO] Global refresh rate of all animated names: 100 ticks
+27/08/2016 15:28:09 [DEBUG] 	Adding sub command 'groups'
+27/08/2016 15:28:09 [DEBUG] 	Adding sub command 'uploadlog'
+27/08/2016 15:28:09 [DEBUG] 	Adding sub command 'reload'
+27/08/2016 15:28:09 [INFO] Adding teamname group 'default' ...
+27/08/2016 15:28:09 [DEBUG] 	Adding sub command 'permissions'
+27/08/2016 15:28:09 [DEBUG] 	Adding sub command 'uploadconfig'
+27/08/2016 15:28:09 [INFO] Adding command 'animatednames'
+27/08/2016 15:28:09 [DEBUG] 	Adding sub command 'resetconfig'
+27/08/2016 15:28:09 [DEBUG] 	Adding sub command 'changelog'
+27/08/2016 15:28:09 [INFO] Loading messages ...
+27/08/2016 15:28:09 [DEBUG] 	Adding sub command 'help'
+28/08/2016 13:03:47 [INFO] Hooked into Multiverse!
+28/08/2016 13:03:47 [INFO] Loaded 737 of the 996 placholders
+28/08/2016 13:03:47 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+28/08/2016 13:03:47 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+28/08/2016 13:03:47 [INFO] Adding command 'animatednames'
+28/08/2016 13:03:47 [DEBUG] 	Adding sub command 'changelog'
+28/08/2016 13:03:47 [DEBUG] 	Adding sub command 'resetconfig'
+28/08/2016 13:03:47 [DEBUG] 	Adding sub command 'help'
+28/08/2016 13:03:47 [INFO] Adding teamname group 'default' ...
+28/08/2016 13:03:47 [DEBUG] 	Adding sub command 'about'
+28/08/2016 13:03:47 [DEBUG] 	Adding sub command 'placeholders'
+28/08/2016 13:03:47 [DEBUG] 	Adding sub command 'uploadconfig'
+28/08/2016 13:03:47 [DEBUG] 	Adding sub command 'groups'
+28/08/2016 13:03:47 [DEBUG] 	Adding sub command 'reload'
+28/08/2016 13:03:47 [DEBUG] 	Adding sub command 'uploadlog'
+28/08/2016 13:03:47 [INFO] Global refresh rate of all animated names: 100 ticks
+28/08/2016 13:03:47 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+28/08/2016 13:03:47 [INFO] Loading placeholders ...
+28/08/2016 13:03:47 [INFO] Loading language file: lang_en
+28/08/2016 13:03:47 [INFO] Loading messages ...
+28/08/2016 13:03:47 [DEBUG] 	Adding sub command 'permissions'
+28/08/2016 13:04:38 [INFO] Hooked into Multiverse!
+28/08/2016 13:04:38 [INFO] Loaded 737 of the 996 placholders
+28/08/2016 13:04:38 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+28/08/2016 13:04:38 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+28/08/2016 13:04:38 [INFO] Adding command 'animatednames'
+28/08/2016 13:04:38 [INFO] Adding teamname group 'default' ...
+28/08/2016 13:04:38 [DEBUG] 	Adding sub command 'help'
+28/08/2016 13:04:38 [DEBUG] 	Adding sub command 'placeholders'
+28/08/2016 13:04:38 [DEBUG] 	Adding sub command 'resetconfig'
+28/08/2016 13:04:38 [DEBUG] 	Adding sub command 'changelog'
+28/08/2016 13:04:38 [DEBUG] 	Adding sub command 'about'
+28/08/2016 13:04:38 [DEBUG] 	Adding sub command 'permissions'
+28/08/2016 13:04:38 [DEBUG] 	Adding sub command 'uploadconfig'
+28/08/2016 13:04:38 [DEBUG] 	Adding sub command 'reload'
+28/08/2016 13:04:38 [DEBUG] 	Adding sub command 'groups'
+28/08/2016 13:04:38 [DEBUG] 	Adding sub command 'uploadlog'
+28/08/2016 13:04:38 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+28/08/2016 13:04:38 [INFO] Global refresh rate of all animated names: 100 ticks
+28/08/2016 13:04:38 [INFO] Loading placeholders ...
+28/08/2016 13:04:38 [INFO] Loading language file: lang_en
+28/08/2016 13:04:38 [INFO] Loading messages ...
+28/08/2016 13:05:04 [INFO] Hooked into Multiverse!
+28/08/2016 13:05:04 [INFO] Loaded 737 of the 996 placholders
+28/08/2016 13:05:04 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+28/08/2016 13:05:04 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+28/08/2016 13:05:04 [INFO] Adding command 'animatednames'
+28/08/2016 13:05:04 [DEBUG] 	Adding sub command 'help'
+28/08/2016 13:05:04 [INFO] Adding teamname group 'default' ...
+28/08/2016 13:05:04 [DEBUG] 	Adding sub command 'placeholders'
+28/08/2016 13:05:04 [DEBUG] 	Adding sub command 'changelog'
+28/08/2016 13:05:04 [DEBUG] 	Adding sub command 'resetconfig'
+28/08/2016 13:05:04 [DEBUG] 	Adding sub command 'about'
+28/08/2016 13:05:04 [DEBUG] 	Adding sub command 'uploadconfig'
+28/08/2016 13:05:04 [DEBUG] 	Adding sub command 'permissions'
+28/08/2016 13:05:04 [DEBUG] 	Adding sub command 'groups'
+28/08/2016 13:05:04 [DEBUG] 	Adding sub command 'reload'
+28/08/2016 13:05:04 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+28/08/2016 13:05:04 [INFO] Global refresh rate of all animated names: 100 ticks
+28/08/2016 13:05:04 [INFO] Loading placeholders ...
+28/08/2016 13:05:04 [DEBUG] 	Adding sub command 'uploadlog'
+28/08/2016 13:05:04 [INFO] Loading language file: lang_en
+28/08/2016 13:05:04 [INFO] Loading messages ...
+28/08/2016 13:06:32 [INFO] Hooked into Multiverse!
+28/08/2016 13:06:33 [INFO] Loaded 737 of the 996 placholders
+28/08/2016 13:06:33 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+28/08/2016 13:06:33 [INFO] Adding command 'animatednames'
+28/08/2016 13:06:33 [DEBUG] 	Adding sub command 'help'
+28/08/2016 13:06:33 [DEBUG] 	Adding sub command 'resetconfig'
+28/08/2016 13:06:33 [DEBUG] 	Adding sub command 'changelog'
+28/08/2016 13:06:33 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+28/08/2016 13:06:33 [DEBUG] 	Adding sub command 'about'
+28/08/2016 13:06:33 [DEBUG] 	Adding sub command 'permissions'
+28/08/2016 13:06:33 [INFO] Adding teamname group 'default' ...
+28/08/2016 13:06:33 [DEBUG] 	Adding sub command 'uploadconfig'
+28/08/2016 13:06:33 [DEBUG] 	Adding sub command 'reload'
+28/08/2016 13:06:33 [DEBUG] 	Adding sub command 'groups'
+28/08/2016 13:06:33 [DEBUG] 	Adding sub command 'uploadlog'
+28/08/2016 13:06:33 [INFO] Global refresh rate of all animated names: 100 ticks
+28/08/2016 13:06:33 [DEBUG] 	Adding sub command 'placeholders'
+28/08/2016 13:06:32 [INFO] Loading placeholders ...
+28/08/2016 13:06:33 [INFO] Loading language file: lang_en
+28/08/2016 13:06:33 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+28/08/2016 13:06:33 [INFO] Loading messages ...
+28/08/2016 13:07:36 [INFO] Hooked into Multiverse!
+28/08/2016 13:07:36 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+28/08/2016 13:07:36 [INFO] Loaded 737 of the 996 placholders
+28/08/2016 13:07:36 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+28/08/2016 13:07:36 [INFO] Adding command 'animatednames'
+28/08/2016 13:07:36 [DEBUG] 	Adding sub command 'help'
+28/08/2016 13:07:36 [DEBUG] 	Adding sub command 'changelog'
+28/08/2016 13:07:36 [INFO] Adding teamname group 'default' ...
+28/08/2016 13:07:36 [DEBUG] 	Adding sub command 'about'
+28/08/2016 13:07:36 [DEBUG] 	Adding sub command 'resetconfig'
+28/08/2016 13:07:36 [DEBUG] 	Adding sub command 'placeholders'
+28/08/2016 13:07:36 [DEBUG] 	Adding sub command 'uploadconfig'
+28/08/2016 13:07:36 [DEBUG] 	Adding sub command 'reload'
+28/08/2016 13:07:36 [DEBUG] 	Adding sub command 'permissions'
+28/08/2016 13:07:36 [DEBUG] 	Adding sub command 'groups'
+28/08/2016 13:07:36 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+28/08/2016 13:07:36 [DEBUG] 	Adding sub command 'uploadlog'
+28/08/2016 13:07:36 [INFO] Global refresh rate of all animated names: 100 ticks
+28/08/2016 13:07:36 [INFO] Loading placeholders ...
+28/08/2016 13:07:36 [INFO] Loading language file: lang_en
+28/08/2016 13:07:36 [INFO] Loading messages ...
+28/08/2016 13:39:04 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+28/08/2016 13:39:04 [INFO] Hooked into Multiverse!
+28/08/2016 13:39:04 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+28/08/2016 13:39:04 [INFO] Adding command 'animatednames'
+28/08/2016 13:39:04 [INFO] Loaded 911 of the 1170 placholders
+28/08/2016 13:39:04 [INFO] Adding teamname group 'default' ...
+28/08/2016 13:39:04 [DEBUG] 	Adding sub command 'placeholders'
+28/08/2016 13:39:04 [DEBUG] 	Adding sub command 'changelog'
+28/08/2016 13:39:04 [DEBUG] 	Adding sub command 'groups'
+28/08/2016 13:39:04 [DEBUG] 	Adding sub command 'permissions'
+28/08/2016 13:39:04 [DEBUG] 	Adding sub command 'uploadconfig'
+28/08/2016 13:39:04 [DEBUG] 	Adding sub command 'resetconfig'
+28/08/2016 13:39:04 [DEBUG] 	Adding sub command 'uploadlog'
+28/08/2016 13:39:04 [DEBUG] 	Adding sub command 'reload'
+28/08/2016 13:39:04 [DEBUG] 	Adding sub command 'about'
+28/08/2016 13:39:04 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+28/08/2016 13:39:04 [DEBUG] 	Adding sub command 'help'
+28/08/2016 13:39:04 [INFO] Global refresh rate of all animated names: 100 ticks
+28/08/2016 13:39:04 [INFO] Loading placeholders ...
+28/08/2016 13:39:04 [INFO] Loading language file: lang_en
+28/08/2016 13:39:04 [INFO] Loading messages ...
+28/08/2016 21:05:35 [INFO] Adding command 'animatednames'
+28/08/2016 21:05:35 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+28/08/2016 21:05:34 [INFO] Hooked into Multiverse!
+28/08/2016 21:05:35 [DEBUG] 	Adding sub command 'help'
+28/08/2016 21:05:35 [DEBUG] 	Adding sub command 'placeholders'
+28/08/2016 21:05:34 [INFO] Loaded 737 of the 996 placholders
+28/08/2016 21:05:35 [DEBUG] 	Adding sub command 'permissions'
+28/08/2016 21:05:35 [DEBUG] 	Adding sub command 'about'
+28/08/2016 21:05:34 [INFO] Adding teamname group 'default' ...
+28/08/2016 21:05:35 [DEBUG] 	Adding sub command 'changelog'
+28/08/2016 21:05:35 [DEBUG] 	Adding sub command 'uploadlog'
+28/08/2016 21:05:35 [DEBUG] 	Adding sub command 'reload'
+28/08/2016 21:05:35 [DEBUG] 	Adding sub command 'groups'
+28/08/2016 21:05:34 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+28/08/2016 21:05:35 [DEBUG] 	Adding sub command 'uploadconfig'
+28/08/2016 21:05:34 [INFO] Global refresh rate of all animated names: 100 ticks
+28/08/2016 21:05:35 [DEBUG] 	Adding sub command 'resetconfig'
+28/08/2016 21:05:34 [INFO] Loading placeholders ...
+28/08/2016 21:05:34 [INFO] Loading messages ...
+28/08/2016 21:05:34 [INFO] Loading language file: lang_en
+28/08/2016 21:11:39 [INFO] Hooked into Multiverse!
+28/08/2016 21:11:40 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+28/08/2016 21:11:39 [INFO] Loaded 737 of the 996 placholders
+28/08/2016 21:11:40 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+28/08/2016 21:11:40 [INFO] Adding command 'animatednames'
+28/08/2016 21:11:40 [DEBUG] 	Adding sub command 'changelog'
+28/08/2016 21:11:39 [INFO] Adding teamname group 'default' ...
+28/08/2016 21:11:40 [DEBUG] 	Adding sub command 'permissions'
+28/08/2016 21:11:40 [DEBUG] 	Adding sub command 'resetconfig'
+28/08/2016 21:11:40 [DEBUG] 	Adding sub command 'help'
+28/08/2016 21:11:40 [DEBUG] 	Adding sub command 'about'
+28/08/2016 21:11:40 [DEBUG] 	Adding sub command 'placeholders'
+28/08/2016 21:11:40 [DEBUG] 	Adding sub command 'reload'
+28/08/2016 21:11:40 [DEBUG] 	Adding sub command 'uploadconfig'
+28/08/2016 21:11:40 [DEBUG] 	Adding sub command 'groups'
+28/08/2016 21:11:39 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+28/08/2016 21:11:40 [DEBUG] 	Adding sub command 'uploadlog'
+28/08/2016 21:11:39 [INFO] Loading placeholders ...
+28/08/2016 21:11:39 [INFO] Loading messages ...
+28/08/2016 21:11:39 [INFO] Loading language file: lang_en
+28/08/2016 21:11:39 [INFO] Global refresh rate of all animated names: 100 ticks
+30/08/2016 16:13:38 [INFO] Loaded 737 of the 996 placholders
+30/08/2016 16:13:38 [INFO] Hooked into Multiverse!
+30/08/2016 16:13:39 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+30/08/2016 16:13:39 [INFO] Adding command 'animatednames'
+30/08/2016 16:13:39 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+30/08/2016 16:13:39 [DEBUG] 	Adding sub command 'changelog'
+30/08/2016 16:13:39 [DEBUG] 	Adding sub command 'help'
+30/08/2016 16:13:39 [DEBUG] 	Adding sub command 'resetconfig'
+30/08/2016 16:13:39 [DEBUG] 	Adding sub command 'about'
+30/08/2016 16:13:38 [INFO] Adding teamname group 'default' ...
+30/08/2016 16:13:39 [DEBUG] 	Adding sub command 'uploadconfig'
+30/08/2016 16:13:39 [DEBUG] 	Adding sub command 'placeholders'
+30/08/2016 16:13:39 [DEBUG] 	Adding sub command 'reload'
+30/08/2016 16:13:39 [DEBUG] 	Adding sub command 'groups'
+30/08/2016 16:13:39 [DEBUG] 	Adding sub command 'permissions'
+30/08/2016 16:13:38 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+30/08/2016 16:13:38 [INFO] Global refresh rate of all animated names: 100 ticks
+30/08/2016 16:13:38 [INFO] Loading placeholders ...
+30/08/2016 16:13:39 [DEBUG] 	Adding sub command 'uploadlog'
+30/08/2016 16:13:38 [INFO] Loading language file: lang_en
+30/08/2016 16:13:38 [INFO] Loading messages ...
+30/08/2016 16:13:45 [INFO] Hooked into Multiverse!
+30/08/2016 16:13:46 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+30/08/2016 16:13:45 [INFO] Loaded 737 of the 996 placholders
+30/08/2016 16:13:46 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+30/08/2016 16:13:46 [INFO] Adding command 'animatednames'
+30/08/2016 16:13:46 [DEBUG] 	Adding sub command 'help'
+30/08/2016 16:13:46 [DEBUG] 	Adding sub command 'changelog'
+30/08/2016 16:13:45 [INFO] Adding teamname group 'default' ...
+30/08/2016 16:13:46 [DEBUG] 	Adding sub command 'resetconfig'
+30/08/2016 16:13:46 [DEBUG] 	Adding sub command 'about'
+30/08/2016 16:13:46 [DEBUG] 	Adding sub command 'permissions'
+30/08/2016 16:13:46 [DEBUG] 	Adding sub command 'reload'
+30/08/2016 16:13:46 [DEBUG] 	Adding sub command 'placeholders'
+30/08/2016 16:13:46 [DEBUG] 	Adding sub command 'uploadconfig'
+30/08/2016 16:13:46 [DEBUG] 	Adding sub command 'groups'
+30/08/2016 16:13:46 [DEBUG] 	Adding sub command 'uploadlog'
+30/08/2016 16:13:45 [INFO] Global refresh rate of all animated names: 100 ticks
+30/08/2016 16:13:45 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+30/08/2016 16:13:45 [INFO] Loading placeholders ...
+30/08/2016 16:13:45 [INFO] Loading messages ...
+30/08/2016 16:13:45 [INFO] Loading language file: lang_en
+30/08/2016 22:52:22 [INFO] Hooked into Multiverse!
+30/08/2016 22:52:22 [INFO] Loaded 737 of the 996 placholders
+30/08/2016 22:52:22 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+30/08/2016 22:52:22 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+30/08/2016 22:52:22 [INFO] Adding command 'animatednames'
+30/08/2016 22:52:22 [DEBUG] 	Adding sub command 'help'
+30/08/2016 22:52:22 [DEBUG] 	Adding sub command 'resetconfig'
+30/08/2016 22:52:22 [DEBUG] 	Adding sub command 'changelog'
+30/08/2016 22:52:22 [DEBUG] 	Adding sub command 'about'
+30/08/2016 22:52:22 [DEBUG] 	Adding sub command 'permissions'
+30/08/2016 22:52:22 [INFO] Adding teamname group 'default' ...
+30/08/2016 22:52:22 [DEBUG] 	Adding sub command 'uploadconfig'
+30/08/2016 22:52:22 [DEBUG] 	Adding sub command 'placeholders'
+30/08/2016 22:52:22 [DEBUG] 	Adding sub command 'reload'
+30/08/2016 22:52:22 [DEBUG] 	Adding sub command 'groups'
+30/08/2016 22:52:22 [DEBUG] 	Adding sub command 'uploadlog'
+30/08/2016 22:52:22 [INFO] Global refresh rate of all animated names: 100 ticks
+30/08/2016 22:52:22 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+30/08/2016 22:52:22 [INFO] Loading placeholders ...
+30/08/2016 22:52:22 [INFO] Loading messages ...
+30/08/2016 22:52:22 [INFO] Loading language file: lang_en
+30/08/2016 22:55:37 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+30/08/2016 22:55:37 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+30/08/2016 22:55:37 [INFO] Hooked into Multiverse!
+30/08/2016 22:55:37 [DEBUG] 	Adding sub command 'changelog'
+30/08/2016 22:55:37 [INFO] Adding command 'animatednames'
+30/08/2016 22:55:37 [DEBUG] 	Adding sub command 'uploadconfig'
+30/08/2016 22:55:37 [DEBUG] 	Adding sub command 'permissions'
+30/08/2016 22:55:37 [INFO] Adding teamname group 'default' ...
+30/08/2016 22:55:37 [DEBUG] 	Adding sub command 'placeholders'
+30/08/2016 22:55:37 [DEBUG] 	Adding sub command 'resetconfig'
+30/08/2016 22:55:37 [INFO] Loaded 911 of the 1170 placholders
+30/08/2016 22:55:37 [DEBUG] 	Adding sub command 'uploadlog'
+30/08/2016 22:55:37 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+30/08/2016 22:55:37 [DEBUG] 	Adding sub command 'groups'
+30/08/2016 22:55:37 [DEBUG] 	Adding sub command 'about'
+30/08/2016 22:55:37 [DEBUG] 	Adding sub command 'reload'
+30/08/2016 22:55:37 [INFO] Global refresh rate of all animated names: 100 ticks
+30/08/2016 22:55:37 [DEBUG] 	Adding sub command 'help'
+30/08/2016 22:55:37 [INFO] Loading messages ...
+30/08/2016 22:55:37 [INFO] Loading placeholders ...
+30/08/2016 22:55:37 [INFO] Loading language file: lang_en
+30/08/2016 22:55:58 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+30/08/2016 22:55:58 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+30/08/2016 22:55:58 [INFO] Hooked into Multiverse!
+30/08/2016 22:55:58 [INFO] Adding command 'animatednames'
+30/08/2016 22:55:58 [INFO] Loaded 911 of the 1170 placholders
+30/08/2016 22:55:58 [DEBUG] 	Adding sub command 'placeholders'
+30/08/2016 22:55:58 [DEBUG] 	Adding sub command 'permissions'
+30/08/2016 22:55:58 [DEBUG] 	Adding sub command 'uploadconfig'
+30/08/2016 22:55:58 [DEBUG] 	Adding sub command 'uploadlog'
+30/08/2016 22:55:58 [INFO] Adding teamname group 'default' ...
+30/08/2016 22:55:58 [DEBUG] 	Adding sub command 'groups'
+30/08/2016 22:55:58 [DEBUG] 	Adding sub command 'changelog'
+30/08/2016 22:55:58 [DEBUG] 	Adding sub command 'resetconfig'
+30/08/2016 22:55:58 [DEBUG] 	Adding sub command 'reload'
+30/08/2016 22:55:58 [INFO] Global refresh rate of all animated names: 100 ticks
+30/08/2016 22:55:58 [DEBUG] 	Adding sub command 'about'
+30/08/2016 22:55:58 [DEBUG] 	Adding sub command 'help'
+30/08/2016 22:55:58 [INFO] Loading messages ...
+30/08/2016 22:55:57 [INFO] Loading placeholders ...
+30/08/2016 22:55:58 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+30/08/2016 22:55:58 [INFO] Loading language file: lang_en
+30/08/2016 23:04:48 [INFO] Hooked into Multiverse!
+30/08/2016 23:04:48 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+30/08/2016 23:04:48 [INFO] Loaded 737 of the 996 placholders
+30/08/2016 23:04:48 [INFO] Adding command 'animatednames'
+30/08/2016 23:04:48 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+30/08/2016 23:04:48 [DEBUG] 	Adding sub command 'help'
+30/08/2016 23:04:48 [DEBUG] 	Adding sub command 'changelog'
+30/08/2016 23:04:48 [DEBUG] 	Adding sub command 'about'
+30/08/2016 23:04:48 [INFO] Adding teamname group 'default' ...
+30/08/2016 23:04:48 [DEBUG] 	Adding sub command 'resetconfig'
+30/08/2016 23:04:48 [DEBUG] 	Adding sub command 'placeholders'
+30/08/2016 23:04:48 [DEBUG] 	Adding sub command 'reload'
+30/08/2016 23:04:48 [DEBUG] 	Adding sub command 'permissions'
+30/08/2016 23:04:48 [DEBUG] 	Adding sub command 'groups'
+30/08/2016 23:04:48 [DEBUG] 	Adding sub command 'uploadlog'
+30/08/2016 23:04:48 [DEBUG] 	Adding sub command 'uploadconfig'
+30/08/2016 23:04:48 [INFO] Global refresh rate of all animated names: 100 ticks
+30/08/2016 23:04:48 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+30/08/2016 23:04:48 [INFO] Loading placeholders ...
+30/08/2016 23:04:48 [INFO] Loading messages ...
+30/08/2016 23:04:48 [INFO] Loading language file: lang_en
+30/08/2016 23:06:44 [INFO] Hooked into Multiverse!
+30/08/2016 23:06:44 [INFO] Loaded 737 of the 996 placholders
+30/08/2016 23:06:44 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+30/08/2016 23:06:44 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+30/08/2016 23:06:44 [INFO] Adding command 'animatednames'
+30/08/2016 23:06:44 [DEBUG] 	Adding sub command 'changelog'
+30/08/2016 23:06:44 [DEBUG] 	Adding sub command 'help'
+30/08/2016 23:06:44 [INFO] Adding teamname group 'default' ...
+30/08/2016 23:06:44 [DEBUG] 	Adding sub command 'uploadconfig'
+30/08/2016 23:06:44 [DEBUG] 	Adding sub command 'about'
+30/08/2016 23:06:44 [DEBUG] 	Adding sub command 'reload'
+30/08/2016 23:06:44 [DEBUG] 	Adding sub command 'placeholders'
+30/08/2016 23:06:44 [DEBUG] 	Adding sub command 'groups'
+30/08/2016 23:06:44 [DEBUG] 	Adding sub command 'uploadlog'
+30/08/2016 23:06:44 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+30/08/2016 23:06:44 [INFO] Loading placeholders ...
+30/08/2016 23:06:44 [DEBUG] 	Adding sub command 'resetconfig'
+30/08/2016 23:06:44 [INFO] Global refresh rate of all animated names: 100 ticks
+30/08/2016 23:06:44 [INFO] Loading language file: lang_en
+30/08/2016 23:06:44 [INFO] Loading messages ...
+30/08/2016 23:06:44 [DEBUG] 	Adding sub command 'permissions'
+30/08/2016 23:09:07 [INFO] Hooked into Multiverse!
+30/08/2016 23:09:07 [INFO] Loaded 737 of the 996 placholders
+30/08/2016 23:09:08 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+30/08/2016 23:09:08 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+30/08/2016 23:09:08 [INFO] Adding command 'animatednames'
+30/08/2016 23:09:08 [DEBUG] 	Adding sub command 'changelog'
+30/08/2016 23:09:08 [DEBUG] 	Adding sub command 'help'
+30/08/2016 23:09:08 [DEBUG] 	Adding sub command 'resetconfig'
+30/08/2016 23:09:08 [DEBUG] 	Adding sub command 'about'
+30/08/2016 23:09:08 [DEBUG] 	Adding sub command 'permissions'
+30/08/2016 23:09:07 [INFO] Adding teamname group 'default' ...
+30/08/2016 23:09:08 [DEBUG] 	Adding sub command 'reload'
+30/08/2016 23:09:08 [DEBUG] 	Adding sub command 'uploadconfig'
+30/08/2016 23:09:08 [DEBUG] 	Adding sub command 'groups'
+30/08/2016 23:09:08 [DEBUG] 	Adding sub command 'placeholders'
+30/08/2016 23:09:08 [DEBUG] 	Adding sub command 'uploadlog'
+30/08/2016 23:09:07 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+30/08/2016 23:09:07 [INFO] Global refresh rate of all animated names: 100 ticks
+30/08/2016 23:09:07 [INFO] Loading placeholders ...
+30/08/2016 23:09:07 [INFO] Loading language file: lang_en
+30/08/2016 23:09:07 [INFO] Loading messages ...
+30/08/2016 23:10:08 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+30/08/2016 23:10:08 [INFO] Hooked into Multiverse!
+30/08/2016 23:10:09 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+30/08/2016 23:10:08 [INFO] Loaded 911 of the 1170 placholders
+30/08/2016 23:10:09 [INFO] Adding command 'animatednames'
+30/08/2016 23:10:09 [DEBUG] 	Adding sub command 'permissions'
+30/08/2016 23:10:09 [DEBUG] 	Adding sub command 'resetconfig'
+30/08/2016 23:10:09 [DEBUG] 	Adding sub command 'changelog'
+30/08/2016 23:10:08 [INFO] Adding teamname group 'default' ...
+30/08/2016 23:10:09 [DEBUG] 	Adding sub command 'uploadconfig'
+30/08/2016 23:10:09 [DEBUG] 	Adding sub command 'uploadlog'
+30/08/2016 23:10:09 [DEBUG] 	Adding sub command 'placeholders'
+30/08/2016 23:10:09 [DEBUG] 	Adding sub command 'reload'
+30/08/2016 23:10:09 [DEBUG] 	Adding sub command 'groups'
+30/08/2016 23:10:08 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+30/08/2016 23:10:09 [DEBUG] 	Adding sub command 'about'
+30/08/2016 23:10:08 [INFO] Global refresh rate of all animated names: 100 ticks
+30/08/2016 23:10:08 [INFO] Loading placeholders ...
+30/08/2016 23:10:09 [DEBUG] 	Adding sub command 'help'
+30/08/2016 23:10:08 [INFO] Loading language file: lang_en
+30/08/2016 23:10:08 [INFO] Loading messages ...
+02/09/2016 12:10:44 [INFO] Hooked into Multiverse!
+02/09/2016 12:10:44 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+02/09/2016 12:10:44 [INFO] Loaded 737 of the 996 placholders
+02/09/2016 12:10:44 [INFO] Adding command 'animatednames'
+02/09/2016 12:10:44 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+02/09/2016 12:10:44 [DEBUG] 	Adding sub command 'help'
+02/09/2016 12:10:44 [DEBUG] 	Adding sub command 'resetconfig'
+02/09/2016 12:10:44 [DEBUG] 	Adding sub command 'changelog'
+02/09/2016 12:10:44 [INFO] Adding teamname group 'default' ...
+02/09/2016 12:10:44 [DEBUG] 	Adding sub command 'uploadconfig'
+02/09/2016 12:10:44 [DEBUG] 	Adding sub command 'placeholders'
+02/09/2016 12:10:44 [DEBUG] 	Adding sub command 'permissions'
+02/09/2016 12:10:44 [DEBUG] 	Adding sub command 'reload'
+02/09/2016 12:10:44 [DEBUG] 	Adding sub command 'groups'
+02/09/2016 12:10:44 [DEBUG] 	Adding sub command 'uploadlog'
+02/09/2016 12:10:44 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+02/09/2016 12:10:44 [INFO] Loading placeholders ...
+02/09/2016 12:10:44 [INFO] Global refresh rate of all animated names: 100 ticks
+02/09/2016 12:10:44 [INFO] Loading language file: lang_en
+02/09/2016 12:10:44 [INFO] Loading messages ...
+02/09/2016 12:10:44 [DEBUG] 	Adding sub command 'about'
+02/09/2016 13:29:04 [INFO] Hooked into Multiverse!
+02/09/2016 13:29:04 [INFO] Loaded 737 of the 996 placholders
+02/09/2016 13:29:05 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+02/09/2016 13:29:05 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+02/09/2016 13:29:05 [INFO] Adding command 'animatednames'
+02/09/2016 13:29:05 [DEBUG] 	Adding sub command 'help'
+02/09/2016 13:29:05 [DEBUG] 	Adding sub command 'changelog'
+02/09/2016 13:29:04 [INFO] Adding teamname group 'default' ...
+02/09/2016 13:29:05 [DEBUG] 	Adding sub command 'resetconfig'
+02/09/2016 13:29:05 [DEBUG] 	Adding sub command 'permissions'
+02/09/2016 13:29:05 [DEBUG] 	Adding sub command 'uploadconfig'
+02/09/2016 13:29:05 [DEBUG] 	Adding sub command 'about'
+02/09/2016 13:29:05 [DEBUG] 	Adding sub command 'placeholders'
+02/09/2016 13:29:05 [DEBUG] 	Adding sub command 'reload'
+02/09/2016 13:29:05 [DEBUG] 	Adding sub command 'groups'
+02/09/2016 13:29:04 [INFO] Global refresh rate of all animated names: 100 ticks
+02/09/2016 13:29:05 [DEBUG] 	Adding sub command 'uploadlog'
+02/09/2016 13:29:04 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+02/09/2016 13:29:04 [INFO] Loading messages ...
+02/09/2016 13:29:04 [INFO] Loading language file: lang_en
+02/09/2016 13:29:04 [INFO] Loading placeholders ...
+03/09/2016 11:51:45 [INFO] Loaded 737 of the 996 placholders
+03/09/2016 11:51:45 [INFO] Hooked into Multiverse!
+03/09/2016 11:51:45 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 11:51:46 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 11:51:46 [INFO] Adding command 'animatednames'
+03/09/2016 11:51:46 [DEBUG] 	Adding sub command 'help'
+03/09/2016 11:51:46 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 11:51:46 [DEBUG] 	Adding sub command 'about'
+03/09/2016 11:51:45 [INFO] Adding teamname group 'default' ...
+03/09/2016 11:51:46 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 11:51:46 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 11:51:46 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 11:51:46 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 11:51:46 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 11:51:45 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 11:51:46 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 11:51:45 [INFO] Loading placeholders ...
+03/09/2016 11:51:45 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 11:51:45 [INFO] Loading messages ...
+03/09/2016 11:51:45 [INFO] Loading language file: lang_en
+03/09/2016 11:51:46 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 11:52:48 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 11:52:48 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 11:52:48 [INFO] Hooked into Multiverse!
+03/09/2016 11:52:48 [INFO] Adding command 'animatednames'
+03/09/2016 11:52:48 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 11:52:48 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 11:52:48 [INFO] Adding teamname group 'default' ...
+03/09/2016 11:52:48 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 11:52:48 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 11:52:48 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 11:52:48 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 11:52:48 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 11:52:48 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 11:52:48 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 11:52:48 [DEBUG] 	Adding sub command 'about'
+03/09/2016 11:52:48 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 11:52:48 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 11:52:48 [DEBUG] 	Adding sub command 'help'
+03/09/2016 11:52:48 [INFO] Loading messages ...
+03/09/2016 11:52:48 [INFO] Loading placeholders ...
+03/09/2016 11:52:48 [INFO] Loading language file: lang_en
+03/09/2016 11:59:00 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 11:59:00 [INFO] Adding command 'animatednames'
+03/09/2016 11:58:59 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 11:58:59 [INFO] Adding teamname group 'default' ...
+03/09/2016 11:59:00 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 11:59:00 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 11:59:00 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 11:59:00 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 11:59:00 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 11:59:00 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 11:59:00 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 11:59:00 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 11:58:59 [INFO] Hooked into Multiverse!
+03/09/2016 11:59:00 [DEBUG] 	Adding sub command 'about'
+03/09/2016 11:58:59 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 11:59:00 [DEBUG] 	Adding sub command 'help'
+03/09/2016 11:58:59 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 11:58:59 [INFO] Loading language file: lang_en
+03/09/2016 11:58:59 [INFO] Loading messages ...
+03/09/2016 11:58:59 [INFO] Loading placeholders ...
+03/09/2016 11:58:59 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 18:50:16 [INFO] Loaded 737 of the 996 placholders
+03/09/2016 18:50:16 [INFO] Hooked into Multiverse!
+03/09/2016 18:50:16 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 18:50:16 [INFO] Adding command 'animatednames'
+03/09/2016 18:50:16 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 18:50:16 [INFO] Adding teamname group 'default' ...
+03/09/2016 18:50:16 [DEBUG] 	Adding sub command 'help'
+03/09/2016 18:50:16 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 18:50:16 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 18:50:16 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 18:50:16 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 18:50:16 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 18:50:16 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 18:50:16 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 18:50:16 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 18:50:16 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 18:50:16 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 18:50:16 [DEBUG] 	Adding sub command 'about'
+03/09/2016 18:50:16 [INFO] Loading placeholders ...
+03/09/2016 18:50:16 [INFO] Loading messages ...
+03/09/2016 18:50:16 [INFO] Loading language file: lang_en
+03/09/2016 18:56:31 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 18:56:30 [INFO] Hooked into Multiverse!
+03/09/2016 18:56:31 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 18:56:31 [INFO] Adding command 'animatednames'
+03/09/2016 18:56:30 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 18:56:31 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 18:56:31 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 18:56:31 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 18:56:31 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 18:56:31 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 18:56:30 [INFO] Adding teamname group 'default' ...
+03/09/2016 18:56:31 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 18:56:31 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 18:56:30 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 18:56:31 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 18:56:31 [DEBUG] 	Adding sub command 'help'
+03/09/2016 18:56:31 [DEBUG] 	Adding sub command 'about'
+03/09/2016 18:56:30 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 18:56:30 [INFO] Loading placeholders ...
+03/09/2016 18:56:30 [INFO] Loading messages ...
+03/09/2016 18:56:30 [INFO] Loading language file: lang_en
+03/09/2016 18:56:50 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 18:56:49 [INFO] Loaded 737 of the 996 placholders
+03/09/2016 18:56:49 [INFO] Hooked into Multiverse!
+03/09/2016 18:56:50 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 18:56:50 [INFO] Adding command 'animatednames'
+03/09/2016 18:56:49 [INFO] Adding teamname group 'default' ...
+03/09/2016 18:56:50 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 18:56:50 [DEBUG] 	Adding sub command 'help'
+03/09/2016 18:56:50 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 18:56:50 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 18:56:50 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 18:56:50 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 18:56:50 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 18:56:50 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 18:56:50 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 18:56:49 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 18:56:50 [DEBUG] 	Adding sub command 'about'
+03/09/2016 18:56:49 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 18:56:49 [INFO] Loading messages ...
+03/09/2016 18:56:49 [INFO] Loading placeholders ...
+03/09/2016 18:56:49 [INFO] Loading language file: lang_en
+03/09/2016 22:39:03 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 22:39:03 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 22:39:03 [INFO] Hooked into Multiverse!
+03/09/2016 22:39:03 [INFO] Adding command 'animatednames'
+03/09/2016 22:39:03 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 22:39:03 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 22:39:03 [INFO] Adding teamname group 'default' ...
+03/09/2016 22:39:03 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 22:39:03 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 22:39:03 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 22:39:03 [DEBUG] 	Adding sub command 'about'
+03/09/2016 22:39:03 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 22:39:03 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 22:39:03 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 22:39:03 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 22:39:03 [DEBUG] 	Adding sub command 'help'
+03/09/2016 22:39:03 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 22:39:03 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 22:39:03 [INFO] Loading placeholders ...
+03/09/2016 22:39:03 [INFO] Loading language file: lang_en
+03/09/2016 22:39:03 [INFO] Loading messages ...
+03/09/2016 22:40:32 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 22:40:32 [INFO] Hooked into Multiverse!
+03/09/2016 22:40:32 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 22:40:32 [INFO] Loaded 737 of the 996 placholders
+03/09/2016 22:40:32 [INFO] Adding teamname group 'default' ...
+03/09/2016 22:40:32 [INFO] Adding command 'animatednames'
+03/09/2016 22:40:32 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 22:40:32 [DEBUG] 	Adding sub command 'help'
+03/09/2016 22:40:32 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 22:40:32 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 22:40:32 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 22:40:32 [DEBUG] 	Adding sub command 'about'
+03/09/2016 22:40:32 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 22:40:32 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 22:40:32 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 22:40:32 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 22:40:32 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 22:40:32 [INFO] Loading placeholders ...
+03/09/2016 22:40:32 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 22:40:32 [INFO] Loading language file: lang_en
+03/09/2016 22:40:32 [INFO] Loading messages ...
+03/09/2016 22:42:57 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 22:42:57 [INFO] Loaded 737 of the 996 placholders
+03/09/2016 22:42:57 [INFO] Hooked into Multiverse!
+03/09/2016 22:42:57 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 22:42:57 [INFO] Adding command 'animatednames'
+03/09/2016 22:42:57 [INFO] Adding teamname group 'default' ...
+03/09/2016 22:42:57 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 22:42:57 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 22:42:57 [DEBUG] 	Adding sub command 'help'
+03/09/2016 22:42:57 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 22:42:57 [DEBUG] 	Adding sub command 'about'
+03/09/2016 22:42:57 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 22:42:57 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 22:42:57 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 22:42:57 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 22:42:57 [INFO] Loading placeholders ...
+03/09/2016 22:42:57 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 22:42:57 [INFO] Loading messages ...
+03/09/2016 22:42:57 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 22:42:57 [INFO] Loading language file: lang_en
+03/09/2016 22:42:57 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 22:43:55 [INFO] Hooked into Multiverse!
+03/09/2016 22:43:55 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 22:43:55 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 22:43:55 [INFO] Adding command 'animatednames'
+03/09/2016 22:43:55 [INFO] Loaded 737 of the 996 placholders
+03/09/2016 22:43:55 [INFO] Adding teamname group 'default' ...
+03/09/2016 22:43:55 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 22:43:55 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 22:43:55 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 22:43:55 [DEBUG] 	Adding sub command 'about'
+03/09/2016 22:43:55 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 22:43:55 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 22:43:55 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 22:43:55 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 22:43:55 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 22:43:55 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 22:43:55 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 22:43:55 [INFO] Loading placeholders ...
+03/09/2016 22:43:55 [DEBUG] 	Adding sub command 'help'
+03/09/2016 22:43:55 [INFO] Loading messages ...
+03/09/2016 22:43:55 [INFO] Loading language file: lang_en
+03/09/2016 22:53:01 [INFO] Hooked into Multiverse!
+03/09/2016 22:53:01 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 22:53:01 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 22:53:01 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 22:53:01 [INFO] Adding command 'animatednames'
+03/09/2016 22:53:01 [INFO] Adding teamname group 'default' ...
+03/09/2016 22:53:01 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 22:53:01 [DEBUG] 	Adding sub command 'help'
+03/09/2016 22:53:01 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 22:53:01 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 22:53:01 [DEBUG] 	Adding sub command 'about'
+03/09/2016 22:53:01 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 22:53:01 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 22:53:01 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 22:53:01 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 22:53:01 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 22:53:01 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 22:53:01 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 22:53:01 [INFO] Loading messages ...
+03/09/2016 22:53:01 [INFO] Loading placeholders ...
+03/09/2016 22:53:01 [INFO] Loading language file: lang_en
+03/09/2016 22:53:40 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 22:53:40 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 22:53:40 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 22:53:40 [INFO] Hooked into Multiverse!
+03/09/2016 22:53:40 [INFO] Adding command 'animatednames'
+03/09/2016 22:53:40 [INFO] Adding teamname group 'default' ...
+03/09/2016 22:53:40 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 22:53:40 [DEBUG] 	Adding sub command 'help'
+03/09/2016 22:53:40 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 22:53:40 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 22:53:40 [DEBUG] 	Adding sub command 'about'
+03/09/2016 22:53:40 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 22:53:40 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 22:53:40 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 22:53:40 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 22:53:40 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 22:53:40 [INFO] Loading placeholders ...
+03/09/2016 22:53:40 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 22:53:40 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 22:53:40 [INFO] Loading messages ...
+03/09/2016 22:53:40 [INFO] Loading language file: lang_en
+03/09/2016 22:58:28 [INFO] Hooked into Multiverse!
+03/09/2016 22:58:28 [INFO] Loaded 737 of the 996 placholders
+03/09/2016 22:58:29 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 22:58:30 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 22:58:28 [INFO] Adding teamname group 'default' ...
+03/09/2016 22:58:30 [INFO] Adding command 'animatednames'
+03/09/2016 22:58:30 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 22:58:30 [DEBUG] 	Adding sub command 'help'
+03/09/2016 22:58:30 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 22:58:30 [DEBUG] 	Adding sub command 'about'
+03/09/2016 22:58:30 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 22:58:30 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 22:58:30 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 22:58:30 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 22:58:30 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 22:58:30 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 22:58:28 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 22:58:28 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 22:58:28 [INFO] Loading placeholders ...
+03/09/2016 22:58:28 [INFO] Loading messages ...
+03/09/2016 22:58:28 [INFO] Loading language file: lang_en
+03/09/2016 23:01:47 [INFO] Hooked into Multiverse!
+03/09/2016 23:01:48 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 23:01:47 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 23:01:48 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 23:01:48 [INFO] Adding command 'animatednames'
+03/09/2016 23:01:48 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 23:01:47 [INFO] Adding teamname group 'default' ...
+03/09/2016 23:01:48 [DEBUG] 	Adding sub command 'help'
+03/09/2016 23:01:48 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 23:01:48 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 23:01:48 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 23:01:48 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 23:01:48 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 23:01:48 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 23:01:48 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 23:01:47 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 23:01:47 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 23:01:48 [DEBUG] 	Adding sub command 'about'
+03/09/2016 23:01:47 [INFO] Loading placeholders ...
+03/09/2016 23:01:47 [INFO] Loading language file: lang_en
+03/09/2016 23:01:47 [INFO] Loading messages ...
+03/09/2016 23:08:30 [INFO] Hooked into Multiverse!
+03/09/2016 23:08:30 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 23:08:30 [INFO] Adding command 'animatednames'
+03/09/2016 23:08:30 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 23:08:30 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 23:08:30 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 23:08:30 [INFO] Adding teamname group 'default' ...
+03/09/2016 23:08:30 [DEBUG] 	Adding sub command 'help'
+03/09/2016 23:08:30 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 23:08:30 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 23:08:30 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 23:08:30 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 23:08:30 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 23:08:30 [DEBUG] 	Adding sub command 'about'
+03/09/2016 23:08:30 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 23:08:30 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 23:08:30 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 23:08:30 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 23:08:29 [INFO] Loading placeholders ...
+03/09/2016 23:08:30 [INFO] Loading language file: lang_en
+03/09/2016 23:08:30 [INFO] Loading messages ...
+03/09/2016 23:08:35 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 23:08:35 [INFO] Hooked into Multiverse!
+03/09/2016 23:08:35 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 23:08:35 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 23:08:35 [INFO] Adding command 'animatednames'
+03/09/2016 23:08:35 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 23:08:35 [INFO] Adding teamname group 'default' ...
+03/09/2016 23:08:35 [DEBUG] 	Adding sub command 'help'
+03/09/2016 23:08:35 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 23:08:35 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 23:08:35 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 23:08:35 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 23:08:35 [DEBUG] 	Adding sub command 'about'
+03/09/2016 23:08:35 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 23:08:35 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 23:08:35 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 23:08:35 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 23:08:35 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 23:08:35 [INFO] Loading messages ...
+03/09/2016 23:08:35 [INFO] Loading language file: lang_en
+03/09/2016 23:08:35 [INFO] Loading placeholders ...
+03/09/2016 23:09:02 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 23:09:02 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 23:09:02 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 23:09:02 [INFO] Hooked into Multiverse!
+03/09/2016 23:09:02 [INFO] Adding command 'animatednames'
+03/09/2016 23:09:02 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 23:09:02 [INFO] Adding teamname group 'default' ...
+03/09/2016 23:09:02 [DEBUG] 	Adding sub command 'help'
+03/09/2016 23:09:02 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 23:09:02 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 23:09:02 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 23:09:02 [DEBUG] 	Adding sub command 'about'
+03/09/2016 23:09:02 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 23:09:02 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 23:09:02 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 23:09:02 [INFO] Loading placeholders ...
+03/09/2016 23:09:02 [INFO] Loading messages ...
+03/09/2016 23:09:02 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 23:09:02 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 23:09:02 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 23:09:02 [INFO] Loading language file: lang_en
+03/09/2016 23:09:45 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 23:09:45 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 23:09:45 [INFO] Hooked into Multiverse!
+03/09/2016 23:09:45 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 23:09:45 [INFO] Adding teamname group 'default' ...
+03/09/2016 23:09:45 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 23:09:45 [INFO] Adding command 'animatednames'
+03/09/2016 23:09:45 [DEBUG] 	Adding sub command 'help'
+03/09/2016 23:09:45 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 23:09:45 [DEBUG] 	Adding sub command 'about'
+03/09/2016 23:09:45 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 23:09:45 [INFO] Loading placeholders ...
+03/09/2016 23:09:45 [INFO] Loading messages ...
+03/09/2016 23:09:45 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 23:09:45 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 23:09:45 [INFO] Loading language file: lang_en
+03/09/2016 23:09:45 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 23:09:45 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 23:09:45 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 23:09:45 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 23:09:45 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 23:10:46 [INFO] Adding command 'animatednames'
+03/09/2016 23:10:45 [INFO] Adding teamname group 'default' ...
+03/09/2016 23:10:46 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 23:10:45 [INFO] Hooked into Multiverse!
+03/09/2016 23:10:45 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 23:10:45 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 23:10:46 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 23:10:46 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 23:10:45 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 23:10:46 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 23:10:46 [DEBUG] 	Adding sub command 'help'
+03/09/2016 23:10:46 [DEBUG] 	Adding sub command 'about'
+03/09/2016 23:10:46 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 23:10:46 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 23:10:46 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 23:10:46 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 23:10:45 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 23:10:45 [INFO] Loading placeholders ...
+03/09/2016 23:10:46 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 23:10:45 [INFO] Loading messages ...
+03/09/2016 23:10:45 [INFO] Loading language file: lang_en
+03/09/2016 23:11:14 [INFO] Hooked into Multiverse!
+03/09/2016 23:11:14 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 23:11:14 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 23:11:14 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 23:11:14 [INFO] Adding command 'animatednames'
+03/09/2016 23:11:14 [INFO] Adding teamname group 'default' ...
+03/09/2016 23:11:14 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 23:11:14 [DEBUG] 	Adding sub command 'help'
+03/09/2016 23:11:14 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 23:11:14 [DEBUG] 	Adding sub command 'about'
+03/09/2016 23:11:14 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 23:11:14 [INFO] Loading placeholders ...
+03/09/2016 23:11:14 [INFO] Loading language file: lang_en
+03/09/2016 23:11:14 [INFO] Loading messages ...
+03/09/2016 23:11:14 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 23:11:14 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 23:11:14 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 23:11:14 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 23:11:14 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 23:11:14 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 23:11:14 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 23:11:33 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 23:11:33 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 23:11:33 [INFO] Adding command 'animatednames'
+03/09/2016 23:11:33 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 23:11:33 [INFO] Hooked into Multiverse!
+03/09/2016 23:11:33 [INFO] Adding teamname group 'default' ...
+03/09/2016 23:11:33 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 23:11:33 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 23:11:33 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 23:11:33 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 23:11:33 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 23:11:33 [DEBUG] 	Adding sub command 'help'
+03/09/2016 23:11:33 [DEBUG] 	Adding sub command 'about'
+03/09/2016 23:11:33 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 23:11:33 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 23:11:33 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 23:11:33 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 23:11:33 [INFO] Loading placeholders ...
+03/09/2016 23:11:33 [INFO] Loading language file: lang_en
+03/09/2016 23:11:33 [INFO] Loading messages ...
+03/09/2016 23:11:33 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 23:11:50 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 23:11:50 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 23:11:50 [INFO] Loaded 911 of the 1170 placholders
+03/09/2016 23:11:50 [INFO] Adding command 'animatednames'
+03/09/2016 23:11:50 [INFO] Adding teamname group 'default' ...
+03/09/2016 23:11:50 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 23:11:50 [INFO] Hooked into Multiverse!
+03/09/2016 23:11:50 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 23:11:50 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 23:11:50 [DEBUG] 	Adding sub command 'about'
+03/09/2016 23:11:50 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 23:11:50 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 23:11:50 [DEBUG] 	Adding sub command 'help'
+03/09/2016 23:11:50 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 23:11:50 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 23:11:50 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 23:11:50 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 23:11:50 [INFO] Loading messages ...
+03/09/2016 23:11:50 [INFO] Loading placeholders ...
+03/09/2016 23:11:50 [INFO] Global refresh rate of all animated names: 100 ticks
+03/09/2016 23:11:50 [INFO] Loading language file: lang_en
+03/09/2016 23:12:18 [INFO] Hooked into Multiverse!
+03/09/2016 23:12:18 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+03/09/2016 23:12:18 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+03/09/2016 23:12:18 [INFO] Loaded 737 of the 996 placholders
+03/09/2016 23:12:18 [INFO] Adding command 'animatednames'
+03/09/2016 23:12:18 [INFO] Adding teamname group 'default' ...
+03/09/2016 23:12:18 [DEBUG] 	Adding sub command 'placeholders'
+03/09/2016 23:12:18 [DEBUG] 	Adding sub command 'groups'
+03/09/2016 23:12:18 [DEBUG] 	Adding sub command 'help'
+03/09/2016 23:12:18 [DEBUG] 	Adding sub command 'resetconfig'
+03/09/2016 23:12:18 [DEBUG] 	Adding sub command 'about'
+03/09/2016 23:12:18 [DEBUG] 	Adding sub command 'changelog'
+03/09/2016 23:12:18 [DEBUG] 	Adding sub command 'reload'
+03/09/2016 23:12:18 [DEBUG] 	Adding sub command 'uploadconfig'
+03/09/2016 23:12:18 [INFO] Loading placeholders ...
+03/09/2016 23:12:18 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+03/09/2016 23:12:18 [DEBUG] 	Adding sub command 'uploadlog'
+03/09/2016 23:12:18 [DEBUG] 	Adding sub command 'permissions'
+03/09/2016 23:12:18 [INFO] Loading language file: lang_en
+03/09/2016 23:12:18 [INFO] Loading messages ...
+03/09/2016 23:12:18 [INFO] Global refresh rate of all animated names: 100 ticks
+05/09/2016 18:29:19 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+05/09/2016 18:29:19 [INFO] Loaded 911 of the 1170 placholders
+05/09/2016 18:29:19 [INFO] Adding command 'animatednames'
+05/09/2016 18:29:19 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+05/09/2016 18:29:19 [INFO] Hooked into Multiverse!
+05/09/2016 18:29:19 [INFO] Adding teamname group 'default' ...
+05/09/2016 18:29:19 [DEBUG] 	Adding sub command 'groups'
+05/09/2016 18:29:19 [DEBUG] 	Adding sub command 'placeholders'
+05/09/2016 18:29:19 [DEBUG] 	Adding sub command 'help'
+05/09/2016 18:29:19 [DEBUG] 	Adding sub command 'resetconfig'
+05/09/2016 18:29:19 [DEBUG] 	Adding sub command 'changelog'
+05/09/2016 18:29:19 [DEBUG] 	Adding sub command 'permissions'
+05/09/2016 18:29:19 [DEBUG] 	Adding sub command 'uploadconfig'
+05/09/2016 18:29:19 [DEBUG] 	Adding sub command 'uploadlog'
+05/09/2016 18:29:19 [DEBUG] 	Adding sub command 'about'
+05/09/2016 18:29:19 [DEBUG] 	Adding sub command 'reload'
+05/09/2016 18:29:19 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+05/09/2016 18:29:19 [INFO] Global refresh rate of all animated names: 100 ticks
+05/09/2016 18:29:18 [INFO] Loading placeholders ...
+05/09/2016 18:29:19 [INFO] Loading language file: lang_en
+05/09/2016 18:29:19 [INFO] Loading messages ...
+05/09/2016 18:44:40 [INFO] Hooked into Multiverse!
+05/09/2016 18:44:41 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+05/09/2016 18:44:41 [INFO] Loaded 911 of the 1170 placholders
+05/09/2016 18:44:41 [INFO] Adding command 'animatednames'
+05/09/2016 18:44:41 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+05/09/2016 18:44:41 [INFO] Adding teamname group 'default' ...
+05/09/2016 18:44:41 [DEBUG] 	Adding sub command 'placeholders'
+05/09/2016 18:44:41 [DEBUG] 	Adding sub command 'groups'
+05/09/2016 18:44:41 [DEBUG] 	Adding sub command 'resetconfig'
+05/09/2016 18:44:41 [DEBUG] 	Adding sub command 'changelog'
+05/09/2016 18:44:41 [DEBUG] 	Adding sub command 'about'
+05/09/2016 18:44:41 [DEBUG] 	Adding sub command 'help'
+05/09/2016 18:44:41 [DEBUG] 	Adding sub command 'uploadlog'
+05/09/2016 18:44:41 [DEBUG] 	Adding sub command 'reload'
+05/09/2016 18:44:41 [DEBUG] 	Adding sub command 'uploadconfig'
+05/09/2016 18:44:41 [DEBUG] 	Adding sub command 'permissions'
+05/09/2016 18:44:40 [INFO] Loading placeholders ...
+05/09/2016 18:44:41 [INFO] Loading messages ...
+05/09/2016 18:44:41 [INFO] Loading language file: lang_en
+05/09/2016 18:44:41 [INFO] Global refresh rate of all animated names: 100 ticks
+05/09/2016 18:44:41 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+05/09/2016 18:46:02 [INFO] Hooked into Multiverse!
+05/09/2016 18:46:02 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+05/09/2016 18:46:02 [INFO] Loaded 737 of the 996 placholders
+05/09/2016 18:46:02 [INFO] Adding teamname group 'default' ...
+05/09/2016 18:46:02 [DEBUG] 	Adding sub command 'placeholders'
+05/09/2016 18:46:02 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+05/09/2016 18:46:02 [DEBUG] 	Adding sub command 'groups'
+05/09/2016 18:46:02 [INFO] Adding command 'animatednames'
+05/09/2016 18:46:02 [DEBUG] 	Adding sub command 'help'
+05/09/2016 18:46:02 [DEBUG] 	Adding sub command 'resetconfig'
+05/09/2016 18:46:02 [DEBUG] 	Adding sub command 'changelog'
+05/09/2016 18:46:02 [DEBUG] 	Adding sub command 'about'
+05/09/2016 18:46:02 [DEBUG] 	Adding sub command 'uploadlog'
+05/09/2016 18:46:02 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+05/09/2016 18:46:02 [INFO] Loading placeholders ...
+05/09/2016 18:46:02 [INFO] Global refresh rate of all animated names: 100 ticks
+05/09/2016 18:46:02 [DEBUG] 	Adding sub command 'uploadconfig'
+05/09/2016 18:46:02 [INFO] Loading language file: lang_en
+05/09/2016 18:46:02 [INFO] Loading messages ...
+05/09/2016 18:46:02 [DEBUG] 	Adding sub command 'permissions'
+05/09/2016 18:46:02 [DEBUG] 	Adding sub command 'reload'
+09/09/2016 20:14:08 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/09/2016 20:14:08 [INFO] Loaded 737 of the 996 placholders
+09/09/2016 20:14:08 [INFO] Hooked into Multiverse!
+09/09/2016 20:14:09 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/09/2016 20:14:09 [INFO] Adding command 'animatednames'
+09/09/2016 20:14:09 [DEBUG] 	Adding sub command 'placeholders'
+09/09/2016 20:14:08 [INFO] Adding teamname group 'default' ...
+09/09/2016 20:14:09 [DEBUG] 	Adding sub command 'groups'
+09/09/2016 20:14:09 [DEBUG] 	Adding sub command 'help'
+09/09/2016 20:14:09 [DEBUG] 	Adding sub command 'changelog'
+09/09/2016 20:14:09 [DEBUG] 	Adding sub command 'about'
+09/09/2016 20:14:09 [DEBUG] 	Adding sub command 'permissions'
+09/09/2016 20:14:09 [DEBUG] 	Adding sub command 'reload'
+09/09/2016 20:14:09 [DEBUG] 	Adding sub command 'resetconfig'
+09/09/2016 20:14:08 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/09/2016 20:14:09 [DEBUG] 	Adding sub command 'uploadlog'
+09/09/2016 20:14:08 [INFO] Global refresh rate of all animated names: 100 ticks
+09/09/2016 20:14:09 [DEBUG] 	Adding sub command 'uploadconfig'
+09/09/2016 20:14:08 [INFO] Loading placeholders ...
+09/09/2016 20:14:08 [INFO] Loading language file: lang_en
+09/09/2016 20:14:08 [INFO] Loading messages ...
+09/09/2016 20:14:38 [INFO] Hooked into Multiverse!
+09/09/2016 20:14:38 [INFO] Loaded 911 of the 1170 placholders
+09/09/2016 20:14:38 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/09/2016 20:14:38 [DEBUG] 	Adding sub command 'placeholders'
+09/09/2016 20:14:38 [INFO] Adding command 'animatednames'
+09/09/2016 20:14:38 [INFO] Adding teamname group 'default' ...
+09/09/2016 20:14:38 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/09/2016 20:14:38 [DEBUG] 	Adding sub command 'help'
+09/09/2016 20:14:38 [DEBUG] 	Adding sub command 'groups'
+09/09/2016 20:14:38 [DEBUG] 	Adding sub command 'changelog'
+09/09/2016 20:14:38 [DEBUG] 	Adding sub command 'permissions'
+09/09/2016 20:14:38 [DEBUG] 	Adding sub command 'uploadlog'
+09/09/2016 20:14:38 [DEBUG] 	Adding sub command 'uploadconfig'
+09/09/2016 20:14:38 [DEBUG] 	Adding sub command 'reload'
+09/09/2016 20:14:38 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/09/2016 20:14:38 [INFO] Loading placeholders ...
+09/09/2016 20:14:38 [INFO] Loading messages ...
+09/09/2016 20:14:38 [INFO] Loading language file: lang_en
+09/09/2016 20:14:38 [INFO] Global refresh rate of all animated names: 100 ticks
+09/09/2016 20:14:38 [DEBUG] 	Adding sub command 'about'
+09/09/2016 20:14:38 [DEBUG] 	Adding sub command 'resetconfig'
+09/09/2016 20:25:56 [INFO] Hooked into Multiverse!
+09/09/2016 20:25:56 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/09/2016 20:25:56 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/09/2016 20:25:56 [INFO] Adding teamname group 'default' ...
+09/09/2016 20:25:56 [INFO] Loaded 737 of the 996 placholders
+09/09/2016 20:25:56 [INFO] Adding command 'animatednames'
+09/09/2016 20:25:56 [DEBUG] 	Adding sub command 'placeholders'
+09/09/2016 20:25:56 [DEBUG] 	Adding sub command 'help'
+09/09/2016 20:25:56 [DEBUG] 	Adding sub command 'changelog'
+09/09/2016 20:25:56 [DEBUG] 	Adding sub command 'groups'
+09/09/2016 20:25:56 [DEBUG] 	Adding sub command 'about'
+09/09/2016 20:25:56 [DEBUG] 	Adding sub command 'reload'
+09/09/2016 20:25:56 [DEBUG] 	Adding sub command 'permissions'
+09/09/2016 20:25:56 [DEBUG] 	Adding sub command 'uploadconfig'
+09/09/2016 20:25:56 [DEBUG] 	Adding sub command 'resetconfig'
+09/09/2016 20:25:56 [INFO] Global refresh rate of all animated names: 100 ticks
+09/09/2016 20:25:56 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/09/2016 20:25:56 [INFO] Loading language file: lang_en
+09/09/2016 20:25:56 [INFO] Loading messages ...
+09/09/2016 20:25:56 [DEBUG] 	Adding sub command 'uploadlog'
+09/09/2016 20:25:56 [INFO] Loading placeholders ...
+09/09/2016 20:28:56 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/09/2016 20:28:56 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/09/2016 20:28:56 [INFO] Loaded 911 of the 1170 placholders
+09/09/2016 20:28:56 [INFO] Adding command 'animatednames'
+09/09/2016 20:28:56 [INFO] Hooked into Multiverse!
+09/09/2016 20:28:56 [INFO] Adding teamname group 'default' ...
+09/09/2016 20:28:56 [DEBUG] 	Adding sub command 'placeholders'
+09/09/2016 20:28:56 [DEBUG] 	Adding sub command 'changelog'
+09/09/2016 20:28:56 [DEBUG] 	Adding sub command 'groups'
+09/09/2016 20:28:56 [DEBUG] 	Adding sub command 'resetconfig'
+09/09/2016 20:28:56 [DEBUG] 	Adding sub command 'about'
+09/09/2016 20:28:56 [DEBUG] 	Adding sub command 'uploadconfig'
+09/09/2016 20:28:56 [DEBUG] 	Adding sub command 'permissions'
+09/09/2016 20:28:56 [DEBUG] 	Adding sub command 'uploadlog'
+09/09/2016 20:28:56 [DEBUG] 	Adding sub command 'reload'
+09/09/2016 20:28:56 [DEBUG] 	Adding sub command 'help'
+09/09/2016 20:28:56 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/09/2016 20:28:56 [INFO] Global refresh rate of all animated names: 100 ticks
+09/09/2016 20:28:56 [INFO] Loading placeholders ...
+09/09/2016 20:28:56 [INFO] Loading language file: lang_en
+09/09/2016 20:28:56 [INFO] Loading messages ...
+09/09/2016 20:29:10 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/09/2016 20:29:09 [INFO] Hooked into Multiverse!
+09/09/2016 20:29:10 [INFO] Loaded 737 of the 996 placholders
+09/09/2016 20:29:10 [INFO] Adding command 'animatednames'
+09/09/2016 20:29:10 [INFO] Adding teamname group 'default' ...
+09/09/2016 20:29:10 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/09/2016 20:29:10 [DEBUG] 	Adding sub command 'placeholders'
+09/09/2016 20:29:10 [DEBUG] 	Adding sub command 'help'
+09/09/2016 20:29:10 [DEBUG] 	Adding sub command 'groups'
+09/09/2016 20:29:10 [DEBUG] 	Adding sub command 'changelog'
+09/09/2016 20:29:10 [DEBUG] 	Adding sub command 'resetconfig'
+09/09/2016 20:29:10 [DEBUG] 	Adding sub command 'about'
+09/09/2016 20:29:10 [DEBUG] 	Adding sub command 'reload'
+09/09/2016 20:29:10 [DEBUG] 	Adding sub command 'uploadlog'
+09/09/2016 20:29:10 [DEBUG] 	Adding sub command 'permissions'
+09/09/2016 20:29:10 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/09/2016 20:29:10 [DEBUG] 	Adding sub command 'uploadconfig'
+09/09/2016 20:29:10 [INFO] Global refresh rate of all animated names: 100 ticks
+09/09/2016 20:29:10 [INFO] Loading messages ...
+09/09/2016 20:29:09 [INFO] Loading placeholders ...
+09/09/2016 20:29:10 [INFO] Loading language file: lang_en
+09/09/2016 20:32:43 [INFO] Loaded 911 of the 1170 placholders
+09/09/2016 20:32:43 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/09/2016 20:32:43 [INFO] Hooked into Multiverse!
+09/09/2016 20:32:43 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/09/2016 20:32:43 [INFO] Adding command 'animatednames'
+09/09/2016 20:32:43 [INFO] Adding teamname group 'default' ...
+09/09/2016 20:32:43 [DEBUG] 	Adding sub command 'placeholders'
+09/09/2016 20:32:43 [DEBUG] 	Adding sub command 'groups'
+09/09/2016 20:32:43 [DEBUG] 	Adding sub command 'resetconfig'
+09/09/2016 20:32:43 [DEBUG] 	Adding sub command 'changelog'
+09/09/2016 20:32:43 [DEBUG] 	Adding sub command 'about'
+09/09/2016 20:32:43 [DEBUG] 	Adding sub command 'permissions'
+09/09/2016 20:32:43 [DEBUG] 	Adding sub command 'uploadlog'
+09/09/2016 20:32:43 [DEBUG] 	Adding sub command 'reload'
+09/09/2016 20:32:43 [DEBUG] 	Adding sub command 'uploadconfig'
+09/09/2016 20:32:43 [DEBUG] 	Adding sub command 'help'
+09/09/2016 20:32:43 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/09/2016 20:32:43 [INFO] Global refresh rate of all animated names: 100 ticks
+09/09/2016 20:32:43 [INFO] Loading placeholders ...
+09/09/2016 20:32:43 [INFO] Loading messages ...
+09/09/2016 20:32:43 [INFO] Loading language file: lang_en
+09/09/2016 20:36:07 [INFO] Hooked into Multiverse!
+09/09/2016 20:36:07 [INFO] Loaded 911 of the 1170 placholders
+09/09/2016 20:36:07 [INFO] Adding command 'animatednames'
+09/09/2016 20:36:07 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/09/2016 20:36:07 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/09/2016 20:36:07 [INFO] Adding teamname group 'default' ...
+09/09/2016 20:36:07 [DEBUG] 	Adding sub command 'placeholders'
+09/09/2016 20:36:07 [DEBUG] 	Adding sub command 'help'
+09/09/2016 20:36:07 [DEBUG] 	Adding sub command 'changelog'
+09/09/2016 20:36:07 [DEBUG] 	Adding sub command 'resetconfig'
+09/09/2016 20:36:07 [DEBUG] 	Adding sub command 'groups'
+09/09/2016 20:36:07 [DEBUG] 	Adding sub command 'about'
+09/09/2016 20:36:07 [DEBUG] 	Adding sub command 'uploadconfig'
+09/09/2016 20:36:07 [DEBUG] 	Adding sub command 'permissions'
+09/09/2016 20:36:07 [DEBUG] 	Adding sub command 'uploadlog'
+09/09/2016 20:36:07 [DEBUG] 	Adding sub command 'reload'
+09/09/2016 20:36:07 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/09/2016 20:36:07 [INFO] Loading placeholders ...
+09/09/2016 20:36:07 [INFO] Global refresh rate of all animated names: 100 ticks
+09/09/2016 20:36:07 [INFO] Loading messages ...
+09/09/2016 20:36:07 [INFO] Loading language file: lang_en
+15/09/2016 22:05:36 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+15/09/2016 22:05:36 [INFO] Loaded 737 of the 996 placholders
+15/09/2016 22:05:36 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+15/09/2016 22:05:36 [INFO] Hooked into Multiverse!
+15/09/2016 22:05:36 [INFO] Adding teamname group 'default' ...
+15/09/2016 22:05:36 [INFO] Adding command 'animatednames'
+15/09/2016 22:05:36 [DEBUG] 	Adding sub command 'placeholders'
+15/09/2016 22:05:36 [DEBUG] 	Adding sub command 'groups'
+15/09/2016 22:05:36 [DEBUG] 	Adding sub command 'help'
+15/09/2016 22:05:36 [DEBUG] 	Adding sub command 'changelog'
+15/09/2016 22:05:36 [DEBUG] 	Adding sub command 'resetconfig'
+15/09/2016 22:05:36 [DEBUG] 	Adding sub command 'about'
+15/09/2016 22:05:36 [DEBUG] 	Adding sub command 'reload'
+15/09/2016 22:05:36 [DEBUG] 	Adding sub command 'uploadlog'
+15/09/2016 22:05:36 [DEBUG] 	Adding sub command 'permissions'
+15/09/2016 22:05:36 [DEBUG] 	Adding sub command 'uploadconfig'
+15/09/2016 22:05:36 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+15/09/2016 22:05:36 [INFO] Loading placeholders ...
+15/09/2016 22:05:36 [INFO] Global refresh rate of all animated names: 100 ticks
+15/09/2016 22:05:36 [INFO] Loading messages ...
+15/09/2016 22:05:36 [INFO] Loading language file: lang_en
+15/09/2016 22:23:17 [INFO] Hooked into Multiverse!
+15/09/2016 22:23:17 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+15/09/2016 22:23:17 [INFO] Loaded 737 of the 996 placholders
+15/09/2016 22:23:17 [INFO] Adding teamname group 'default' ...
+15/09/2016 22:23:17 [INFO] Adding command 'animatednames'
+15/09/2016 22:23:17 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+15/09/2016 22:23:17 [DEBUG] 	Adding sub command 'placeholders'
+15/09/2016 22:23:17 [DEBUG] 	Adding sub command 'help'
+15/09/2016 22:23:17 [DEBUG] 	Adding sub command 'groups'
+15/09/2016 22:23:17 [DEBUG] 	Adding sub command 'resetconfig'
+15/09/2016 22:23:17 [DEBUG] 	Adding sub command 'about'
+15/09/2016 22:23:17 [DEBUG] 	Adding sub command 'changelog'
+15/09/2016 22:23:17 [DEBUG] 	Adding sub command 'permissions'
+15/09/2016 22:23:17 [DEBUG] 	Adding sub command 'reload'
+15/09/2016 22:23:17 [DEBUG] 	Adding sub command 'uploadlog'
+15/09/2016 22:23:17 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+15/09/2016 22:23:17 [DEBUG] 	Adding sub command 'uploadconfig'
+15/09/2016 22:23:17 [INFO] Loading placeholders ...
+15/09/2016 22:23:17 [INFO] Global refresh rate of all animated names: 100 ticks
+15/09/2016 22:23:17 [INFO] Loading messages ...
+15/09/2016 22:23:17 [INFO] Loading language file: lang_en
+18/09/2016 17:54:49 [INFO] Hooked into Multiverse!
+18/09/2016 17:54:49 [INFO] Loaded 911 of the 1170 placholders
+18/09/2016 17:54:50 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+18/09/2016 17:54:50 [INFO] Adding command 'animatednames'
+18/09/2016 17:54:49 [INFO] Adding teamname group 'default' ...
+18/09/2016 17:54:50 [DEBUG] 	Adding sub command 'placeholders'
+18/09/2016 17:54:50 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+18/09/2016 17:54:50 [DEBUG] 	Adding sub command 'help'
+18/09/2016 17:54:50 [DEBUG] 	Adding sub command 'changelog'
+18/09/2016 17:54:50 [DEBUG] 	Adding sub command 'about'
+18/09/2016 17:54:50 [DEBUG] 	Adding sub command 'resetconfig'
+18/09/2016 17:54:50 [DEBUG] 	Adding sub command 'groups'
+18/09/2016 17:54:50 [DEBUG] 	Adding sub command 'permissions'
+18/09/2016 17:54:50 [DEBUG] 	Adding sub command 'uploadlog'
+18/09/2016 17:54:50 [DEBUG] 	Adding sub command 'reload'
+18/09/2016 17:54:50 [DEBUG] 	Adding sub command 'uploadconfig'
+18/09/2016 17:54:49 [INFO] Global refresh rate of all animated names: 100 ticks
+18/09/2016 17:54:49 [INFO] Loading placeholders ...
+18/09/2016 17:54:49 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+18/09/2016 17:54:49 [INFO] Loading messages ...
+18/09/2016 17:54:49 [INFO] Loading language file: lang_en
+30/09/2016 21:55:18 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+30/09/2016 21:55:17 [INFO] Hooked into Multiverse!
+30/09/2016 21:55:17 [INFO] Loaded 911 of the 1170 placholders
+30/09/2016 21:55:19 [INFO] Adding command 'animatednames'
+30/09/2016 21:55:19 [DEBUG] 	Adding sub command 'placeholders'
+30/09/2016 21:55:17 [INFO] Adding teamname group 'default' ...
+30/09/2016 21:55:19 [DEBUG] 	Adding sub command 'groups'
+30/09/2016 21:55:19 [DEBUG] 	Adding sub command 'help'
+30/09/2016 21:55:19 [DEBUG] 	Adding sub command 'changelog'
+30/09/2016 21:55:19 [DEBUG] 	Adding sub command 'about'
+30/09/2016 21:55:19 [DEBUG] 	Adding sub command 'resetconfig'
+30/09/2016 21:55:19 [DEBUG] 	Adding sub command 'uploadconfig'
+30/09/2016 21:55:19 [DEBUG] 	Adding sub command 'permissions'
+30/09/2016 21:55:17 [INFO] Global refresh rate of all animated names: 100 ticks
+30/09/2016 21:55:17 [INFO] Loading placeholders ...
+30/09/2016 21:55:17 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+30/09/2016 21:55:19 [DEBUG] 	Adding sub command 'uploadlog'
+30/09/2016 21:55:17 [INFO] Loading language file: lang_en
+30/09/2016 21:55:17 [INFO] Loading messages ...
+30/09/2016 21:55:19 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+30/09/2016 21:55:19 [DEBUG] 	Adding sub command 'reload'
+01/10/2016 12:27:29 [INFO] Loaded 911 of the 1170 placholders
+01/10/2016 12:27:29 [INFO] Adding teamname group 'default' ...
+01/10/2016 12:27:30 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+01/10/2016 12:27:29 [INFO] Hooked into Multiverse!
+01/10/2016 12:27:30 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+01/10/2016 12:27:30 [DEBUG] 	Adding sub command 'placeholders'
+01/10/2016 12:27:30 [INFO] Adding command 'animatednames'
+01/10/2016 12:27:30 [DEBUG] 	Adding sub command 'reload'
+01/10/2016 12:27:30 [DEBUG] 	Adding sub command 'groups'
+01/10/2016 12:27:30 [DEBUG] 	Adding sub command 'uploadlog'
+01/10/2016 12:27:30 [DEBUG] 	Adding sub command 'changelog'
+01/10/2016 12:27:30 [DEBUG] 	Adding sub command 'resetconfig'
+01/10/2016 12:27:30 [DEBUG] 	Adding sub command 'help'
+01/10/2016 12:27:30 [DEBUG] 	Adding sub command 'about'
+01/10/2016 12:27:29 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+01/10/2016 12:27:29 [INFO] Global refresh rate of all animated names: 100 ticks
+01/10/2016 12:27:30 [DEBUG] 	Adding sub command 'uploadconfig'
+01/10/2016 12:27:29 [INFO] Loading placeholders ...
+01/10/2016 12:27:30 [INFO] Loading language file: lang_en
+01/10/2016 12:27:30 [INFO] Loading messages ...
+01/10/2016 12:27:30 [DEBUG] 	Adding sub command 'permissions'
+02/10/2016 19:48:23 [INFO] Loaded 911 of the 1170 placholders
+02/10/2016 19:48:23 [INFO] Hooked into Multiverse!
+02/10/2016 19:48:23 [INFO] Adding teamname group 'default' ...
+02/10/2016 19:48:23 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+02/10/2016 19:48:23 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+02/10/2016 19:48:23 [DEBUG] 	Adding sub command 'placeholders'
+02/10/2016 19:48:23 [DEBUG] 	Adding sub command 'groups'
+02/10/2016 19:48:23 [DEBUG] 	Adding sub command 'help'
+02/10/2016 19:48:23 [DEBUG] 	Adding sub command 'resetconfig'
+02/10/2016 19:48:23 [DEBUG] 	Adding sub command 'uploadconfig'
+02/10/2016 19:48:23 [DEBUG] 	Adding sub command 'changelog'
+02/10/2016 19:48:23 [DEBUG] 	Adding sub command 'reload'
+02/10/2016 19:48:23 [DEBUG] 	Adding sub command 'permissions'
+02/10/2016 19:48:23 [DEBUG] 	Adding sub command 'uploadlog'
+02/10/2016 19:48:23 [INFO] Global refresh rate of all animated names: 100 ticks
+02/10/2016 19:48:23 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+02/10/2016 19:48:23 [INFO] Loading placeholders ...
+02/10/2016 19:48:23 [INFO] Loading messages ...
+02/10/2016 19:48:23 [INFO] Loading language file: lang_en
+02/10/2016 19:48:23 [DEBUG] 	Adding sub command 'about'
+02/10/2016 19:48:23 [INFO] Adding command 'animatednames'
+02/10/2016 19:50:27 [INFO] Adding command 'animatednames'
+02/10/2016 19:50:27 [INFO] Adding teamname group 'default' ...
+02/10/2016 19:50:27 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+02/10/2016 19:50:27 [INFO] Loaded 737 of the 996 placholders
+02/10/2016 19:50:27 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+02/10/2016 19:50:27 [INFO] Hooked into Multiverse!
+02/10/2016 19:50:27 [DEBUG] 	Adding sub command 'placeholders'
+02/10/2016 19:50:27 [DEBUG] 	Adding sub command 'changelog'
+02/10/2016 19:50:27 [DEBUG] 	Adding sub command 'groups'
+02/10/2016 19:50:27 [DEBUG] 	Adding sub command 'about'
+02/10/2016 19:50:27 [DEBUG] 	Adding sub command 'permissions'
+02/10/2016 19:50:27 [DEBUG] 	Adding sub command 'help'
+02/10/2016 19:50:27 [DEBUG] 	Adding sub command 'uploadlog'
+02/10/2016 19:50:27 [DEBUG] 	Adding sub command 'uploadconfig'
+02/10/2016 19:50:27 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+02/10/2016 19:50:27 [INFO] Loading placeholders ...
+02/10/2016 19:50:27 [DEBUG] 	Adding sub command 'reload'
+02/10/2016 19:50:27 [INFO] Global refresh rate of all animated names: 100 ticks
+02/10/2016 19:50:27 [INFO] Loading language file: lang_en
+02/10/2016 19:50:27 [DEBUG] 	Adding sub command 'resetconfig'
+02/10/2016 19:50:27 [INFO] Loading messages ...
+02/10/2016 19:51:08 [INFO] Hooked into Multiverse!
+02/10/2016 19:51:08 [INFO] Loaded 737 of the 996 placholders
+02/10/2016 19:51:08 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+02/10/2016 19:51:08 [INFO] Adding command 'animatednames'
+02/10/2016 19:51:08 [INFO] Adding teamname group 'default' ...
+02/10/2016 19:51:08 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+02/10/2016 19:51:08 [DEBUG] 	Adding sub command 'changelog'
+02/10/2016 19:51:08 [DEBUG] 	Adding sub command 'help'
+02/10/2016 19:51:08 [DEBUG] 	Adding sub command 'about'
+02/10/2016 19:51:08 [DEBUG] 	Adding sub command 'permissions'
+02/10/2016 19:51:08 [DEBUG] 	Adding sub command 'resetconfig'
+02/10/2016 19:51:08 [DEBUG] 	Adding sub command 'reload'
+02/10/2016 19:51:08 [DEBUG] 	Adding sub command 'uploadlog'
+02/10/2016 19:51:08 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+02/10/2016 19:51:08 [DEBUG] 	Adding sub command 'uploadconfig'
+02/10/2016 19:51:08 [INFO] Loading placeholders ...
+02/10/2016 19:51:08 [INFO] Global refresh rate of all animated names: 100 ticks
+02/10/2016 19:51:08 [INFO] Loading messages ...
+02/10/2016 19:51:08 [INFO] Loading language file: lang_en
+02/10/2016 19:51:08 [DEBUG] 	Adding sub command 'groups'
+02/10/2016 19:51:08 [DEBUG] 	Adding sub command 'placeholders'
+02/10/2016 19:53:39 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+02/10/2016 19:53:38 [INFO] Loaded 737 of the 996 placholders
+02/10/2016 19:53:39 [INFO] Adding command 'animatednames'
+02/10/2016 19:53:38 [INFO] Hooked into Multiverse!
+02/10/2016 19:53:39 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+02/10/2016 19:53:38 [INFO] Adding teamname group 'default' ...
+02/10/2016 19:53:39 [DEBUG] 	Adding sub command 'groups'
+02/10/2016 19:53:39 [DEBUG] 	Adding sub command 'changelog'
+02/10/2016 19:53:39 [DEBUG] 	Adding sub command 'about'
+02/10/2016 19:53:39 [DEBUG] 	Adding sub command 'help'
+02/10/2016 19:53:39 [DEBUG] 	Adding sub command 'resetconfig'
+02/10/2016 19:53:39 [DEBUG] 	Adding sub command 'permissions'
+02/10/2016 19:53:39 [DEBUG] 	Adding sub command 'reload'
+02/10/2016 19:53:39 [DEBUG] 	Adding sub command 'uploadlog'
+02/10/2016 19:53:38 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+02/10/2016 19:53:39 [DEBUG] 	Adding sub command 'uploadconfig'
+02/10/2016 19:53:38 [INFO] Loading placeholders ...
+02/10/2016 19:53:38 [INFO] Global refresh rate of all animated names: 100 ticks
+02/10/2016 19:53:38 [INFO] Loading language file: lang_en
+02/10/2016 19:53:38 [INFO] Loading messages ...
+02/10/2016 19:53:39 [DEBUG] 	Adding sub command 'placeholders'
+02/10/2016 19:54:14 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+02/10/2016 19:54:14 [INFO] Loaded 737 of the 996 placholders
+02/10/2016 19:54:14 [INFO] Adding command 'animatednames'
+02/10/2016 19:54:14 [INFO] Adding teamname group 'default' ...
+02/10/2016 19:54:14 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+02/10/2016 19:54:14 [INFO] Hooked into Multiverse!
+02/10/2016 19:54:14 [DEBUG] 	Adding sub command 'groups'
+02/10/2016 19:54:14 [DEBUG] 	Adding sub command 'placeholders'
+02/10/2016 19:54:14 [DEBUG] 	Adding sub command 'changelog'
+02/10/2016 19:54:14 [DEBUG] 	Adding sub command 'about'
+02/10/2016 19:54:14 [DEBUG] 	Adding sub command 'permissions'
+02/10/2016 19:54:14 [DEBUG] 	Adding sub command 'reload'
+02/10/2016 19:54:14 [DEBUG] 	Adding sub command 'resetconfig'
+02/10/2016 19:54:14 [DEBUG] 	Adding sub command 'uploadlog'
+02/10/2016 19:54:14 [DEBUG] 	Adding sub command 'uploadconfig'
+02/10/2016 19:54:14 [INFO] Global refresh rate of all animated names: 100 ticks
+02/10/2016 19:54:14 [INFO] Loading placeholders ...
+02/10/2016 19:54:14 [INFO] Loading messages ...
+02/10/2016 19:54:14 [INFO] Loading language file: lang_en
+02/10/2016 19:54:14 [DEBUG] 	Adding sub command 'help'
+02/10/2016 19:54:14 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/10/2016 00:32:24 [INFO] Hooked into Multiverse!
+09/10/2016 00:32:24 [INFO] Loaded 911 of the 1170 placholders
+09/10/2016 00:32:24 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/10/2016 00:32:24 [INFO] Adding command 'animatednames'
+09/10/2016 00:32:24 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/10/2016 00:32:24 [DEBUG] 	Adding sub command 'groups'
+09/10/2016 00:32:24 [INFO] Adding teamname group 'default' ...
+09/10/2016 00:32:24 [DEBUG] 	Adding sub command 'placeholders'
+09/10/2016 00:32:24 [DEBUG] 	Adding sub command 'reload'
+09/10/2016 00:32:24 [DEBUG] 	Adding sub command 'uploadlog'
+09/10/2016 00:32:24 [DEBUG] 	Adding sub command 'uploadconfig'
+09/10/2016 00:32:24 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/10/2016 00:32:24 [DEBUG] 	Adding sub command 'about'
+09/10/2016 00:32:24 [DEBUG] 	Adding sub command 'resetconfig'
+09/10/2016 00:32:24 [INFO] Global refresh rate of all animated names: 100 ticks
+09/10/2016 00:32:24 [DEBUG] 	Adding sub command 'permissions'
+09/10/2016 00:32:24 [DEBUG] 	Adding sub command 'changelog'
+09/10/2016 00:32:24 [DEBUG] 	Adding sub command 'help'
+09/10/2016 00:32:24 [INFO] Loading placeholders ...
+09/10/2016 00:32:24 [INFO] Loading messages ...
+09/10/2016 00:32:24 [INFO] Loading language file: lang_en
+09/10/2016 00:32:32 [INFO] Hooked into Multiverse!
+09/10/2016 00:32:33 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/10/2016 00:32:32 [INFO] Loaded 737 of the 996 placholders
+09/10/2016 00:32:33 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/10/2016 00:32:33 [INFO] Adding command 'animatednames'
+09/10/2016 00:32:32 [INFO] Adding teamname group 'default' ...
+09/10/2016 00:32:33 [DEBUG] 	Adding sub command 'placeholders'
+09/10/2016 00:32:33 [DEBUG] 	Adding sub command 'groups'
+09/10/2016 00:32:33 [DEBUG] 	Adding sub command 'reload'
+09/10/2016 00:32:33 [DEBUG] 	Adding sub command 'uploadlog'
+09/10/2016 00:32:32 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/10/2016 00:32:33 [DEBUG] 	Adding sub command 'uploadconfig'
+09/10/2016 00:32:33 [DEBUG] 	Adding sub command 'permissions'
+09/10/2016 00:32:33 [DEBUG] 	Adding sub command 'about'
+09/10/2016 00:32:33 [DEBUG] 	Adding sub command 'resetconfig'
+09/10/2016 00:32:32 [INFO] Global refresh rate of all animated names: 100 ticks
+09/10/2016 00:32:33 [DEBUG] 	Adding sub command 'changelog'
+09/10/2016 00:32:32 [INFO] Loading placeholders ...
+09/10/2016 00:32:33 [DEBUG] 	Adding sub command 'help'
+09/10/2016 00:32:32 [INFO] Loading messages ...
+09/10/2016 00:32:32 [INFO] Loading language file: lang_en
+09/10/2016 01:20:34 [INFO] Hooked into Multiverse!
+09/10/2016 01:20:34 [INFO] Loaded 911 of the 1170 placholders
+09/10/2016 01:20:34 [INFO] Adding command 'animatednames'
+09/10/2016 01:20:34 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/10/2016 01:20:34 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/10/2016 01:20:34 [INFO] Adding teamname group 'default' ...
+09/10/2016 01:20:34 [DEBUG] 	Adding sub command 'placeholders'
+09/10/2016 01:20:34 [DEBUG] 	Adding sub command 'groups'
+09/10/2016 01:20:34 [DEBUG] 	Adding sub command 'reload'
+09/10/2016 01:20:34 [DEBUG] 	Adding sub command 'uploadlog'
+09/10/2016 01:20:34 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/10/2016 01:20:34 [DEBUG] 	Adding sub command 'uploadconfig'
+09/10/2016 01:20:34 [DEBUG] 	Adding sub command 'about'
+09/10/2016 01:20:34 [DEBUG] 	Adding sub command 'permissions'
+09/10/2016 01:20:34 [DEBUG] 	Adding sub command 'resetconfig'
+09/10/2016 01:20:34 [DEBUG] 	Adding sub command 'help'
+09/10/2016 01:20:34 [INFO] Loading placeholders ...
+09/10/2016 01:20:34 [DEBUG] 	Adding sub command 'changelog'
+09/10/2016 01:20:34 [INFO] Global refresh rate of all animated names: 100 ticks
+09/10/2016 01:20:34 [INFO] Loading messages ...
+09/10/2016 01:20:34 [INFO] Loading language file: lang_en
+09/10/2016 01:20:43 [INFO] Hooked into Multiverse!
+09/10/2016 01:20:43 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/10/2016 01:20:43 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/10/2016 01:20:43 [INFO] Loaded 737 of the 996 placholders
+09/10/2016 01:20:43 [INFO] Adding teamname group 'default' ...
+09/10/2016 01:20:43 [INFO] Adding command 'animatednames'
+09/10/2016 01:20:43 [DEBUG] 	Adding sub command 'placeholders'
+09/10/2016 01:20:43 [DEBUG] 	Adding sub command 'groups'
+09/10/2016 01:20:43 [DEBUG] 	Adding sub command 'reload'
+09/10/2016 01:20:43 [DEBUG] 	Adding sub command 'uploadlog'
+09/10/2016 01:20:43 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/10/2016 01:20:43 [DEBUG] 	Adding sub command 'uploadconfig'
+09/10/2016 01:20:43 [DEBUG] 	Adding sub command 'permissions'
+09/10/2016 01:20:43 [DEBUG] 	Adding sub command 'about'
+09/10/2016 01:20:43 [INFO] Global refresh rate of all animated names: 100 ticks
+09/10/2016 01:20:43 [INFO] Loading placeholders ...
+09/10/2016 01:20:43 [DEBUG] 	Adding sub command 'resetconfig'
+09/10/2016 01:20:43 [DEBUG] 	Adding sub command 'changelog'
+09/10/2016 01:20:43 [DEBUG] 	Adding sub command 'help'
+09/10/2016 01:20:43 [INFO] Loading messages ...
+09/10/2016 01:20:43 [INFO] Loading language file: lang_en
+09/10/2016 01:46:11 [INFO] Hooked into Multiverse!
+09/10/2016 01:46:12 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/10/2016 01:46:11 [INFO] Loaded 737 of the 996 placholders
+09/10/2016 01:46:12 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/10/2016 01:46:12 [INFO] Adding command 'animatednames'
+09/10/2016 01:46:12 [INFO] Adding teamname group 'default' ...
+09/10/2016 01:46:12 [DEBUG] 	Adding sub command 'placeholders'
+09/10/2016 01:46:12 [DEBUG] 	Adding sub command 'groups'
+09/10/2016 01:46:12 [DEBUG] 	Adding sub command 'reload'
+09/10/2016 01:46:12 [DEBUG] 	Adding sub command 'uploadlog'
+09/10/2016 01:46:12 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/10/2016 01:46:12 [DEBUG] 	Adding sub command 'permissions'
+09/10/2016 01:46:12 [DEBUG] 	Adding sub command 'about'
+09/10/2016 01:46:12 [DEBUG] 	Adding sub command 'uploadconfig'
+09/10/2016 01:46:11 [INFO] Loading placeholders ...
+09/10/2016 01:46:12 [INFO] Global refresh rate of all animated names: 100 ticks
+09/10/2016 01:46:12 [DEBUG] 	Adding sub command 'changelog'
+09/10/2016 01:46:12 [DEBUG] 	Adding sub command 'resetconfig'
+09/10/2016 01:46:12 [DEBUG] 	Adding sub command 'help'
+09/10/2016 01:46:12 [INFO] Loading messages ...
+09/10/2016 01:46:12 [INFO] Loading language file: lang_en
+09/10/2016 02:05:03 [INFO] Loaded 911 of the 1170 placholders
+09/10/2016 02:05:03 [INFO] Hooked into Multiverse!
+09/10/2016 02:05:03 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/10/2016 02:05:03 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/10/2016 02:05:03 [INFO] Adding command 'animatednames'
+09/10/2016 02:05:03 [DEBUG] 	Adding sub command 'placeholders'
+09/10/2016 02:05:03 [INFO] Adding teamname group 'default' ...
+09/10/2016 02:05:03 [DEBUG] 	Adding sub command 'groups'
+09/10/2016 02:05:03 [DEBUG] 	Adding sub command 'uploadlog'
+09/10/2016 02:05:03 [DEBUG] 	Adding sub command 'uploadconfig'
+09/10/2016 02:05:03 [DEBUG] 	Adding sub command 'permissions'
+09/10/2016 02:05:03 [DEBUG] 	Adding sub command 'resetconfig'
+09/10/2016 02:05:03 [DEBUG] 	Adding sub command 'about'
+09/10/2016 02:05:03 [DEBUG] 	Adding sub command 'reload'
+09/10/2016 02:05:03 [INFO] Global refresh rate of all animated names: 100 ticks
+09/10/2016 02:05:03 [DEBUG] 	Adding sub command 'changelog'
+09/10/2016 02:05:03 [INFO] Loading placeholders ...
+09/10/2016 02:05:03 [DEBUG] 	Adding sub command 'help'
+09/10/2016 02:05:03 [INFO] Loading messages ...
+09/10/2016 02:05:03 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/10/2016 02:05:03 [INFO] Loading language file: lang_en
+09/10/2016 02:05:11 [INFO] Hooked into Multiverse!
+09/10/2016 02:05:11 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/10/2016 02:05:11 [INFO] Loaded 737 of the 996 placholders
+09/10/2016 02:05:11 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/10/2016 02:05:11 [INFO] Adding command 'animatednames'
+09/10/2016 02:05:11 [INFO] Adding teamname group 'default' ...
+09/10/2016 02:05:11 [DEBUG] 	Adding sub command 'placeholders'
+09/10/2016 02:05:11 [DEBUG] 	Adding sub command 'uploadlog'
+09/10/2016 02:05:11 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/10/2016 02:05:11 [DEBUG] 	Adding sub command 'groups'
+09/10/2016 02:05:11 [DEBUG] 	Adding sub command 'uploadconfig'
+09/10/2016 02:05:11 [DEBUG] 	Adding sub command 'permissions'
+09/10/2016 02:05:11 [DEBUG] 	Adding sub command 'about'
+09/10/2016 02:05:11 [INFO] Loading placeholders ...
+09/10/2016 02:05:11 [INFO] Global refresh rate of all animated names: 100 ticks
+09/10/2016 02:05:11 [DEBUG] 	Adding sub command 'resetconfig'
+09/10/2016 02:05:11 [DEBUG] 	Adding sub command 'reload'
+09/10/2016 02:05:11 [INFO] Loading messages ...
+09/10/2016 02:05:11 [INFO] Loading language file: lang_en
+09/10/2016 02:05:11 [DEBUG] 	Adding sub command 'help'
+09/10/2016 02:05:11 [DEBUG] 	Adding sub command 'changelog'
+09/10/2016 02:07:02 [INFO] Loading placeholders ...
+09/10/2016 02:07:02 [INFO] Loading language file: lang_en
+09/10/2016 02:07:02 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/10/2016 02:07:02 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/10/2016 02:07:02 [INFO] Hooked into Multiverse!
+09/10/2016 02:07:02 [INFO] Adding command 'animatednames'
+09/10/2016 02:07:02 [INFO] Loaded 911 of the 1170 placholders
+09/10/2016 02:07:02 [DEBUG] 	Adding sub command 'placeholders'
+09/10/2016 02:07:02 [DEBUG] 	Adding sub command 'groups'
+09/10/2016 02:07:02 [INFO] Adding teamname group 'default' ...
+09/10/2016 02:07:02 [DEBUG] 	Adding sub command 'reload'
+09/10/2016 02:07:02 [DEBUG] 	Adding sub command 'uploadlog'
+09/10/2016 02:07:02 [DEBUG] 	Adding sub command 'uploadconfig'
+09/10/2016 02:07:02 [DEBUG] 	Adding sub command 'permissions'
+09/10/2016 02:07:02 [DEBUG] 	Adding sub command 'about'
+09/10/2016 02:07:02 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/10/2016 02:07:02 [DEBUG] 	Adding sub command 'resetconfig'
+09/10/2016 02:07:02 [DEBUG] 	Adding sub command 'changelog'
+09/10/2016 02:07:02 [DEBUG] 	Adding sub command 'help'
+09/10/2016 02:07:02 [INFO] Global refresh rate of all animated names: 100 ticks
+09/10/2016 02:07:02 [INFO] Loading messages ...
+09/10/2016 02:07:11 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+09/10/2016 02:07:11 [INFO] Hooked into Multiverse!
+09/10/2016 02:07:12 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+09/10/2016 02:07:12 [INFO] Adding command 'animatednames'
+09/10/2016 02:07:11 [INFO] Loaded 737 of the 996 placholders
+09/10/2016 02:07:12 [DEBUG] 	Adding sub command 'placeholders'
+09/10/2016 02:07:11 [INFO] Adding teamname group 'default' ...
+09/10/2016 02:07:12 [DEBUG] 	Adding sub command 'groups'
+09/10/2016 02:07:12 [DEBUG] 	Adding sub command 'reload'
+09/10/2016 02:07:12 [DEBUG] 	Adding sub command 'uploadlog'
+09/10/2016 02:07:12 [DEBUG] 	Adding sub command 'uploadconfig'
+09/10/2016 02:07:12 [DEBUG] 	Adding sub command 'permissions'
+09/10/2016 02:07:12 [DEBUG] 	Adding sub command 'about'
+09/10/2016 02:07:11 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+09/10/2016 02:07:12 [DEBUG] 	Adding sub command 'resetconfig'
+09/10/2016 02:07:12 [DEBUG] 	Adding sub command 'changelog'
+09/10/2016 02:07:11 [INFO] Loading placeholders ...
+09/10/2016 02:07:11 [INFO] Global refresh rate of all animated names: 100 ticks
+09/10/2016 02:07:12 [DEBUG] 	Adding sub command 'help'
+09/10/2016 02:07:11 [INFO] Loading messages ...
+09/10/2016 02:07:11 [INFO] Loading language file: lang_en
+12/10/2016 16:12:43 [INFO] Hooked into Multiverse!
+12/10/2016 16:12:44 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+12/10/2016 16:12:43 [INFO] Loading placeholders ...
+12/10/2016 16:12:44 [INFO] Global refresh rate of all animated names: 100 ticks
+12/10/2016 16:12:43 [INFO] Adding teamname group 'default' ...
+12/10/2016 16:12:43 [INFO] Loaded 1016 of the 1275 placholders
+12/10/2016 16:12:44 [DEBUG] 	Adding sub command 'help'
+12/10/2016 16:12:44 [INFO] Loading messages ...
+12/10/2016 16:12:44 [DEBUG] 	Adding sub command 'about'
+12/10/2016 16:12:44 [DEBUG] 	Adding sub command 'reload'
+12/10/2016 16:12:44 [INFO] Loading language file: lang_en
+12/10/2016 16:12:44 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+12/10/2016 16:12:44 [INFO] Adding command 'animatednames'
+12/10/2016 16:12:44 [DEBUG] 	Adding sub command 'groups'
+12/10/2016 16:12:44 [DEBUG] 	Adding sub command 'permissions'
+12/10/2016 16:12:44 [DEBUG] 	Adding sub command 'uploadlog'
+12/10/2016 16:12:44 [DEBUG] 	Adding sub command 'changelog'
+12/10/2016 16:12:44 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+12/10/2016 16:12:44 [DEBUG] 	Adding sub command 'resetconfig'
+12/10/2016 16:12:44 [DEBUG] 	Adding sub command 'uploadconfig'
+12/10/2016 16:12:44 [DEBUG] 	Adding sub command 'placeholders'
+12/10/2016 16:14:05 [INFO] Loaded 1016 of the 1275 placholders
+12/10/2016 16:14:05 [DEBUG] 	Adding sub command 'help'
+12/10/2016 16:14:04 [INFO] Loading placeholders ...
+12/10/2016 16:14:05 [INFO] Adding teamname group 'default' ...
+12/10/2016 16:14:05 [DEBUG] 	Adding sub command 'about'
+12/10/2016 16:14:05 [INFO] Hooked into Multiverse!
+12/10/2016 16:14:05 [INFO] Global refresh rate of all animated names: 100 ticks
+12/10/2016 16:14:05 [INFO] Loading language file: lang_en
+12/10/2016 16:14:05 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+12/10/2016 16:14:05 [INFO] Loading messages ...
+12/10/2016 16:14:05 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+12/10/2016 16:14:05 [INFO] Adding command 'animatednames'
+12/10/2016 16:14:05 [DEBUG] 	Adding sub command 'reload'
+12/10/2016 16:14:05 [DEBUG] 	Adding sub command 'resetconfig'
+12/10/2016 16:14:05 [DEBUG] 	Adding sub command 'permissions'
+12/10/2016 16:14:05 [DEBUG] 	Adding sub command 'uploadconfig'
+12/10/2016 16:14:05 [DEBUG] 	Adding sub command 'placeholders'
+12/10/2016 16:14:05 [DEBUG] 	Adding sub command 'groups'
+12/10/2016 16:14:05 [DEBUG] 	Adding sub command 'uploadlog'
+12/10/2016 16:14:05 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+12/10/2016 16:14:05 [DEBUG] 	Adding sub command 'changelog'
+12/10/2016 16:14:40 [INFO] Loaded 1016 of the 1275 placholders
+12/10/2016 16:14:40 [INFO] Adding teamname group 'default' ...
+12/10/2016 16:14:40 [INFO] Loading placeholders ...
+12/10/2016 16:14:41 [DEBUG] 	Adding sub command 'help'
+12/10/2016 16:14:41 [DEBUG] 	Adding sub command 'about'
+12/10/2016 16:14:40 [INFO] Hooked into Multiverse!
+12/10/2016 16:14:40 [INFO] Global refresh rate of all animated names: 100 ticks
+12/10/2016 16:14:40 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+12/10/2016 16:14:41 [DEBUG] 	Adding sub command 'reload'
+12/10/2016 16:14:40 [INFO] Loading messages ...
+12/10/2016 16:14:40 [INFO] Loading language file: lang_en
+12/10/2016 16:14:41 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+12/10/2016 16:14:41 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+12/10/2016 16:14:41 [DEBUG] 	Adding sub command 'groups'
+12/10/2016 16:14:41 [DEBUG] 	Adding sub command 'uploadlog'
+12/10/2016 16:14:41 [DEBUG] 	Adding sub command 'resetconfig'
+12/10/2016 16:14:41 [DEBUG] 	Adding sub command 'changelog'
+12/10/2016 16:14:41 [DEBUG] 	Adding sub command 'uploadconfig'
+12/10/2016 16:14:41 [DEBUG] 	Adding sub command 'placeholders'
+12/10/2016 16:14:41 [INFO] Adding command 'animatednames'
+12/10/2016 16:14:41 [DEBUG] 	Adding sub command 'permissions'
+12/10/2016 16:18:57 [INFO] Global refresh rate of all animated names: 100 ticks
+12/10/2016 16:18:57 [INFO] Loading configuration ...
+12/10/2016 16:18:57 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+12/10/2016 16:18:57 [INFO] Loading placeholders ...
+12/10/2016 16:18:57 [INFO] Loaded 1016 of the 1275 placholders
+12/10/2016 16:18:57 [MESSAGE] &5[&9AnimatedNames&5] &aConfiguration reloaded!
+12/10/2016 16:18:57 [INFO] Hooked into Multiverse!
+12/10/2016 16:18:57 [INFO] Adding teamname group 'default' ...
+12/10/2016 16:20:01 [INFO] Loading configuration ...
+12/10/2016 16:20:01 [INFO] Global refresh rate of all animated names: 100 ticks
+12/10/2016 16:20:01 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+12/10/2016 16:20:01 [MESSAGE] &5[&9AnimatedNames&5] &aConfiguration reloaded!
+12/10/2016 16:20:01 [INFO] Loading placeholders ...
+12/10/2016 16:20:01 [INFO] Hooked into Multiverse!
+12/10/2016 16:20:01 [INFO] Loaded 1016 of the 1275 placholders
+12/10/2016 16:20:01 [INFO] Adding teamname group 'default' ...
+12/10/2016 16:20:29 [INFO] Loading configuration ...
+12/10/2016 16:20:29 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+12/10/2016 16:20:29 [MESSAGE] &5[&9AnimatedNames&5] &aConfiguration reloaded!
+12/10/2016 16:20:29 [INFO] Loading placeholders ...
+12/10/2016 16:20:29 [INFO] Hooked into Multiverse!
+12/10/2016 16:20:29 [INFO] Global refresh rate of all animated names: 100 ticks
+12/10/2016 16:20:29 [INFO] Loaded 1016 of the 1275 placholders
+12/10/2016 16:20:29 [INFO] Adding teamname group 'default' ...
+12/10/2016 16:21:47 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+12/10/2016 16:21:47 [INFO] Hooked into Multiverse!
+12/10/2016 16:21:48 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+12/10/2016 16:21:48 [INFO] Adding command 'animatednames'
+12/10/2016 16:21:47 [INFO] Loaded 737 of the 996 placholders
+12/10/2016 16:21:48 [DEBUG] 	Adding sub command 'groups'
+12/10/2016 16:21:47 [INFO] Adding teamname group 'default' ...
+12/10/2016 16:21:48 [DEBUG] 	Adding sub command 'placeholders'
+12/10/2016 16:21:48 [DEBUG] 	Adding sub command 'uploadlog'
+12/10/2016 16:21:48 [DEBUG] 	Adding sub command 'uploadconfig'
+12/10/2016 16:21:48 [DEBUG] 	Adding sub command 'permissions'
+12/10/2016 16:21:47 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+12/10/2016 16:21:48 [DEBUG] 	Adding sub command 'about'
+12/10/2016 16:21:48 [DEBUG] 	Adding sub command 'resetconfig'
+12/10/2016 16:21:48 [DEBUG] 	Adding sub command 'changelog'
+12/10/2016 16:21:47 [INFO] Loading placeholders ...
+12/10/2016 16:21:47 [INFO] Global refresh rate of all animated names: 100 ticks
+12/10/2016 16:21:48 [DEBUG] 	Adding sub command 'help'
+12/10/2016 16:21:47 [INFO] Loading messages ...
+12/10/2016 16:21:48 [DEBUG] 	Adding sub command 'reload'
+12/10/2016 16:21:47 [INFO] Loading language file: lang_en
+15/10/2016 12:39:30 [INFO] Hooked into Multiverse!
+15/10/2016 12:39:30 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+15/10/2016 12:39:31 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+15/10/2016 12:39:30 [INFO] Loaded 737 of the 996 placholders
+15/10/2016 12:39:31 [DEBUG] 	Adding sub command 'placeholders'
+15/10/2016 12:39:30 [INFO] Adding teamname group 'default' ...
+15/10/2016 12:39:31 [INFO] Adding command 'animatednames'
+15/10/2016 12:39:31 [DEBUG] 	Adding sub command 'groups'
+15/10/2016 12:39:31 [DEBUG] 	Adding sub command 'reload'
+15/10/2016 12:39:31 [DEBUG] 	Adding sub command 'uploadlog'
+15/10/2016 12:39:31 [DEBUG] 	Adding sub command 'uploadconfig'
+15/10/2016 12:39:31 [DEBUG] 	Adding sub command 'permissions'
+15/10/2016 12:39:31 [DEBUG] 	Adding sub command 'resetconfig'
+15/10/2016 12:39:31 [DEBUG] 	Adding sub command 'changelog'
+15/10/2016 12:39:30 [INFO] Loading placeholders ...
+15/10/2016 12:39:30 [INFO] Global refresh rate of all animated names: 100 ticks
+15/10/2016 12:39:31 [DEBUG] 	Adding sub command 'help'
+15/10/2016 12:39:30 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+15/10/2016 12:39:31 [DEBUG] 	Adding sub command 'about'
+15/10/2016 12:39:30 [INFO] Loading messages ...
+15/10/2016 12:39:30 [INFO] Loading language file: lang_en
+15/10/2016 17:36:48 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+15/10/2016 17:36:48 [INFO] Hooked into Multiverse!
+15/10/2016 17:36:48 [INFO] Adding command 'animatednames'
+15/10/2016 17:36:48 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+15/10/2016 17:36:48 [INFO] Loaded 737 of the 996 placholders
+15/10/2016 17:36:48 [DEBUG] 	Adding sub command 'placeholders'
+15/10/2016 17:36:48 [INFO] Adding teamname group 'default' ...
+15/10/2016 17:36:48 [DEBUG] 	Adding sub command 'groups'
+15/10/2016 17:36:48 [DEBUG] 	Adding sub command 'reload'
+15/10/2016 17:36:48 [DEBUG] 	Adding sub command 'uploadlog'
+15/10/2016 17:36:48 [DEBUG] 	Adding sub command 'uploadconfig'
+15/10/2016 17:36:48 [DEBUG] 	Adding sub command 'permissions'
+15/10/2016 17:36:48 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+15/10/2016 17:36:48 [DEBUG] 	Adding sub command 'resetconfig'
+15/10/2016 17:36:48 [DEBUG] 	Adding sub command 'changelog'
+15/10/2016 17:36:48 [INFO] Loading placeholders ...
+15/10/2016 17:36:48 [INFO] Global refresh rate of all animated names: 100 ticks
+15/10/2016 17:36:48 [DEBUG] 	Adding sub command 'help'
+15/10/2016 17:36:48 [DEBUG] 	Adding sub command 'about'
+15/10/2016 17:36:48 [INFO] Loading messages ...
+15/10/2016 17:36:48 [INFO] Loading language file: lang_en
+15/10/2016 17:40:44 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+15/10/2016 17:40:44 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+15/10/2016 17:40:44 [INFO] Adding command 'animatednames'
+15/10/2016 17:40:44 [INFO] Hooked into Multiverse!
+15/10/2016 17:40:44 [INFO] Loaded 737 of the 996 placholders
+15/10/2016 17:40:44 [DEBUG] 	Adding sub command 'placeholders'
+15/10/2016 17:40:44 [INFO] Adding teamname group 'default' ...
+15/10/2016 17:40:44 [DEBUG] 	Adding sub command 'groups'
+15/10/2016 17:40:44 [DEBUG] 	Adding sub command 'reload'
+15/10/2016 17:40:44 [DEBUG] 	Adding sub command 'uploadlog'
+15/10/2016 17:40:44 [DEBUG] 	Adding sub command 'uploadconfig'
+15/10/2016 17:40:44 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+15/10/2016 17:40:44 [DEBUG] 	Adding sub command 'about'
+15/10/2016 17:40:44 [DEBUG] 	Adding sub command 'resetconfig'
+15/10/2016 17:40:44 [DEBUG] 	Adding sub command 'changelog'
+15/10/2016 17:40:44 [INFO] Loading placeholders ...
+15/10/2016 17:40:44 [INFO] Global refresh rate of all animated names: 100 ticks
+15/10/2016 17:40:44 [DEBUG] 	Adding sub command 'help'
+15/10/2016 17:40:44 [INFO] Loading messages ...
+15/10/2016 17:40:44 [INFO] Loading language file: lang_en
+15/10/2016 17:40:44 [DEBUG] 	Adding sub command 'permissions'
+18/10/2016 18:03:25 [INFO] Global refresh rate of all animated names: 100 ticks
+18/10/2016 18:03:25 [INFO] Loading messages ...
+18/10/2016 18:03:25 [INFO] Loading language file: lang_en
+18/10/2016 18:03:25 [INFO] Loading placeholders ...
+18/10/2016 18:03:25 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+18/10/2016 18:03:25 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+18/10/2016 18:03:25 [INFO] Adding command 'animatednames'
+18/10/2016 18:03:25 [DEBUG] 	Adding sub command 'reload'
+18/10/2016 18:03:25 [DEBUG] 	Adding sub command 'uploadconfig'
+18/10/2016 18:03:25 [DEBUG] 	Adding sub command 'permissions'
+18/10/2016 18:03:25 [INFO] Hooked into Multiverse!
+18/10/2016 18:03:25 [DEBUG] 	Adding sub command 'uploadlog'
+18/10/2016 18:03:25 [DEBUG] 	Adding sub command 'about'
+18/10/2016 18:03:25 [DEBUG] 	Adding sub command 'changelog'
+18/10/2016 18:03:25 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+18/10/2016 18:03:25 [DEBUG] 	Adding sub command 'help'
+18/10/2016 18:03:25 [DEBUG] 	Adding sub command 'groups'
+18/10/2016 18:03:25 [DEBUG] 	Adding sub command 'resetconfig'
+18/10/2016 18:03:25 [DEBUG] 	Adding sub command 'placeholders'
+18/10/2016 18:03:25 [INFO] Loaded 1085 of the 1344 placholders
+18/10/2016 18:03:25 [INFO] Adding teamname group 'default' ...
+18/10/2016 18:03:40 [INFO] Loading messages ...
+18/10/2016 18:03:40 [INFO] Loading language file: lang_en
+18/10/2016 18:03:39 [INFO] Loading placeholders ...
+18/10/2016 18:03:40 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+18/10/2016 18:03:40 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+18/10/2016 18:03:40 [INFO] Adding command 'animatednames'
+18/10/2016 18:03:40 [INFO] Hooked into Multiverse!
+18/10/2016 18:03:40 [DEBUG] 	Adding sub command 'placeholders'
+18/10/2016 18:03:40 [DEBUG] 	Adding sub command 'groups'
+18/10/2016 18:03:40 [INFO] Loaded 737 of the 996 placholders
+18/10/2016 18:03:40 [DEBUG] 	Adding sub command 'reload'
+18/10/2016 18:03:40 [INFO] Adding teamname group 'default' ...
+18/10/2016 18:03:40 [DEBUG] 	Adding sub command 'uploadlog'
+18/10/2016 18:03:40 [DEBUG] 	Adding sub command 'uploadconfig'
+18/10/2016 18:03:40 [DEBUG] 	Adding sub command 'permissions'
+18/10/2016 18:03:40 [DEBUG] 	Adding sub command 'about'
+18/10/2016 18:03:40 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+18/10/2016 18:03:40 [DEBUG] 	Adding sub command 'resetconfig'
+18/10/2016 18:03:40 [DEBUG] 	Adding sub command 'changelog'
+18/10/2016 18:03:40 [DEBUG] 	Adding sub command 'help'
+18/10/2016 18:03:40 [INFO] Global refresh rate of all animated names: 100 ticks
+21/10/2016 01:16:26 [INFO] Loading messages ...
+21/10/2016 01:16:26 [INFO] Loading language file: lang_en
+21/10/2016 01:16:25 [INFO] Loading placeholders ...
+21/10/2016 01:16:26 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+21/10/2016 01:16:26 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+21/10/2016 01:16:26 [INFO] Adding command 'animatednames'
+21/10/2016 01:16:25 [INFO] Hooked into Multiverse!
+21/10/2016 01:16:26 [DEBUG] 	Adding sub command 'groups'
+21/10/2016 01:16:26 [INFO] Loaded 737 of the 996 placholders
+21/10/2016 01:16:26 [DEBUG] 	Adding sub command 'reload'
+21/10/2016 01:16:26 [DEBUG] 	Adding sub command 'uploadlog'
+21/10/2016 01:16:26 [DEBUG] 	Adding sub command 'uploadconfig'
+21/10/2016 01:16:26 [INFO] Adding teamname group 'default' ...
+21/10/2016 01:16:26 [DEBUG] 	Adding sub command 'placeholders'
+21/10/2016 01:16:26 [DEBUG] 	Adding sub command 'permissions'
+21/10/2016 01:16:26 [DEBUG] 	Adding sub command 'about'
+21/10/2016 01:16:26 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+21/10/2016 01:16:26 [DEBUG] 	Adding sub command 'changelog'
+21/10/2016 01:16:26 [DEBUG] 	Adding sub command 'help'
+21/10/2016 01:16:26 [DEBUG] 	Adding sub command 'resetconfig'
+21/10/2016 01:16:26 [INFO] Global refresh rate of all animated names: 100 ticks
+21/10/2016 01:39:56 [INFO] Loading messages ...
+21/10/2016 01:39:56 [INFO] Loading language file: lang_en
+21/10/2016 01:39:56 [INFO] Loading placeholders ...
+21/10/2016 01:39:56 [MESSAGE] &5[&9AnimatedNames&5] &cA new update for AnimatedNames is available for download on Spigot!
+21/10/2016 01:39:56 [MESSAGE] &5[&9AnimatedNames&5] &cERROR: Critical startup error. Please update your plugin!
+If the error persists after updating, contact Maximvdw through spigot PM
+21/10/2016 01:39:56 [INFO] Adding command 'animatednames'
+21/10/2016 01:39:56 [INFO] Hooked into Multiverse!
+21/10/2016 01:39:56 [DEBUG] 	Adding sub command 'placeholders'
+21/10/2016 01:39:56 [DEBUG] 	Adding sub command 'groups'
+21/10/2016 01:39:56 [INFO] Loaded 737 of the 996 placholders
+21/10/2016 01:39:56 [DEBUG] 	Adding sub command 'uploadconfig'
+21/10/2016 01:39:56 [DEBUG] 	Adding sub command 'uploadlog'
+21/10/2016 01:39:56 [INFO] Adding teamname group 'default' ...
+21/10/2016 01:39:56 [DEBUG] 	Adding sub command 'about'
+21/10/2016 01:39:56 [DEBUG] 	Adding sub command 'permissions'
+21/10/2016 01:39:56 [DEBUG] 	Adding sub command 'changelog'
+21/10/2016 01:39:56 [DEBUG] 	Adding sub command 'reload'
+21/10/2016 01:39:56 [DEBUG] 	Adding sub command 'resetconfig'
+21/10/2016 01:39:56 [INFO] Name prefix , suffix for group 'default' will refresh every 100 ticks
+21/10/2016 01:39:56 [INFO] Global refresh rate of all animated names: 100 ticks
+21/10/2016 01:39:56 [DEBUG] 	Adding sub command 'help'

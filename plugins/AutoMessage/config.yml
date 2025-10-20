@@ -1,0 +1,38 @@
+#  ----------------------------------------------------
+#  AutoMessage Configuration File
+#  ----------------------------------------------------
+#  Message Configuration:
+#     Messages are handled in lists to allow for advanced customization!
+#     Feel free to add color codes by using & in your messages!
+#     To split a message onto multiple lines use the \n delimiter!
+#     Lines starting with / will be run as a command!
+#     To add single apostrophes into a message use ''.
+#     For a complete tutorial go to http://dev.bukkit.org/server-mods/automessage.
+#     If you are unfamiliar with YAML use the in-game commands: /am help
+
+settings:
+  enabled: true
+  min-players: 0
+  log-to-console: false
+message-lists:
+  defaut:
+    enabled: true
+    interval: 60
+    expiry: -1
+    random: false
+    messages:
+    - '&r &b&m&o----------------------------------------------------\n&r\n&r\n&r &6Vous
+      souhaitez &a&lÃ©voluer &6plus rapidement ?\n&r &6Venez dÃ¨s maintenant sur notre
+      &a&lsite !\n&r\n&r âžœ &ahttps://minestia.fr/store/ \n&r\n&r\n&r &b&m&o----------------------------------------------------'
+    - '&r &b&m&o----------------------------------------------------\n&r\n&r\n&r &6Vous
+      voulez gagner des objets ou des kits ?\n&r &a&lVotez &6dÃ¨s maintenant sur notre
+      &a&lsite !\n&r\n&r âžœ &ahttps://minestia.fr/vote/ \n&r\n&r\n&r &b&m&o----------------------------------------------------'
+    - '&r &b&m&o----------------------------------------------------\n&r\n&r\n&r &6Vous
+      avez &a&lun problÃ¨me &6Ã  nous signaler... ?\n&r &a&lContactez nous sur notre
+      site !\n&r\n&r âžœ &a&lhttps://minestia.fr/support/ \n&r\n&r\n&r &b&m&o----------------------------------------------------'
+    - '&r &b&m&o----------------------------------------------------\n&r\n&r\n&r &6Vous
+      avez &a&lune question ?\n &6Contactez nous sur nos &a&lTwitter !\n&r\n&r âžœ
+      &a&l@energykev1\n&r âžœ &a&l@Minestia\n&r\n&r\n&r &b&m&o----------------------------------------------------'
+    - '&r &b&m&o----------------------------------------------------\n&r\n&r\n&r &6Vous
+      souhaitez faire votre &a&lcandidature &6? \n&6Nous avons &a&lun forum &6! Inscris
+      toi directement  \n&r\n&r âžœ &a&lhttps://minestia.fr/forum \n&r\n&r\n&r &b&m&o----------------------------------------------------'

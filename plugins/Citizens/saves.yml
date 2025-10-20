@@ -1,0 +1,1329 @@
+# Citizens NPC Storage
+
+
+
+
+
+
+
+last-created-npc-id: 86
+npc:
+  '0':
+    metadata:
+      cached-skin-uuid: ee10622a-a431-4cc5-92bf-d36333b01862
+      cached-skin-uuid-name: Jimmy
+    name: Jimmy
+    uuid: ea117fb1-996c-44f2-bfcb-21e6f50204a7
+    traits:
+      inventory: {}
+      location:
+        world: world
+        x: '724.7777599251763'
+        y: '74.0'
+        z: '454.7059066781855'
+        yaw: '-91.07736206054688'
+        pitch: '-5.374181747436523'
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '18':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: FoodHub
+      cached-skin-uuid-name: FoodHub
+    name: §b§lSell All
+    uuid: fca53fee-d713-4b18-9b63-3a6ed9debbdf
+    traits:
+      inventory: {}
+      spawned: true
+      location:
+        world: world
+        x: '51.59622885275372'
+        y: '80.0'
+        z: '-136.54037403395196'
+        yaw: '-90.323974609375'
+        pitch: '-5.5698981285095215'
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '17':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: FoodHub
+      cached-skin-uuid-name: FoodHub
+    name: §b§lRankup
+    uuid: 238d4328-5855-427e-93f8-3a77ddb29a60
+    traits:
+      inventory: {}
+      spawned: true
+      location:
+        world: world
+        x: '51.47180787935853'
+        y: '-4249946.601660277'
+        z: '-134.4171063443624'
+        yaw: '-86.9373779296875'
+        pitch: '4.613659858703613'
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '21':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: FoodHub
+    name: §b§lSell all
+    uuid: 9d2e7f26-9cd6-4d70-907c-8d5ead332b0b
+    traits:
+      location:
+        world: world
+        x: '101.49892256931133'
+        y: '80.0'
+        z: '-186.52747789776873'
+        yaw: '-5.418243408203125'
+        pitch: '-3.0239763259887695'
+      spawned: true
+      inventory: {}
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '19':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lRankup
+    uuid: c2115fbf-1311-40f9-abf6-9b3afea9c966
+    traits:
+      location:
+        world: world
+        x: '103.57785214660193'
+        y: '80.0'
+        z: '-186.50762808044257'
+        yaw: '-359.543212890625'
+        pitch: '0.8928287029266357'
+      spawned: true
+      inventory: {}
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '22':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: e3a31387-2c59-41bc-b2f7-0a9a0b5140df
+    traits:
+      inventory: {}
+      spawned: true
+      location:
+        world: world
+        x: '153.53836702947422'
+        y: '-3760662.201204595'
+        z: '-136.63752937337907'
+        yaw: '-269.46832275390625'
+        pitch: '0.10944806039333344'
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '23':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: FoodHub
+    name: §b§lRankUp
+    uuid: 4b534e81-9a9b-443e-9c49-1bab1712b1fe
+    traits:
+      inventory: {}
+      spawned: true
+      location:
+        world: world
+        x: '153.58351244980753'
+        y: '-3760681.201204613'
+        z: '-134.38165121820575'
+        yaw: '-269.4683532714844'
+        pitch: '-7.724153518676758'
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '25':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lRank up
+    uuid: f9e05300-6b41-4aca-92fa-3e428a4c9dd5
+    traits:
+      inventory: {}
+      spawned: true
+      location:
+        world: world
+        x: '101.50851856583354'
+        y: '80.0'
+        z: '-84.47179813644962'
+        yaw: '-180.27130126953125'
+        pitch: '-6.06790018081665'
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '24':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: c43dbee1-f186-4ca7-bcb4-e7bef019bc6b
+    traits:
+      inventory: {}
+      spawned: true
+      location:
+        world: world
+        x: '103.51199158224617'
+        y: '80.0'
+        z: '-84.26060861583744'
+        yaw: '-179.09622192382812'
+        pitch: '-5.480376243591309'
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '27':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: FoodHub
+    name: §b§lRank up
+    uuid: 9f3cb4fb-67ff-4082-a27b-3904b3c49fdb
+    traits:
+      inventory: {}
+      location:
+        world: MineWorld
+        x: '-14.55395746942018'
+        y: '29.0'
+        z: '-4.5014608777209695'
+        yaw: '1.5669898986816406'
+        pitch: '0.979203462600708'
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '26':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: e8ddc35f-dace-4afa-87c2-f3e3964e0194
+    traits:
+      inventory: {}
+      location:
+        world: MineWorld
+        x: '-18.41593289420952'
+        y: '29.0'
+        z: '-4.416137550674202'
+        yaw: '0.9794706702232361'
+        pitch: '0.1958579123020172'
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '29':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: ef354003-2540-48e6-8d02-f8f6bfe4cc41
+    traits:
+      location:
+        world: MineWorld
+        x: '-12.524047464248376'
+        y: '29.0'
+        z: '-59.38471800507618'
+        yaw: '-359.3664245605469'
+        pitch: '-0.9791462421417236'
+      spawned: true
+      inventory: {}
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '28':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: FoodHub
+    name: §b§lRank up
+    uuid: 059f8f30-c9ac-4238-b30e-f15720ad3a35
+    traits:
+      location:
+        world: MineWorld
+        x: '-20.414298973804037'
+        y: '29.0'
+        z: '-59.55647418167621'
+        yaw: '-358.1912841796875'
+        pitch: '-0.9791529178619385'
+      spawned: true
+      inventory: {}
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '52':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: a07529f7-d696-4a9d-9bf3-d931516dbe04
+    traits:
+      location:
+        world: MineWorld
+        x: '-288.6857938415804'
+        y: '29.0'
+        z: '-123.8923884662406'
+        yaw: '1.118124008178711'
+        pitch: '-3.0239486694335938'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '51':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 9717006e-52c9-47de-9cdc-3415353966d5
+    traits:
+      location:
+        world: MineWorld
+        x: '-288.7438930259476'
+        y: '29.0'
+        z: '-65.61531727699187'
+        yaw: '-1.0361661911010742'
+        pitch: '0.3053375482559204'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '50':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 38a8acd6-a5b9-4254-a9cb-fd89c6c41e9e
+    traits:
+      location:
+        world: MineWorld
+        x: '-229.54485403007192'
+        y: '29.0'
+        z: '-248.23610392168015'
+        yaw: '-1.5272216796875'
+        pitch: '-3.4156689643859863'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '49':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 52aa3397-8b64-4978-bf80-e854979e8686
+    traits:
+      location:
+        world: MineWorld
+        x: '-229.42916682487277'
+        y: '29.0'
+        z: '-188.17608647874854'
+        yaw: '-358.198974609375'
+        pitch: '-7.919990539550781'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '48':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 2e8ee1c6-d792-42b4-96bb-aa1056c9de5d
+    traits:
+      location:
+        world: MineWorld
+        x: '-229.55571610887495'
+        y: '29.0'
+        z: '-124.39661195134616'
+        yaw: '-358.39892578125'
+        pitch: '3.4387285709381104'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '47':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 40f38669-e697-4e3c-b974-d5d7e6b17f02
+    traits:
+      location:
+        world: MineWorld
+        x: '-229.44788918416336'
+        y: '29.0'
+        z: '-62.67231684649802'
+        yaw: '-359.770751953125'
+        pitch: '-0.6739177703857422'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '46':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 82fb5b32-12c8-4500-a907-9cb26a0a1c65
+    traits:
+      location:
+        world: MineWorld
+        x: '-229.56608825082398'
+        y: '29.0'
+        z: '-2.46361805471005'
+        yaw: '-1.971435546875'
+        pitch: '-0.08636479079723358'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '45':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 3d4c8a90-a6fb-40a3-9c89-4cb165f06970
+    traits:
+      location:
+        world: MineWorld
+        x: '-157.5419994671231'
+        y: '29.0'
+        z: '-231.45276457161538'
+        yaw: '-0.0126953125'
+        pitch: '-5.569874286651611'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '44':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 6a15aa63-87b7-48d2-a6d0-1beb1669e5d4
+    traits:
+      location:
+        world: MineWorld
+        x: '-157.62158750984915'
+        y: '29.0'
+        z: '-175.5902772309792'
+        yaw: '-1.1878662109375'
+        pitch: '-1.2614588737487793'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '43':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 08e48e88-ba45-4d21-9ff4-ed10ac887c0e
+    traits:
+      location:
+        world: MineWorld
+        x: '-157.46309352760463'
+        y: '29.0'
+        z: '-114.70063486824698'
+        yaw: '-0.0577392578125'
+        pitch: '3.2428698539733887'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '42':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: b5777661-8655-4d95-9c26-22b7a669bdd8
+    traits:
+      location:
+        world: MineWorld
+        x: '-157.67008332360822'
+        y: '29.0'
+        z: '-59.57530642032298'
+        yaw: '-2.0618896484375'
+        pitch: '-0.47808852791786194'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '41':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 545fb07c-f6cc-404c-868d-7c293f6de279
+    traits:
+      location:
+        world: MineWorld
+        x: '-157.47338375445884'
+        y: '29.0'
+        z: '-2.240940041856283'
+        yaw: '-0.49517822265625'
+        pitch: '0.3052923083305359'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '39':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: f0f2acf8-8fe0-4c3a-b35a-a294592d37b5
+    traits:
+      location:
+        world: MineWorld
+        x: '-79.46191031641304'
+        y: '29.0'
+        z: '-212.38121919125894'
+        yaw: '-358.7789306640625'
+        pitch: '0.8928171396255493'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '38':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 6acdf324-3d83-448f-aff5-289b8af81928
+    traits:
+      location:
+        world: MineWorld
+        x: '-79.49044527598838'
+        y: '29.0'
+        z: '-160.54123236114407'
+        yaw: '-1.52069091796875'
+        pitch: '4.417937755584717'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '37':
+    metadata:
+      cached-skin-uuid: 288fd704-1bbb-4820-9c32-d616a7940703
+      player-skin-name: greshyme
+      cached-skin-uuid-name: greshyme
+    name: §b§lSell all
+    uuid: da966ba2-e4fe-4f3b-84e5-d6432276e494
+    traits:
+      location:
+        world: MineWorld
+        x: '-79.80509035540952'
+        y: '29.0'
+        z: '-107.7260362355994'
+        yaw: '-62.869232177734375'
+        pitch: '0.0'
+      inventory: {}
+      spawned: true
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,lookclose,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '36':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: b1b15c99-239f-4e91-bd8e-bfc00fe0ac1c
+    traits:
+      location:
+        world: MineWorld
+        x: '-79.30760723503519'
+        y: '29.0'
+        z: '-56.37280458095053'
+        yaw: '-359.7580871582031'
+        pitch: '-0.47806090116500854'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '35':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: e6851452-54b5-45ba-b7a2-a604df7e0c71
+    traits:
+      location:
+        world: MineWorld
+        x: '-79.54775915522264'
+        y: '29.0'
+        z: '-4.329117960166684'
+        yaw: '-0.5876232981681824'
+        pitch: '3.5252153873443604'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '34':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 7862558e-2fee-4e3e-8268-0fab862196cb
+    traits:
+      location:
+        world: MineWorld
+        x: '-16.50376983310707'
+        y: '29.0'
+        z: '-224.33369799082982'
+        yaw: '-2.349933385848999'
+        pitch: '-3.329169988632202'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '33':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 5dce44d2-b12a-4373-83e2-7002131f2e6d
+    traits:
+      location:
+        world: MineWorld
+        x: '-16.5011650219094'
+        y: '29.0'
+        z: '-169.72047516844987'
+        yaw: '-357.0162048339844'
+        pitch: '9.400379180908203'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '32':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: foodhub
+    name: §b§lSell all
+    uuid: 3b17ba82-1491-45fe-ac11-8328475078bf
+    traits:
+      location:
+        world: MineWorld
+        x: '-12.451711067596056'
+        y: '29.0'
+        z: '-114.82190611367218'
+        yaw: '-359.9537353515625'
+        pitch: '6.658600807189941'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '30':
+    metadata:
+      cached-skin-uuid: 70de72dd-2a82-4a32-bf5a-347f1705c113
+      player-skin-name: foodhub
+      cached-skin-uuid-name: FoodHub
+    name: §b§lRank up
+    uuid: dec7d8c3-9ffe-4e7d-8105-1ac1264e4d5e
+    traits:
+      location:
+        world: MineWorld
+        x: '-20.53434998046611'
+        y: '29.0'
+        z: '-114.56460009528098'
+        yaw: '-359.9537658691406'
+        pitch: '1.3709174394607544'
+      inventory: {}
+      spawned: true
+      owner:
+        owner: DarkAffectYT
+        uuid: ea569921-1716-4c4e-8591-ccf4fe277864
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '53':
+    metadata:
+      cached-skin-uuid: e553275d-ed3a-4aff-adc7-58f5dfea6f8b
+      cached-skin-uuid-name: jeankevin
+    name: §cJeanKevin
+    uuid: 5d340788-4ca4-481b-87ae-431923f5eece
+    traits:
+      spawned: true
+      location:
+        world: PlotWorld
+        x: '-226.22958717665273'
+        y: '60.0'
+        z: '-10.56902047403182'
+        yaw: '-117.95992279052734'
+        pitch: '26.418790817260742'
+      equipment:
+        hand:
+          type: FLINT_AND_STEEL
+          amount: 1
+          durability: 0
+          mdata: 0
+      inventory:
+        '0':
+          type: FLINT_AND_STEEL
+          amount: 1
+          durability: 0
+          mdata: 0
+      owner:
+        owner: TomDev_
+        uuid: d632ef87-ca1a-3a2f-af78-c3c74cab2bca
+    traitnames: type,spawned,owner,equipment,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '64':
+    metadata:
+      cached-skin-uuid: 3a7217e6-2685-460e-95a6-eb4dd294f00e
+      player-skin-name: relation
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE0Nzc2OTM5OTM1NzUsInByb2ZpbGVJZCI6IjNhNzIxN2U2MjY4NTQ2MGU5NWE2ZWI0ZGQyOTRmMDBlIiwicHJvZmlsZU5hbWUiOiJSZWxhdGlvbiIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTAxODYwYTBlMmE4NjRiOTc3MGI5NDA0ODgwYjg3MzljODIyOTY4N2FjNWVkY2U5NmEyN2ViZWYxNzlmOGIifX19
+      player-skin-signature: m4Z7XfdcwnbzTFNMpgdNtesP13hJUZ9FVVIQmZWmdgI+MaukDw2xhC4hlL1nLMEBHbn6nC+Oc0YTANfFch28w0xtXcN6LgM4WvHPbNDu+ph08rCmlnKLCnHqlVvCptlLSww5AO+e8HEJZ/Mb408cvvVifagW9T5lp2M1rNvMo7YIAyXiG3/jEQfTnoc60a6AuvlkxoUkwZcY12zE7fvnX4bSTEjcthQn5Djwmbf0Zt2Y6gpJxzo5KT1vknawoDSccvp70JhiFSey/rskf3i3GOhY5Zk57wxV/pHlOahBwNr02ljqkU5RThc+lHTnIY60X+Es68KHhSJpRlePHCn7Oi6o3MeD1gjKHHj022UIw5IKnU//bEKw3yWJesF0djFz9M8u44mrsxSexbpLQPIvRRC8RHskeqyLGr/tb691MWiqebOWw3tU6S136FQHbriko3AZEFzrl0uh4S2fnr4m8/GPw8RdPLRPaYpcJRZ9DknHBu3s+D4GosQ76QReCuWxOi4R97ojLbOzW/jhOqgUWeHYuRGcRTjWAeIQkgW0rRbZ1kGoLYu2C84whd4gHLB4gPJmlgtI3L3LHBvayWNXs4fFXcAKwUV859RNd5NGlbik9+yzxNT13Zt7lbq5ffA0J5Z3KL68nI8V3AzB5WPwVGMHFSsZZ7hSHxQZ1cveFL4=
+      cached-skin-uuid-name: Relation
+    name: §a§lRankup
+    uuid: bdd2e4cf-fc94-4663-8fca-1c196f18a8a1
+    traits:
+      inventory: {}
+      location:
+        world: MineWorld
+        x: '79.61667355973368'
+        y: '80.0'
+        z: '-67.9110951352238'
+        yaw: '-89.88085174560547'
+        pitch: '8.100188255310059'
+      spawned: true
+      owner:
+        owner: greshyme
+        uuid: 339e6a70-4ff9-3cbd-bd71-a3d251728513
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '63':
+    metadata:
+      cached-skin-uuid: 200b9d14-d70a-4fb8-af87-009055860b69
+      player-skin-name: wilfryd95
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE0Nzc2OTM5NTU2NTcsInByb2ZpbGVJZCI6IjIwMGI5ZDE0ZDcwYTRmYjhhZjg3MDA5MDU1ODYwYjY5IiwicHJvZmlsZU5hbWUiOiJ3aWxmcnlkOTUiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2JlZmQzYTMyZjU0MDgyNWUxYTY4ZWQ5ZWJmM2JlYTc5ZDYxMmJlNWIxZTJmMmJhM2ZhYTQ5YWI3YjljNzZkNiJ9fX0=
+      player-skin-signature: U0GE6ErCPj6MTLEfH0fOXU5om+06YbtukiECgPzh+kUbSWVmCa1t83fJn9WnjhxtFOq6+AGOg+A+jxMCIl3MHH5gYjJiD/VumM3/5g27sEwzXENZqRiOIT3+pPKgUyLdVQ742ZtZ/nPX57aItETme7yJxgr9O/Mmw7Mdv0ORgLb5id5/7L/Sr0VNk+CctzdsAAnOHGmsMcNmBpFGxVhl8589rMipB9AistjsXbKw5+1qWQEu+4EujVO6T/MeZcvQtjybZmLzpG8c+hgjwKDKfd7R7h6Ba6+kOBmE6L2Y7enilOb+SCWJiblknkNl21A+6Xslc1MCYR14yUAhedNZy/Ir8a8M6/P2T+Q+Eoq6yfZwqCqnXwnbDU8YI3Quk4K01t6cv1WWaKxFM40B0HefxF/RTUxSwMRT8w4GrFYmdf6z6s8aufecFpfcih4MqYMA7cHlBPBvvDAjpKZcNTesNx0ZUAOeeB5xADhh6dzK4/arVjiFD995aIakDjvEVFAAzMq2w8bhJdVLpMaLye/XeOUKBPkz2feL1VOxzomvKbeEOn6e8pfogp7pXR92BRXB+Zb77KxyjYvuewrRxVb6M0fqf7nPXl6HegYgwIOOIpTsvvUQ0CcwjqFdB0KN3QkHGp6eka0fsjN7dGGium3xFmoQzy5FueqbJ265mbgJaYs=
+      cached-skin-uuid-name: wilfryd95
+    name: §a§lSell all
+    uuid: bc069a0e-dc16-4925-b628-e1cbb009d813
+    traits:
+      inventory: {}
+      location:
+        world: MineWorld
+        x: '79.71964260990798'
+        y: '80.0'
+        z: '-69.32826084660965'
+        yaw: '-89.88085174560547'
+        pitch: '8.100188255310059'
+      spawned: true
+      owner:
+        owner: greshyme
+        uuid: 339e6a70-4ff9-3cbd-bd71-a3d251728513
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '74':
+    metadata:
+      cached-skin-uuid: 288fd704-1bbb-4820-9c32-d616a7940703
+      player-skin-name: greshyme
+      cached-skin-uuid-name: greshyme
+    name: §c§lSell all
+    uuid: dc7bc8b5-11c9-46e8-8335-766db39bb96d
+    traits:
+      location:
+        world: MineWorld
+        x: '634.2005722382899'
+        y: '204.0'
+        z: '-106.62970762490401'
+        yaw: '250.2755584716797'
+        pitch: '2.399850845336914'
+      spawned: true
+      inventory: {}
+      owner:
+        owner: greshyme
+        uuid: 339e6a70-4ff9-3cbd-bd71-a3d251728513
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '77':
+    metadata:
+      cached-skin-uuid: 288fd704-1bbb-4820-9c32-d616a7940703
+      player-skin-name: greshyme
+      cached-skin-uuid-name: greshyme
+    name: §b§lSell all
+    uuid: 5f891574-3207-49b0-9b08-9a91f258ec76
+    traits:
+      spawned: true
+      location:
+        world: world
+        x: '152.37468059163658'
+        y: '80.0'
+        z: '-132.53001004770292'
+        yaw: '89.99445343017578'
+        pitch: '-5.250015735626221'
+      inventory: {}
+      owner:
+        owner: greshyme
+        uuid: 339e6a70-4ff9-3cbd-bd71-a3d251728513
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '76':
+    metadata:
+      cached-skin-uuid: 288fd704-1bbb-4820-9c32-d616a7940703
+      player-skin-name: greshyme
+      cached-skin-uuid-name: greshyme
+    name: §b§lRankup
+    uuid: de756892-94d8-463b-9142-82f6ab93510e
+    traits:
+      spawned: true
+      location:
+        world: world
+        x: '152.27800607453432'
+        y: '80.0'
+        z: '-138.48600486303906'
+        yaw: '89.54425811767578'
+        pitch: '-0.7500478029251099'
+      inventory: {}
+      owner:
+        owner: greshyme
+        uuid: 339e6a70-4ff9-3cbd-bd71-a3d251728513
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '75':
+    metadata:
+      cached-skin-uuid: 288fd704-1bbb-4820-9c32-d616a7940703
+      player-skin-name: greshyme
+      cached-skin-uuid-name: greshyme
+    name: §b§lRankup
+    uuid: 066c98bb-7c77-4371-88db-62c3b2d63c15
+    traits:
+      spawned: true
+      location:
+        world: world
+        x: '51.588125937798374'
+        y: '80.0'
+        z: '-134.40846735106442'
+        yaw: '-87.30584716796875'
+        pitch: '-3.0000057220458984'
+      inventory: {}
+      owner:
+        owner: greshyme
+        uuid: 339e6a70-4ff9-3cbd-bd71-a3d251728513
+    traitnames: type,spawned,owner,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '86':
+    name: §cBluesUnity
+    uuid: 7c10df05-5f9a-41fc-894b-7728beb9884a
+    traits:
+      spawned: true
+      location:
+        world: world
+        x: '76.50006663762443'
+        y: '81.0'
+        z: '-130.50531051213608'
+        yaw: '-90.27200317382812'
+        pitch: '-0.5998908877372742'
+      inventory: {}
+    traitnames: type,spawned,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '85':
+    metadata:
+      cached-skin-uuid: 7d73b0c4-155d-4e65-ad11-5ebf12f4b871
+      cached-skin-uuid-name: §6iFKilleur
+    name: §6iFKilleur
+    uuid: 83d0a993-2300-4458-88a6-30983597abb4
+    traits:
+      spawned: true
+      location:
+        world: world
+        x: '76.50374858538535'
+        y: '81.0'
+        z: '-128.50339592038148'
+        yaw: '-90.27200317382812'
+        pitch: '-0.5998908877372742'
+      inventory: {}
+    traitnames: type,spawned,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '84':
+    metadata:
+      cached-skin-uuid: 477bc7e6-d9d5-45d0-8d4e-04a71f8b01a4
+      cached-skin-uuid-name: §aTheAmazing
+    name: §aTheAmazing
+    uuid: 68fc7515-e80c-45da-9653-5f71cb40d658
+    traits:
+      spawned: true
+      location:
+        world: world
+        x: '76.5020918456893'
+        y: '82.0'
+        z: '-129.4201766742873'
+        yaw: '-90.27200317382812'
+        pitch: '-0.5998908877372742'
+      inventory: {}
+    traitnames: type,spawned,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '83':
+    name: §cAnthodu066
+    uuid: 5892d900-07ca-423b-802a-b1e14fb74e0a
+    traits:
+      spawned: true
+      location:
+        world: world
+        x: '74.6992122297734'
+        y: '81.0'
+        z: '-136.60453569705226'
+        yaw: '-90.2720947265625'
+        pitch: '-2.2499608993530273'
+      inventory: {}
+    traitnames: type,spawned,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '82':
+    metadata:
+      cached-skin-uuid: c126a19b-1215-4045-b45b-817d4465f98b
+      cached-skin-uuid-name: §6Thib38_S
+    name: §6Thib38_S
+    uuid: 05b5dd3f-5e48-42c3-9778-b87da2879658
+    traits:
+      spawned: true
+      location:
+        world: world
+        x: '74.73190183115771'
+        y: '81.0'
+        z: '-134.48947195496464'
+        yaw: '-90.12152099609375'
+        pitch: '-4.3498406410217285'
+      inventory: {}
+    traitnames: type,spawned,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '81':
+    name: §axXEliteSniperx§aX
+    uuid: c7de5ede-2a3a-4af3-a124-d4e4500c6fbb
+    traits:
+      spawned: true
+      location:
+        world: world
+        x: '74.73038975405912'
+        y: '82.0'
+        z: '-135.55162219756102'
+        yaw: '-89.9720458984375'
+        pitch: '-1.4999016523361206'
+      inventory: {}
+    traitnames: type,spawned,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '80':
+    name: §ctitivermu05
+    uuid: 3b79a5f6-d685-4939-bab9-595eaf82df02
+    traits:
+      spawned: true
+      location:
+        world: world
+        x: '76.46991953490844'
+        y: '81.0'
+        z: '-142.48432047265192'
+        yaw: '-93.12115478515625'
+        pitch: '-8.849861145019531'
+      inventory: {}
+    traitnames: type,spawned,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '79':
+    metadata:
+      cached-skin-uuid: 31aeafb3-a131-44bb-adab-f2d431ac075b
+      cached-skin-uuid-name: §6YSADI
+    name: §6YSADI
+    uuid: 936ca495-ac3e-4317-a1bf-8caac8c2c77b
+    traits:
+      spawned: true
+      location:
+        world: world
+        x: '76.42882336116757'
+        y: '81.0'
+        z: '-140.44134046661054'
+        yaw: '-91.17236328125'
+        pitch: '-4.649878025054932'
+      inventory: {}
+    traitnames: type,spawned,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '78':
+    metadata:
+      cached-skin-uuid: 51422492-4ab9-4174-9e46-16bb5e156d38
+      cached-skin-uuid-name: §aFriYAnO_0
+    name: §aFriYAnO_0
+    uuid: 488f9406-252c-45ba-9c78-9b90f1191535
+    traits:
+      spawned: true
+      location:
+        world: world
+        x: '76.61793121827243'
+        y: '82.0'
+        z: '-141.42399012737167'
+        yaw: '-90.42156982421875'
+        pitch: '28.200122833251953'
+      inventory: {}
+    traitnames: type,spawned,location,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true

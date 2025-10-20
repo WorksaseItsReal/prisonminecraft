@@ -1,0 +1,5 @@
+on mine:
+    if player doesn't have enough space for event-item:
+        send "&cVotre inventaire est plein !"
+    else:
+        stop

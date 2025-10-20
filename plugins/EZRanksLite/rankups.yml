@@ -1,0 +1,727 @@
+Default:
+  options:
+    ranks_display_order: 1
+    last_rank: false
+    rank_prefix: '&8[&cDefault&8]'
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  B:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: '&8[&bB&8]'
+    cost: '85000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - manuadd %player% %rankto%
+B:
+  options:
+    ranks_display_order: 2
+    last_rank: false
+    rank_prefix: '&8[&cB&8]'
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  C:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: '&8[&bC&8]'
+    cost: '155000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+C:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: '&8[&cC&8]'
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  D:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '400000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+D:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  E:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '650000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+E:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  F:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '950000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+F:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  G:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '1350000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+G:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  H:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '1750000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+H:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  I:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '2350000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+I:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  J:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '2850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+J:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  K:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '3650000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+K:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  L:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '4850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+L:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  M:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '5850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+M:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  N:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '9850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+N:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  O:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '11850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+O:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  P:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '12850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+P:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  Q:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '14850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+Q:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  R:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '15850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+R:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  S:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '14850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+S:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  T:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '18850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+T:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  U:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '24850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+U:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  V:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '28850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+V:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  W:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '34850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+W:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  X:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '39850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+X:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  Y:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '46850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+Y:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  Z:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '69850000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%
+Z:
+  options:
+    ranks_display_order: 3
+    last_rank: false
+    rank_prefix: ''
+    allow_reset: false
+    reset_cost: '0'
+    reset_commands:
+    - ezbroadcast %player% reset their rank to Guest!
+    - ezmsg You will need to start over!!
+    - pex user %player% group set Guest
+    - clearinventory %player%
+  Free:
+    active: true
+    confirm_to_rankup: true
+    rankup_prefix: ''
+    cost: '100000000'
+    requirement_message:
+    - Your current rank is %rankfrom%
+    - You need $%cost% to rank up to %rankto%
+    - Your balance is $%balance%
+    rankup_commands:
+    - ezbroadcast &b%player% &fa rankup Ã  &b%rankto%&f!
+    - ezmsg &eBravo pour votre rankup!
+    - ezmsg apprÃ©ciez ces feux d'artifices
+    - ezeffect fireworks
+    - spawn %player%
+    - manuadd %player% %rankto%

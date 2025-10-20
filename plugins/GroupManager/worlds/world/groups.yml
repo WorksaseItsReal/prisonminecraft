@@ -1,0 +1,1207 @@
+# Group inheritance
+#
+# Any inherited groups prefixed with a g: are global groups
+# and are inherited from the GlobalGroups.yml.
+#
+# Groups without the g: prefix are groups local to this world
+# and are defined in the this groups.yml file.
+#
+# Local group inheritances define your promotion tree when using 'manpromote/mandemote'
+
+groups:
+  Deity:
+    default: false
+    permissions:
+    - -nte.conqueror
+    - -nte.elite
+    - autosell.signs.sell.Deity-Mine
+    - endervault.vault.3
+    - endervault.vault.4
+    - endervault.vault.5
+    - endervault.vault.6
+    - endervault.vault.7
+    - endervault.vault.8
+    - essentials.craft
+    - essentials.feed
+    - essentials.kit.deity
+    - essentials.kits.deity
+    - essentials.warp.deity
+    - essentials.warps.deity
+    - essentials.workbench
+    - nte.deity
+    inheritance:
+    - conqueror
+    info:
+      build: true
+      prefix: ''
+      suffix: ''
+  Owner:
+    default: false
+    permissions:
+    - -nte.admin
+    - '*'
+    - nte.owner
+    inheritance:
+    - admin
+    - sysadmin
+    info:
+      build: true
+      prefix: '&8[&4&lAdmin&8] &4'
+      suffix: ''
+  B:
+    default: false
+    permissions:
+    - -nte.a
+    - advancedwarps.warps.a
+    - advancedwarps.warps.b
+    - autosell.sellall.b
+    - autosell.signs.sell.B-Mine
+    - essentials.warps.b
+    - ezranks.rank.B
+    - nte.b
+    - plots.visit.other
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&4B&8] &7'
+      suffix: ''
+  C:
+    default: false
+    permissions:
+    - -nte.b
+    - -nte.a
+    - advancedwarps.warps.a
+    - advancedwarps.warps.b
+    - advancedwarps.warps.c
+    - autosell.sellall.c
+    - autosell.signs.sell.C-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - nte.c
+    - plots.visit.other
+    inheritance:
+    - default
+    info:
+      build: false
+      '&cC': '&8- &7'
+      prefix: '&8[&cC&8] &7'
+      suffix: ''
+  D:
+    default: false
+    permissions:
+    - -nte.c
+    - -nte.a
+    - advancedwarps.warps.a
+    - advancedwarps.warps.b
+    - advancedwarps.warps.c
+    - advancedwarps.warps.d
+    - autosell.sell
+    - autosell.sell.all
+    - autosell.sell.all.d
+    - autosell.sellall
+    - autosell.sellall.d
+    - autosell.signs.sell.-Mine
+    - autosell.signs.sell.D-Mine
+    - essentials.warps.a
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - nte.d
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&cD&8] &7'
+      '&cD': '&8- &7'
+      suffix: ''
+  E:
+    default: false
+    permissions:
+    - -nte.d
+    - -nte.a
+    - advancedwarps.warps.a
+    - advancedwarps.warps.b
+    - advancedwarps.warps.c
+    - advancedwarps.warps.d
+    - advancedwarps.warps.e
+    - autosell.sellall.e
+    - autosell.signs.sell.E-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - nte.e
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&dE&8] &7'
+      '&dE': '&8- &7'
+      suffix: ''
+  F:
+    default: false
+    permissions:
+    - -nte.e
+    - -nte.a
+    - advancedwarps.warps.a
+    - advancedwarps.warps.as
+    - advancedwarps.warps.b
+    - advancedwarps.warps.c
+    - advancedwarps.warps.d
+    - advancedwarps.warps.e
+    - advancedwarps.warps.f
+    - autosell.sellall.f
+    - autosell.signs.sell.F-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - nte.f
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&5F&8] &7'
+      '&dF': '&8- &7'
+      suffix: ''
+  G:
+    default: false
+    permissions:
+    - -nte.f
+    - -nte.a
+    - advancedwarps.warps.a
+    - advancedwarps.warps.b
+    - advancedwarps.warps.c
+    - advancedwarps.warps.d
+    - advancedwarps.warps.e
+    - advancedwarps.warps.f
+    - advancedwarps.warps.fe
+    - advancedwarps.warps.g
+    - autosell.sellall.g
+    - autosell.signs.sell.G-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - nte.g
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&5G&8] &7'
+      suffix: ''
+  H:
+    default: false
+    permissions:
+    - -nte.g
+    - -nte.a
+    - advancedwarps.warps.a
+    - advancedwarps.warps.b
+    - advancedwarps.warps.c
+    - advancedwarps.warps.d
+    - advancedwarps.warps.e
+    - advancedwarps.warps.f
+    - advancedwarps.warps.g
+    - advancedwarps.warps.h
+    - autosell.sellall.h
+    - autosell.signs.sell.h-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - nte.h
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&5H&8] &7'
+      suffix: ''
+  I:
+    default: false
+    permissions:
+    - -nte.h
+    - -nte.a
+    - advancedwarps.warps.a
+    - advancedwarps.warps.b
+    - advancedwarps.warps.c
+    - advancedwarps.warps.d
+    - advancedwarps.warps.e
+    - advancedwarps.warps.f
+    - advancedwarps.warps.g
+    - advancedwarps.warps.h
+    - advancedwarps.warps.i
+    - autosell.sellall.i
+    - autosell.signs.sell.i-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - nte.i
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&aI&8] &7'
+      suffix: ''
+  J:
+    default: false
+    permissions:
+    - -nte.i
+    - -nte.a
+    - advancedwarps.warps.a
+    - advancedwarps.warps.b
+    - advancedwarps.warps.c
+    - advancedwarps.warps.d
+    - advancedwarps.warps.e
+    - advancedwarps.warps.f
+    - advancedwarps.warps.g
+    - advancedwarps.warps.h
+    - advancedwarps.warps.i
+    - advancedwarps.warps.j
+    - autosell.sellall.j
+    - autosell.signs.sell.j-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - nte.j
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&aJ&8] &7'
+      suffix: ''
+  K:
+    default: false
+    permissions:
+    - -nte.j
+    - -nte.a
+    - autosell.sellall.k
+    - autosell.signs.sell.k-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - nte.k
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&2K&8] &7'
+      suffix: ''
+  Elite:
+    default: false
+    permissions:
+    - autosell.signs.sell.Elite-Mine
+    - essentials.kit.elite
+    - essentials.kits
+    - essentials.kits.elite
+    - essentials.warp.elite
+    - essentials.warps
+    - essentials.warps.elite
+    - nte.elite
+    inheritance:
+    - default
+    info:
+      build: true
+      prefix: ''
+      suffix: ''
+  Manager:
+    default: false
+    permissions: []
+    inheritance: []
+    info:
+      build: false
+      prefix: '&8&l[&c&lManager&8&l]'
+      suffix: ''
+  L:
+    default: false
+    permissions:
+    - -nte.k
+    - -nte.a
+    - autosell.sellall.l
+    - autosell.signs.sell.l-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - nte.l
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&2L&8] &7'
+      suffix: ''
+  M:
+    default: false
+    permissions:
+    - -nte.l
+    - -nte.a
+    - autosell.sellall.m
+    - autosell.signs.sell.m-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.m
+    - nte.m
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&3M&8] &7'
+      suffix: ''
+  N:
+    default: false
+    permissions:
+    - -nte.m
+    - -nte.a
+    - autosell.sellall.n
+    - autosell.signs.sell.n-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.m
+    - essentials.warps.n
+    - nte.n
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&3N&8] &7'
+      suffix: ''
+  O:
+    default: false
+    permissions:
+    - -nte.n
+    - -nte.a
+    - autosell.sellall.o
+    - autosell.signs.sell.o-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.m
+    - essentials.warps.n
+    - essentials.warps.o
+    - nte.o
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&bO&8] &7'
+      suffix: ''
+  Helper:
+    default: false
+    permissions:
+    - litebans.clearchat
+    - litebans.kick
+    - litebans.mute
+    - litebans.tempmute
+    - litebans.unmute
+    - litebans.warn
+    - nte.helper
+    inheritance:
+    - default
+    info:
+      build: true
+      prefix: ''
+      suffix: ' &8[&eHelper&8] &7'
+  P:
+    default: false
+    permissions:
+    - -nte.o
+    - -nte.a
+    - autosell.sellall.p
+    - autosell.signs.sell.p-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.m
+    - essentials.warps.n
+    - essentials.warps.o
+    - essentials.warps.p
+    - nte.p
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&bP&8] &7'
+      suffix: ''
+  Moderator:
+    default: false
+    permissions:
+    - -nte.helper
+    - autosell.sellall.z
+    - essentials.ban
+    - essentials.ban.offline
+    - essentials.chat.color
+    - essentials.eban
+    - essentials.etempban
+    - essentials.eunban
+    - essentials.fly
+    - essentials.gamemode
+    - essentials.god
+    - essentials.invsee
+    - essentials.kick
+    - essentials.mute
+    - essentials.nick
+    - essentials.nick.colors
+    - essentials.nick.couleurs
+    - essentials.nick.coulours
+    - essentials.pardon
+    - essentials.socialspy
+    - essentials.socialspy.on
+    - essentials.tchat.colors
+    - essentials.teleport.timer.bypass
+    - essentials.tempban
+    - essentials.tempban.offline
+    - essentials.tp
+    - essentials.tp.cooldown.ignore
+    - essentials.tp.cooldown.inore
+    - essentials.tp.other
+    - essentials.tp.others
+    - essentials.tpa
+    - essentials.tpaccept
+    - essentials.tpno
+    - essentials.unban
+    - essentials.vanish
+    - essentials.warp.a
+    - essentials.warp.b
+    - essentials.warp.bmine
+    - essentials.warp.c
+    - essentials.warps.*
+    - essentials.warps.b
+    - essentials.warps.bmine
+    - litebans.ban
+    - litebans.checkban
+    - litebans.tempban
+    - litebans.unban
+    - litebans.unlimited.ban
+    - litebans.unlimited.mute
+    - litebans.unwarn
+    - maxbans.dupeip
+    - maxbans.ipreport
+    - maxbans.ireport
+    - maxbans.kick
+    - maxbans.mute
+    - maxbans.tempban
+    - maxbans.tempmute
+    - maxbans.unban
+    - maxbans.unmute
+    - nte.moderator
+    - plots.visit.other
+    - plots.visit.others
+    - warp.a
+    - warp.b
+    - warp.bmine
+    - warp.mineb
+    inheritance:
+    - helper
+    info:
+      build: true
+      prefix: '&8[&6Mod&8] &6'
+      '&r': '&dModerator'
+      suffix: ' '
+  Q:
+    default: false
+    permissions:
+    - -nte.p
+    - -nte.a
+    - autosell.sellall.q
+    - autosell.signs.sell.q-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.m
+    - essentials.warps.n
+    - essentials.warps.o
+    - essentials.warps.p
+    - essentials.warps.q
+    - nte.q
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&6Q&8] &7'
+      suffix: ''
+  R:
+    default: false
+    permissions:
+    - -nte.q
+    - -nte.a
+    - autosell.sellall.r
+    - autosell.signs.sell.r-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.m
+    - essentials.warps.n
+    - essentials.warps.o
+    - essentials.warps.p
+    - essentials.warps.q
+    - essentials.warps.r
+    - nte.r
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&6R&8] &7'
+      suffix: ''
+  S:
+    default: false
+    permissions:
+    - -nte.r
+    - -nte.a
+    - autosell.sellall.r
+    - autosell.sellall.s
+    - autosell.signs.sell.s-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.m
+    - essentials.warps.n
+    - essentials.warps.o
+    - essentials.warps.p
+    - essentials.warps.q
+    - essentials.warps.r
+    - essentials.warps.s
+    - nte.s
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&eS&8] &7'
+      suffix: ''
+  T:
+    default: false
+    permissions:
+    - -nte.s
+    - -nte.a
+    - autosell.sellall.s
+    - autosell.sellall.t
+    - autosell.signs.sell.t-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.m
+    - essentials.warps.n
+    - essentials.warps.o
+    - essentials.warps.p
+    - essentials.warps.q
+    - essentials.warps.r
+    - essentials.warps.s
+    - essentials.warps.t
+    - nte.t
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&eT&8] &7'
+      suffix: ''
+  U:
+    default: false
+    permissions:
+    - -nte.t
+    - -nte.a
+    - autosell.sellall.t
+    - autosell.sellall.u
+    - autosell.signs.sell.u-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.m
+    - essentials.warps.n
+    - essentials.warps.o
+    - essentials.warps.p
+    - essentials.warps.q
+    - essentials.warps.r
+    - essentials.warps.s
+    - essentials.warps.t
+    - essentials.warps.u
+    - nte.u
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&9U&8] &7'
+      suffix: ''
+  V:
+    default: false
+    permissions:
+    - -nte.u
+    - -nte.a
+    - autosell.sellall.u
+    - autosell.sellall.v
+    - autosell.signs.sell.V-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.m
+    - essentials.warps.n
+    - essentials.warps.o
+    - essentials.warps.p
+    - essentials.warps.q
+    - essentials.warps.r
+    - essentials.warps.s
+    - essentials.warps.t
+    - essentials.warps.u
+    - essentials.warps.v
+    - nte.v
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&9V&8] &7'
+      suffix: ''
+  W:
+    default: false
+    permissions:
+    - -nte.v
+    - -nte.a
+    - autosell.sellall.w
+    - autosell.signs.sell.W-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.m
+    - essentials.warps.n
+    - essentials.warps.o
+    - essentials.warps.p
+    - essentials.warps.q
+    - essentials.warps.r
+    - essentials.warps.s
+    - essentials.warps.t
+    - essentials.warps.u
+    - essentials.warps.v
+    - essentials.warps.w
+    - nte.w
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&1W&8] &7'
+      suffix: ''
+  X:
+    default: false
+    permissions:
+    - -nte.w
+    - -nte.a
+    - autosell.sellall.x
+    - autosell.signs.sell.x-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.n
+    - essentials.warps.o
+    - essentials.warps.p
+    - essentials.warps.q
+    - essentials.warps.r
+    - essentials.warps.s
+    - essentials.warps.t
+    - essentials.warps.u
+    - essentials.warps.v
+    - essentials.warps.w
+    - essentials.warps.x
+    - nte.x
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&4&lX&8] &7'
+      suffix: ''
+  Y:
+    default: false
+    permissions:
+    - -nte.x
+    - -nte.a
+    - autosell.sellall.y
+    - autosell.signs.sell.y-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.m
+    - essentials.warps.n
+    - essentials.warps.o
+    - essentials.warps.p
+    - essentials.warps.q
+    - essentials.warps.r
+    - essentials.warps.s
+    - essentials.warps.t
+    - essentials.warps.u
+    - essentials.warps.v
+    - essentials.warps.w
+    - essentials.warps.x
+    - essentials.warps.y
+    - nte.y
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&c&lY&8] &7'
+      suffix: ''
+  Z:
+    default: false
+    permissions:
+    - -nte.y
+    - -nte.a
+    - autosell.sellall.z
+    - autosell.signs.sell.z-Mine
+    - essentials.warps.b
+    - essentials.warps.c
+    - essentials.warps.d
+    - essentials.warps.e
+    - essentials.warps.f
+    - essentials.warps.g
+    - essentials.warps.h
+    - essentials.warps.i
+    - essentials.warps.j
+    - essentials.warps.k
+    - essentials.warps.l
+    - essentials.warps.m
+    - essentials.warps.n
+    - essentials.warps.o
+    - essentials.warps.p
+    - essentials.warps.q
+    - essentials.warps.r
+    - essentials.warps.s
+    - essentials.warps.t
+    - essentials.warps.u
+    - essentials.warps.v
+    - essentials.warps.w
+    - essentials.warps.x
+    - essentials.warps.y
+    - essentials.warps.z
+    - nte.z
+    inheritance:
+    - default
+    info:
+      build: false
+      prefix: '&8[&c&l&ki&4&lZ&c&l&ki&8] &7'
+      suffix: ''
+  Admin:
+    default: false
+    permissions:
+    - -nte.moderator
+    - -nte.helper
+    - -nte.owner
+    - -nte.modo
+    - -nte.moderateur
+    - -essentials.kits.master
+    - -essentials.kits.vip
+    - -essentials.kits.vipplus
+    - -essentials.kits.vip+
+    - essentials.fly
+    - essentials.socialspy
+    - essentials.tp
+    - essentials.vanish
+    - essentials.vanish.see
+    - litebans.*
+    - nte.admin
+    inheritance:
+    - moderator
+    info:
+      build: true
+      prefix: '&8[&4Admin&8] &4'
+      suffix: ' '
+  Mythical:
+    default: false
+    permissions:
+    - -nte.elite
+    - -nte.conqueror
+    - -nte.deity
+    - autosell.signs.sell
+    - autosell.signs.sell.Mythical-Mine
+    - endervault.vault.10
+    - endervault.vault.3
+    - endervault.vault.4
+    - endervault.vault.5
+    - endervault.vault.6
+    - endervault.vault.7
+    - endervault.vault.8
+    - endervault.vault.9
+    - essentials.enderchest
+    - essentials.heal
+    - essentials.kit.deity
+    - essentials.kit.mythical
+    - essentials.kits.deity
+    - essentials.kits.mythical
+    - essentials.ping
+    - essentials.warp.mythical
+    - essentials.warp.op
+    - essentials.warp.OP
+    - essentials.warps
+    - essentials.warps.mythical
+    - essentials.warps.OP
+    - essentials.warps.op
+    - nte.mythical
+    inheritance:
+    - deity
+    info:
+      build: true
+      prefix: ''
+      suffix: ''
+  list:
+    default: false
+    permissions: []
+    inheritance: []
+    info:
+      build: false
+      prefix: ''
+      suffix: ''
+  Default:
+    default: true
+    permissions:
+    - -w
+    - autosell.autosmelt
+    - autosell.autosmelt.all
+    - autosell.fortune
+    - autosell.multiplier.self
+    - AutoSell.SellAll
+    - AutoSell.SellAll.A
+    - autosell.signs.sell
+    - autosell.signs.sell.A-Mine
+    - autosell.toggle
+    - chectcommand.open.kits
+    - chectcommands.open.kits
+    - chectcommands.open.kits.yml
+    - chestcommands.open.kits.yml
+    - chestcommands.open.warps.yml
+    - ChestShop.shop.*
+    - ChestShop.shop.buy
+    - ChestShop.shop.create.*
+    - ChestShop.shop.sell
+    - deluxetags.clear
+    - deluxetags.gui
+    - deluxetags.list
+    - deluxetags.list.all
+    - deluxetags.select
+    - endervault.use.command
+    - endervault.use.enderchest
+    - endervault.vault.1
+    - endervault.vault.2
+    - epp.use-autopickup
+    - essentials.balance
+    - essentials.balancetop
+    - essentials.build
+    - essentials.clearinventory
+    - essentials.hat
+    - essentials.help
+    - essentials.helpop
+    - essentials.ignore
+    - essentials.kit
+    - essentials.kits.food
+    - essentials.kits.pickaxe
+    - essentials.kits.plots
+    - essentials.kits.pvp
+    - essentials.kits.starter
+    - essentials.list
+    - essentials.mail
+    - essentials.motd
+    - essentials.msg
+    - essentials.realname
+    - essentials.recipe
+    - essentials.seen
+    - essentials.signs.color
+    - essentials.signs.format
+    - essentials.signs.use
+    - essentials.signs.use.balance
+    - essentials.signs.use.buy
+    - essentials.signs.use.disposal
+    - essentials.signs.use.heal
+    - essentials.signs.use.info
+    - essentials.signs.use.kit
+    - essentials.signs.use.repair
+    - essentials.signs.use.sell
+    - essentials.signs.use.warp
+    - essentials.signs.use.weather
+    - essentials.spawn
+    - essentials.warp
+    - essentials.warp.donorkits
+    - essentials.warp.DP
+    - essentials.warp.drugs
+    - essentials.warp.enchant
+    - essentials.warp.list
+    - essentials.warp.pvp2
+    - essentials.warp.repair
+    - essentials.warps.a
+    - essentials.warps.animalfarm
+    - essentials.warps.build
+    - essentials.warps.casino
+    - essentials.warps.crates
+    - essentials.warps.donate
+    - essentials.warps.donorkits
+    - essentials.warps.DP
+    - essentials.warps.drugs
+    - essentials.warps.enchant
+    - essentials.warps.furnace
+    - essentials.warps.info
+    - essentials.warps.Plots
+    - essentials.warps.pvp
+    - essentials.warps.pvp2
+    - essentials.warps.repair
+    - essentials.warps.shop
+    - essentials.warps.stone
+    - essentials.warps.tokenshop
+    - essentials.warps.wood
+    - essentials.who
+    - expfly.fly
+    - ezblocks.pickaxecounter
+    - ezranks.rank.Default
+    - gangsplus.gang.*
+    - gangsplus.gang.CREATE
+    - gangsplus.gang.disband
+    - gangsplus.gang.friendlyfire
+    - gangsplus.gang.help
+    - gangsplus.gang.invite
+    - gangsplus.gang.join
+    - gangsplus.gang.kick
+    - gangsplus.gang.leave
+    - gangsplus.gang.list
+    - gangsplus.gangchat
+    - lottery.buy
+    - mycommand.cmd.all
+    - nightvision.use
+    - nocheatplus.checks.blockbreak
+    - nocheatplus.checks.blockbreak.frequency
+    - nte.a
+    - plotme.admin.home.other
+    - plotme.limit.1
+    - plotme.use
+    - plotme.use.add
+    - plotme.use.auto
+    - plotme.use.claim
+    - plotme.use.clear
+    - plotme.use.deny
+    - plotme.use.dispose
+    - plotme.use.home
+    - plotme.use.remove
+    - plotme.use.undeny
+    - plots.visit.other
+    - scoreboardstats.use
+    - stats.player
+    - stats.player.other
+    - tokenenchant.balance
+    - tokenenchant.withdraw
+    - trademe.command.accept
+    - trademe.command.deny
+    - withdraw.create
+    - world
+    inheritance: []
+    info:
+      '&4A': '&8- &7'
+      build: true
+      prefix: '&8[&4A&8] &7'
+      suffix: ''
+  Free:
+    default: false
+    permissions:
+    - -nte.z
+    - -nte.a
+    - epp.use-autopickup
+    - essentials.kits.free
+    - essentials.warps.free
+    - essentials.warps.prestige
+    - essentials.warps.ressource
+    - nte.free
+    - plots.visit.other
+    inheritance:
+    - z
+    info:
+      build: true
+      prefix: '&8[&9&lFree&8] &7'
+      suffix: ''
+  SysAdmin:
+    default: false
+    permissions: []
+    inheritance:
+    - owner
+    info:
+      build: false
+      prefix: ''
+      suffix: ''
+  Hero:
+    default: false
+    permissions:
+    - -nte.elite
+    - -nte.conqueror
+    - -nte.deity
+    - -nte.mythical
+    - autosell.signs.sell.hero-mine
+    - endervault.vault.10
+    - endervault.vault.11
+    - endervault.vault.12
+    - endervault.vault.13
+    - endervault.vault.14
+    - endervault.vault.15
+    - endervault.vault.3
+    - endervault.vault.4
+    - endervault.vault.5
+    - endervault.vault.6
+    - endervault.vault.7
+    - endervault.vault.8
+    - endervault.vault.9
+    - essentials.fly
+    - essentials.kit.hero
+    - essentials.kits.hero
+    - essentials.warp.hero
+    - essentials.warps.hero
+    - essentials.warps.op
+    - nte.hero
+    inheritance:
+    - mythical
+    info:
+      build: true
+      prefix: ''
+      suffix: ''
+  Conqueror:
+    default: false
+    permissions:
+    - -nte.elite
+    - alphachest.chest
+    - autosell.signs.sell.conqueror-mine
+    - endervault.vault.3
+    - endervault.vault.4
+    - endervault.vault.5
+    - essentials.kit.conqueror
+    - essentials.kits.conqueror
+    - essentials.warp.conqueror
+    - essentials.warps.conqueror
+    - nte.conqueror
+    inheritance:
+    - elite
+    info:
+      build: true
+      prefix: ''
+      suffix: ''

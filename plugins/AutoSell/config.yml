@@ -1,0 +1,276 @@
+# AutoSell version: 1.2 Main Configuration
+# 
+# A fully customizable automatic toggleable shop/mining utility system where players can type /autosell to toggle
+# automatic selling while mining if in mines/regions that have shops associated with them. 
+# If no mine/region integration is enabled, players will be able to autosell in any enabled worlds if they have permission to access a shop
+# playe.
+# You can create as many shop lists you want. Each shop must have a unique priority set
+# with 1 being the highest priority (if permissions are used). You can also configure if players can only get paid in certain
+# mines/regions!
+check_updates: true
+block_listener_priority: HIGHEST
+hooks:
+  mine_reset_lite:
+    enabled: true
+  worldguard:
+    enabled: false
+  prisonmines:
+    enabled: false
+  coreprotect:
+    log_autosell_blockbreaks: false
+  ezrankslite:
+    enabled: false
+    update_scoreboard_on_sell: false
+    fix_money: false
+tools_never_break: true
+autosell:
+  allow_creative: false
+  require_tools: true
+  take_sold_items: true
+  disabled_worlds:
+  - someworld
+  - someotherworld
+  multipliers_enabled: true
+  interval_announcements:
+    enabled: true
+    interval: 60
+    has_multiplier_message:
+    - '&8&m-----------------------------------------------------'
+    - '&eYour AutoSell stats...'
+    - '&bItems Sold&7: &f%items%'
+    - '&bAmount&7: &a$&f%amount%'
+    - '&bMultiplier: &f%multiplier%'
+    - '&8&m-----------------------------------------------------'
+    no_multiplier_message:
+    - '&8&m-----------------------------------------------------'
+    - '&eYour AutoSell stats...'
+    - '&bItems Sold&7: &f%items%'
+    - '&bAmount&7: &a$&f%amount%'
+    - '&8&m-----------------------------------------------------'
+signsell:
+  per_shop_permissions: true
+  has_multiplier_message:
+  - '&8&m-----------------------------------------------------'
+  - '&bItems vendus&7: &f%items%'
+  - '&bArgent&7: &a$&f%amount%'
+  - '&bBooster: &f%multiplier%'
+  - '&8&m-----------------------------------------------------'
+  no_multiplier_message:
+  - '&8&m-----------------------------------------------------'
+  - '&bItems vendus&7: &f%items%'
+  - '&bArgent&7: &a$&f%amount%'
+  - '&8&m-----------------------------------------------------'
+sellall:
+  enabled: true
+  use_perm_shop_when_no_shop_is_at_location: true
+  has_multiplier_message:
+  - '&8&m-----------------------------------------------------'
+  - '&bItems vendus&7: &f%items%'
+  - '&bArgent&7: &a$&f%amount%'
+  - '&bBooster: &f%multiplier%'
+  - '&8&m-----------------------------------------------------'
+  no_multiplier_message:
+  - '&8&m-----------------------------------------------------'
+  - '&bItems vendus&7: &f%items%'
+  - '&bArgent&7: &a$&f%amount%'
+  - '&8&m-----------------------------------------------------'
+item_drops:
+  drops2inv:
+    enabled: true
+    require_permission_node: false
+    autosell_areas_only: false
+    disabled_worlds:
+    - someworld
+    - someotherworld
+  silk_touch:
+    enabled: true
+  auto_smelt:
+    enabled: true
+    toggle_on_join: false
+    disabled_worlds:
+    - someworld
+    - someotherworld
+    smelt_list:
+    - GOLD_ORE,GOLD_INGOT
+    - IRON_ORE,IRON_INGOT
+    - WOOL;3,WOOL;5
+    - STONE,STONE
+  fortune:
+    enabled: true
+    min_fortune_drops: 1
+    modifier_1: 4
+    modifier_2: 5
+    modifier_3: 7
+    modifier_4: 1
+    max_fortune_drops: 100
+    clips_fortune_system:
+      enabled: false
+      random_drop_amount: false
+      multiplier: 0.0
+      minimum_drops: 1
+      maximum_drops: 1000
+      modifier: 1
+    disabled_worlds:
+    - someworld
+    - someotherworld
+    fortune_blocks:
+    - DIAMOND_ORE
+    - EMERALD_ORE
+    - GOLD_ORE
+    - IRON_ORE
+    - LAPIS_ORE
+    - REDSTONE_ORE
+    - QUARTZ_ORE
+    - COAL_ORE
+    - DIAMOND_BLOCK
+    - EMERALD_BLOCK
+    - GOLD_BLOCK
+    - IRON_BLOCK
+    - LAPIS_BLOCK
+    - REDSTONE_BLOCK
+    - QUARTZ_BLOCK
+    - COAL_BLOCK
+  ingot_to_block:
+    enabled: true
+    toggle_on_join: true
+    auto_blocks_interval: 30
+shop_items_info:
+  use_gui: true
+  message:
+  - '&8&m-----------------------------------------------------'
+  - '&aShop: &f%shop%'
+  - '%items%'
+  - '&8&m-----------------------------------------------------'
+  item_format: '&7%material%&f:&7%data% &f- &a$&f%price_1%'
+shops:
+  A:
+    priority: 1
+    shop_list:
+    - QUARTZ_BLOCK;0,6.0
+  B:
+    priority: 2
+    shop_list:
+    - COBBLESTONE;0,8.0
+  C:
+    priority: 3
+    shop_list:
+    - COAL;0,14.0
+  D:
+    priority: 4
+    shop_list:
+    - COAL;0,10.0
+    - COAL_BLOCK;0,100.0
+  E:
+    priority: 5
+    shop_list:
+    - IRON_ORE;0,20.0
+  F:
+    priority: 6
+    shop_list:
+    - IRON_ORE;0,23.0
+    - IRON_BLOCK;0,700.0
+  G:
+    priority: 7
+    shop_list:
+    - IRON_ORE;0,33.0
+    - IRON_BLOCK;0,800.0
+  H:
+    priority: 8
+    shop_list:
+    - HARDENED_CLAY;0,35.0
+    - IRON_BLOCK;0,820.0
+  I:
+    priority: 9
+    shop_list:
+    - PRISMARINE;0,38.0
+    - GOLD_ORE;0,50.0
+  J:
+    priority: 10
+    shop_list:
+    - DARK_PRISMARINE;0,42.0
+    - GOLD_ORE;0,55.0
+  K:
+    priority: 11
+    shop_list:
+    - GOLD_BLOCK;0,852.0
+    - GOLD_ORE;0,65.0
+  L:
+    priority: 12
+    shop_list:
+    - GOLD_BLOCK;0,862.0
+  M:
+    priority: 13
+    shop_list:
+    - OBSIDIAN;0,962.0
+    - LAPIS_LAZULI;0,65.0
+  N:
+    priority: 14
+    shop_list:
+    - OBSIDIAN;0,962.0
+    - LAPIS_LAZULI;0,70.0
+  o:
+    priority: 15
+    shop_list:
+    - INK_SACK;4,60.0
+    - LAPIS_BLOCK;0,850.0
+  p:
+    priority: 16
+    shop_list:
+    - STONE;6,60.0
+    - DIAMOND;0,90.0
+  q:
+    priority: 17
+    shop_list:
+    - STONE;5,60.0
+    - DIAMOND;0,100.0
+  u:
+    priority: 21
+    shop_list:
+    - REDSTONE;0,120.0
+    - NETHER_BRICK;0,85.0
+  v:
+    priority: 22
+    shop_list:
+    - REDSTONE;0,125.0
+    - NETHERRACK;0,105.0
+  w:
+    priority: 23
+    shop_list:
+    - STAINED_CLAY;14,105.0
+    - REDSTONE_BLOCK;0,145.0
+  x:
+    priority: 24
+    shop_list:
+    - STAINED_CLAY;14,145.0
+    - REDSTONE_BLOCK;0,205.0
+  y:
+    priority: 25
+    shop_list:
+    - EMERALD;0,345.0
+  z:
+    priority: 26
+    shop_list:
+    - EMERALD_BLOCK;0,2045.0
+  r:
+    priority: 18
+    shop_list:
+    - DIAMOND_BLOCK;0,1100.0
+    - DIAMOND;0,110.0
+  s:
+    priority: 19
+    shop_list:
+    - DIAMOND_BLOCK;0,1200.0
+    - DIAMOND;0,115.0
+  t:
+    priority: 20
+    shop_list:
+    - NETHER_BRICK;0,75.0
+    - REDSTONE;0,120.0
+  prisonnier:
+    priority: 27
+    shop_list:
+    - EMERALD_BLOCK;0,12000.0
+  master:
+    priority: 28
+    shop_list:
+    - EMERALD_BLOCK;0,6000.0
