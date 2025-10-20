@@ -1,0 +1,68 @@
+Commandes grade VIP: 
+
+manuaddp (joueur) some.discount.vip
+manuaddp (joueur) essentials.kits.vip
+manuaddp (joueur) essentials.nick
+manuaddp (joueur) essentials.back
+bc &e&l(joueur) &6&la acheté le &e&lGrade VIP &e&l!
+manuaddv (joueur) suffix &7&l [&3VIP&7&l]
+eco give (joueur) 500000
+
+Commandes grade VIP+:
+
+manuaddp (joueur) some.discount.vipp
+manuaddp (joueur) essentials.kits.vip+
+manuaddp (joueur) essentials.nick
+manuaddp (joueur) essentials.back
+manuaddp (joueur) essentials.fly
+manuaddp (joueur) essentials.hat
+manuaddp (joueur) essentials.teleport.timer.bypass
+eco give (joueur) 1000000
+manuaddv (joueur) suffix &7 [&6VIP +&7]
+bc &e&l(joueur) &6&la acheté le &e&lGrade VIP +&e&l!
+
+Commandes grade Master:
+
+manuaddp (joueur) some.discount.master
+manuaddp (joueur) essentials.kits.master
+manuaddp (joueur) essentials.nick
+manuaddp (joueur) essentials.back
+manuaddp (joueur) essentials.fly
+manuaddp (joueur) essentials.hat
+manuaddp (joueur) essentials.enderchest
+manuaddp (joueur) essentials.invsee
+manuaddp (joueur) essentials.feed
+manuaddp (joueur) essentials.repair
+manuaddp (joueur) essentials.repair.all
+manuaddp (joueur) essentials.repair.enchanted
+manuaddp (joueur) essentials.repair.armor
+eco give (joueur) 3000000
+crate gk (joueur) Default 5
+manuaddp (joueur) essentials.teleport.timer.bypass
+bc &e&l(joueur) &6&la acheté le &e&lGrade Master &e&l!
+
+Commandes grade Prisonnier:
+
+manuaddp (joueur) some.discount.prisonnier
+manuaddp (joueur) essentials.kits.prisonnier
+manuaddp (joueur) essentials.nick
+manuaddp (joueur) essentials.back
+manuaddp (joueur) essentials.fly
+manuaddp (joueur) essentials.hat
+manuaddp (joueur) essentials.enderchest
+manuaddp (joueur) essentials.invsee
+manuaddp (joueur) essentials.feed
+manuaddp (joueur) essentials.repair
+manuaddp (joueur) essentials.repair.all
+manuaddp (joueur) essentials.repair.enchanted
+manuaddp (joueur) essentials.repair.armor
+manuaddv (joueur) suffix  &a&l&k||&2&l [&a&lP&2&lr&a&li&2&ls&a&lo&2&ln&a&ln&2&li&a&le&2&lr&2&l] &a&l&k||
+eco give (joueur) 10000000
+crate gk (joueur) Default 10
+manuaddp (joueur) essentials.tp
+manuaddp (joueur) essentials.socialspy
+manuaddp (joueur) essentials.vanish
+manuaddp (joueur) essentials.teleport.timer.bypass
+bc &e&l(joueur) &6&la acheté le &e&lGrade Prisonnier &e&l!
+manuaddp (joueur) essentials.warps.prisonnier
+manuaddp (joueur) rank.all
